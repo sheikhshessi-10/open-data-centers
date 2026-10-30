@@ -182,6 +182,13 @@
         "url": "https://www.actionnews5.com/2026/07/31/xai-announces-fourth-data-center-turbines-be-removed-southaven-site/",
         "date": "2026-07-31",
         "tone": "neutral"
+      },
+      {
+        "title": "XAI files $659 million building permit",
+        "outlet": "Daily Memphian",
+        "url": "https://dailymemphian.com/article/60516",
+        "date": "2026-03-03",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
@@ -189,7 +196,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "5420 Tulane Road, Whitehaven, Memphis (former warehouse plus adjacent parcels, roughly 1 million sq ft; bought by an xAI affiliate for about $80M in early 2025 per secondary reports, not confirmed from property records). SELC (2026-02-16) says Colossus 2 began operations late 2025. The 300 MW figure is TVA's approved supply for xAI's Memphis-area operations overall (both Colossus sites), not a confirmed Colossus 2 load. 'Minihard', xAI's fourth data center announced by Musk on X on July 29, 2026, is on Tulane Road next to Colossus 2 and MACROHARDRR (WMC); a Memphis council member said xAI was building a fourth data center on land it already owns. Trade press reports xAI sought permits for a $659M, 4-story, 312,000 sq ft building on a 79-acre parcel at 5414 Tulane Road next to Colossus 2 (DCD; not opened). Treated here as part of the Colossus 2 campus (one record per campus); split it out if official records show a separate campus or that it sits in Mississippi. Power plant and MACROHARDRR are already recorded under Mississippi (ms-desoto-xai-southaven-power-plant, ms-desoto-xai-macrohardrr).",
+    "notes": "5420 Tulane Road, Whitehaven, Memphis (former warehouse plus adjacent parcels, roughly 1 million sq ft; bought by an xAI affiliate for about $80M in early 2025 per secondary reports, not confirmed from property records). SELC (2026-02-16) says Colossus 2 began operations late 2025. The 300 MW figure is TVA's approved supply for xAI's Memphis-area operations overall (both Colossus sites), not a confirmed Colossus 2 load. 'Minihard', xAI's fourth data center announced by Musk on X on July 29, 2026, is on Tulane Road next to Colossus 2 and MACROHARDRR (WMC); a Memphis council member said xAI was building a fourth data center on land it already owns. Trade press reports xAI sought permits for a $659M, 4-story, 312,000 sq ft building on a 79-acre parcel at 5414 Tulane Road next to Colossus 2 (DCD; the Daily Memphian, 2026-03-03, confirms xAI filed a $659M building permit at 5414 Tulane Road, Memphis, i.e. Tennessee). Treated here as part of the Colossus 2 campus (one record per campus); split it out if official records show a separate campus or that it sits in Mississippi. Power plant and MACROHARDRR are already recorded under Mississippi (ms-desoto-xai-southaven-power-plant, ms-desoto-xai-macrohardrr).",
     "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=TNR000055467",
     "pin_address": "5420 Tulane Rd, Memphis, TN 38109"
   },
@@ -853,7 +860,7 @@
     "town": "Limestone",
     "lat": null,
     "lng": null,
-    "stage": "running",
+    "stage": "closed",
     "announced": "2020",
     "confidence": "medium",
     "metrics": {
@@ -908,12 +915,21 @@
       }
     ],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "CleanSpark shutters 25MW Tennessee bitcoin mine tied to GRIID noise dispute",
+        "outlet": "The Energy Mag",
+        "url": "https://theenergymag.com/news/2026-04-08/cleanspark-shutters-25mw-tennessee-bitcoin-mine-tied-to-griid-noise-dispute/",
+        "date": "2026-04-08",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-10-28"
     },
-    "notes": "Bitcoin mine on BrightRidge-owned land in Limestone. Washington County sued BrightRidge in 2021 over county zoning; Red Dog intervened. Settlement of 2023-11-02: Red Dog may run the site no later than March 2026, paid a $12,500 fine plus $100 per day of operation, and has 120 days after closing to clear the site (GRIID 10-K for 2023). Stage 'running' is the last confirmed status; whether it shut by March 2026 as agreed was not checked. Bought by CleanSpark with GRIID Infrastructure in October 2024 (CleanSpark release https://www.sec.gov/Archives/edgar/data/827876/000095017024105354/clsk-ex99_1.htm); CleanSpark's FY2025 10-K (filed 2025-11-25, https://www.sec.gov/Archives/edgar/data/827876/000119312525297510/clsk-20250930.htm) counts ten wholly owned Tennessee sites, 234 MW total, without naming them. Current per-site MW not published."
+    "notes": "Bitcoin mine on BrightRidge-owned land off Bailey Bridge Road, New Salem community near Limestone. Washington County sued BrightRidge in 2021 over county zoning; Red Dog intervened. Settlement of 2023-11-02: Red Dog may run the site no later than March 2026 (ground lease ended 2026-03-28), paid a $12,500 fine plus $100 per day of operation, and has 120 days after closing to clear the site (GRIID 10-K for 2023). CLOSED March 2026: WJHL 'Noisy Bitcoin mine shuts down in Washington County, TN' (https://www.wjhl.com/news/local/noisy-bitcoin-mine-shuts-down-in-washington-county-tn/amp/, page shows only a relative date, about March 2026) says it shut down over a weekend; CleanSpark told local media it would shut down per the settlement and remove equipment within 120 days (The Energy Mag, 2026-04-08). BrightRidge has a moratorium on new data centers. Bought by CleanSpark with GRIID Infrastructure in October 2024 (CleanSpark release https://www.sec.gov/Archives/edgar/data/827876/000095017024105354/clsk-ex99_1.htm)."
   },
   {
     "id": "tn-union-cleanspark-maynardville",
@@ -981,5 +997,228 @@
       "metrics": "2026-10-15"
     },
     "notes": "Small bitcoin mine; listed because crypto campuses count at any size. Bought by CleanSpark with GRIID Infrastructure in October 2024 (CleanSpark release https://www.sec.gov/Archives/edgar/data/827876/000095017024105354/clsk-ex99_1.htm); CleanSpark's FY2025 10-K (filed 2025-11-25, https://www.sec.gov/Archives/edgar/data/827876/000119312525297510/clsk-20250930.htm) counts ten wholly owned Tennessee sites, 234 MW total, without naming them. Current per-site MW not published."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "change.org petition against the Mountain City bitcoin mine, over 1,700 verified signatures",
+        "source": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19"
+      },
+      {
+        "what": "Mountain City Board of Mayor and Aldermen: no motion at the second and final reading of the rezoning (all abstained), so it failed; mayor: 'Bitcoin is dead in the city limits'",
+        "source": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19"
+      },
+      {
+        "what": "Southern Environmental Law Center letter (2025-08-05) asking the town and Mountain Electric Cooperative for records about CleanSpark",
+        "source": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "How one rural Tennessee town pushed back over a proposed bitcoin mine and won",
+        "outlet": "WUOT / WPLN",
+        "url": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "id": "tn-johnson-cleanspark-mountain-city",
+    "name": "CleanSpark Mountain City bitcoin mine (proposed)",
+    "owner": "CleanSpark",
+    "state": "TN",
+    "county": "Johnson County",
+    "town": "Mountain City",
+    "stage": "blocked",
+    "announced": "2025-04-24",
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "CleanSpark proposed a 30 MW bitcoin mine (about 24,000 sq ft building) on a 50-acre agricultural parcel reported at 178 Rainbow Road, just off US 421 south of downtown Mountain City (Mountain Electric Cooperative / TVA). Planning commission recommended the B-3 to B-4 rezoning in June 2025 and the board passed first reading July 1, 2025, but at second reading no member moved to approve. The land was never sold to CleanSpark. The mayor floated sites outside city limits in Johnson County; none found. Other sources: WJHL 'Bitcoin mining impacts Northeast TN from Limestone to Mountain City' (https://www.wjhl.com/news/local/bitcoin-mining-impacts-northeast-tn-from-limestone-to-mountain-city/amp, about June 2025, page shows only a relative date) and Yahoo-syndicated local report 'Mountain City leaders nix rezoning for Bitcoin facility' (https://www.yahoo.com/news/articles/mountain-city-leaders-nix-rezoning-122830787.html).",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 30,
+        "unit": "MW proposed",
+        "kind": "real",
+        "source": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 50,
+        "unit": "acres (parcel never sold to CleanSpark)",
+        "kind": "real",
+        "source": "https://wpln.org/post/how-one-rural-tennessee-town-pushed-back-over-a-proposed-bitcoin-mine-and-won/",
+        "date": "2025-08-19"
+      }
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [
+      {
+        "what": "Winfield residents, including a former mayor, complain of constant noise; $5,000 a year the first owner paid the town stopped after the ownership change; a resident is contacting an attorney",
+        "source": "https://www.wate.com/news/scott-county-news/bitcoin-mine-noise-scott-county/amp/",
+        "date": "2026-06-18"
+      }
+    ],
+    "news": [
+      {
+        "title": "'Getting louder': Winfield residents frustrated by Bitcoin mine's persistent noise",
+        "outlet": "WATE",
+        "url": "https://www.wate.com/news/scott-county-news/bitcoin-mine-noise-scott-county/amp/",
+        "date": "2026-06-18",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "id": "tn-scott-cleanspark-winfield",
+    "name": "CleanSpark Winfield bitcoin mine",
+    "owner": "CleanSpark (via Winfield Technologies LLC, bought from Exponential Digital)",
+    "state": "TN",
+    "county": "Scott County",
+    "town": "Winfield",
+    "stage": "running",
+    "announced": null,
+    "confidence": "medium",
+    "checked": {
+      "news": "2026-10-28"
+    },
+    "notes": "WATE (2026-06-18) reports CleanSpark owns the bitcoin mine in the town of Winfield, Scott County. CleanSpark bought Winfield Technologies LLC from Exponential Digital in its Sept 2024 Tennessee deal (https://www.sec.gov/Archives/edgar/data/827876/000095017024105354/clsk-ex10_1.htm; seven sites, 85 MW total, each 10-20 MW). Per-site MW not published, so this site may be under 20 MW; listed as a crypto mining campus. A directory gives 708 Pine Grove Rd (unconfirmed, no pin). Part of lead tn-cleanspark-tennessee-portfolio.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "GRIID plans to develop and operate a 60 MW bitcoin mining site on a 15-acre plot it owns in Jackson, Tennessee; Jackson Energy Authority has built a substation on the property; operations planned to begin in 2024.",
+        "source": "https://www.globenewswire.com/news-release/2024/02/06/2824158/0/en/GRIID-Infrastructure-to-Add-60-MW-with-New-Bitcoin-Mining-Facility-in-Tennessee.html",
+        "date": "2024-02-06"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "id": "tn-madison-cleanspark-jackson",
+    "name": "Jackson bitcoin mining site (former GRIID)",
+    "owner": "CleanSpark (bought GRIID Infrastructure, Oct 2024)",
+    "state": "TN",
+    "county": "Madison County",
+    "town": "Jackson",
+    "stage": "announced",
+    "announced": "2024-02-06",
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "GRIID press release of 2024-02-06 (GlobeNewswire; text read via copy at https://www.stocktitan.net/news/GRDI/griid-infrastructure-to-add-60-mw-with-new-bitcoin-mining-facility-b50ik5h2woj8.html). CleanSpark completed its GRIID acquisition in Oct 2024. Whether the site was built or energized is NOT confirmed: CleanSpark's FY2025 10-K counts ten wholly owned Tennessee sites without naming them, and ten matches 7 Exponential + 3 named GRIID sites, so Jackson may not be running. A tracker lists it as operating (lead only). Stage left 'announced' until a filing or local report confirms.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 60,
+        "unit": "MW planned",
+        "kind": "real",
+        "source": "https://www.globenewswire.com/news-release/2024/02/06/2824158/0/en/GRIID-Infrastructure-to-Add-60-MW-with-New-Bitcoin-Mining-Facility-in-Tennessee.html",
+        "date": "2024-02-06"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Jackson Energy Authority (built a substation on the property); TVA power",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.globenewswire.com/news-release/2024/02/06/2824158/0/en/GRIID-Infrastructure-to-Add-60-MW-with-New-Bitcoin-Mining-Facility-in-Tennessee.html",
+        "date": "2024-02-06"
+      },
+      "acres": {
+        "value": 15,
+        "unit": "acres owned by GRIID",
+        "kind": "real",
+        "source": "https://www.globenewswire.com/news-release/2024/02/06/2824158/0/en/GRIID-Infrastructure-to-Add-60-MW-with-New-Bitcoin-Mining-Facility-in-Tennessee.html",
+        "date": "2024-02-06"
+      }
+    }
   }
 ]

@@ -715,5 +715,330 @@
       "metrics": "2026-10-15"
     },
     "notes": "15 MW bitcoin hosting/mining site in Calumet bought in December 2024, about 4,480 miners (10-K, 2026-03-31). LM Funding had earlier lent to Tech Infrastructure JV I LLC to finish the site. Small; listed because crypto campuses count at any size."
+  },
+  {
+    "id": "ok-garfield-plainsman-thunderbird",
+    "name": "Project Thunderbird (Enid)",
+    "owner": "Plainsman Holdings",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Garfield County",
+    "town": "Enid",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 35000000000,
+        "unit": "USD (up to)",
+        "kind": "real",
+        "source": "https://www.news9.com/data-centers-in-oklahoma/enid-rezoning-project-thunderbird",
+        "date": "2026-09-30"
+      },
+      "power_mw": {
+        "value": 2750,
+        "unit": "MW IT (developer figure; 3,300 MW behind-the-meter generation)",
+        "kind": "real",
+        "source": "https://www.news9.com/data-centers-in-oklahoma/enid-rezoning-project-thunderbird",
+        "date": "2026-09-30"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 600,
+        "unit": "jobs",
+        "kind": "real",
+        "source": "https://kfor.com/news/project-thunderbird-proposes-1700-acre-data-center-in-enid/amp/",
+        "date": "2026"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 1750,
+        "unit": "acres (about, four campuses)",
+        "kind": "real",
+        "source": "https://www.news9.com/data-centers-in-oklahoma/enid-rezoning-project-thunderbird",
+        "date": "2026-09-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "change.org petition 'Stop data centers in Enid / Garfield County'",
+        "source": "https://www.change.org/p/stop-data-centers-in-enid-garfield-county",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Enid rezoning for Project Thunderbird",
+        "outlet": "News 9",
+        "url": "https://www.news9.com/data-centers-in-oklahoma/enid-rezoning-project-thunderbird",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Project Thunderbird proposes 1,700-acre data center in Enid",
+        "outlet": "KFOR",
+        "url": "https://kfor.com/news/project-thunderbird-proposes-1700-acre-data-center-in-enid/amp/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Proposed Project Thunderbird data center in Enid faces rezoning delay after item canceled",
+        "outlet": "OKC Fox 25",
+        "url": "https://okcfox.com/news/local/proposed-project-thunderbird-data-center-in-enid-faces-rezoning-delay-after-item-canceled-oklahoma-rezone-public-input-discussion-developer-community-property-questions",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Enid natives announce local data center, power generation project",
+        "outlet": "Enid News & Eagle",
+        "url": "https://www.enidnews.com/news/local_news/updated-enid-natives-announce-local-data-center-power-generation-project/article_0465bc43-e183-4d3a-b602-9afd55ff300e.html",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Multi-campus data center and self-generated power project on about 1,750 acres in and around Enid; principal Jason Singer (KFOR); developers say on-site power, closed-loop cooling and backup power for Vance Air Force Base. Enid Metropolitan Area Planning Commission recommended three rezonings (agricultural to industrial) on Sept 30, 2026 (News 9). City commission rezoning item was pulled and reset to a special meeting Oct 27, 2026 (OKC Fox); the outcome was not found on 2026-10-28. City of Enid says it is neutral and that rezoning alone does not authorize a data center. Article dates not shown on fetched pages. Promoted from lead ok-garfield-plainsman-thunderbird."
+  },
+  {
+    "id": "ok-rogers-beale-mustang",
+    "name": "Project Mustang (Claremore)",
+    "owner": "Beale Infrastructure",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Rogers County",
+    "town": "Claremore",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": {
+        "value": 20000,
+        "unit": "gallons per day (air-cooled)",
+        "kind": "real",
+        "source": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18"
+      },
+      "power_source": null,
+      "cooling_type": {
+        "value": "air-cooled",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 50,
+        "unit": "jobs per phase (about)",
+        "kind": "real",
+        "source": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18"
+      },
+      "jobs_actual": null,
+      "tax_break": {
+        "value": "25-year ad valorem tax exemption per phase may be sought",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18"
+      },
+      "local_tax_paid": null,
+      "community_deal": {
+        "value": "More than $250 million over time to Rogers County schools, municipal services and community programs; developer pays 100% of power infrastructure costs",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18"
+      },
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Residents seek recall of Claremore council members and a public vote on the Project Mustang plan and TID",
+        "source": "https://claremoreprogress.com/news/claremore-citizens-seek-recall-referendum/article_7e8d08ae-20a5-4915-8666-89daa94bd20a.html",
+        "date": null
+      },
+      {
+        "what": "Residents raised concerns at public meetings",
+        "source": "https://www.krmg.com/2026/02/18/claremore-residents-raise-concerns-over-proposed-project-mustang-data-center/",
+        "date": "2026-02-18"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Claremore Project Mustang data center approved",
+        "outlet": "News On 6",
+        "url": "https://www.newson6.com/tulsa-oklahoma-news/claremore-project-mustang-data-center-approved",
+        "date": "2026-05-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "Claremore residents raise concerns over proposed Project Mustang data center",
+        "outlet": "KRMG",
+        "url": "https://www.krmg.com/2026/02/18/claremore-residents-raise-concerns-over-proposed-project-mustang-data-center/",
+        "date": "2026-02-18",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Up to three data centers built in phases in Claremore's industrial park; approved by Claremore City Council May 18, 2026 (News On 6). No MW or total investment published; counted as large because it is a multi-building hyperscale campus by Beale Infrastructure with a 25-year tax exemption per phase and $250M+ promised to the community. End user not named (trackers say Google; not confirmed). No street address. Promoted from lead ok-rogers-beale-mustang."
+  },
+  {
+    "id": "ok-osage-white-rose-project-spring",
+    "name": "Project Spring (Sand Springs)",
+    "owner": "White Rose Partners",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Osage County",
+    "town": "Sand Springs",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 827,
+        "unit": "acres (about)",
+        "kind": "real",
+        "source": "https://tulsaflyer.org/2026/01/15/government/post/google-connected-sand-springs-data-center-project/",
+        "date": "2026-01-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Protect Sand Springs Alliance sued Jan 7, 2026 in Osage County District Court to void the annexation; motion to dismiss denied Feb 13 and case moved to Tulsa County; Oklahoma Attorney General sought to intervene",
+        "source": "https://www.kjrh.com/news/local-news/project-spring-data-center-lawsuit-moved-to-tulsa-county",
+        "date": null
+      },
+      {
+        "what": "Land Legacy conservation-easement lawsuit against the property owner (March 2026)",
+        "source": "https://tulsaflyer.org/2026/03/24/government/post/lawsuit-challenges-sand-springs-data-center-land-deal/",
+        "date": "2026-03-24"
+      },
+      {
+        "what": "Recall petition against city councilors submitted March 31, 2026",
+        "source": "https://www.kjrh.com/news/local-news/petition-submitted-data-center-opponents-hope-to-recall-city-councilors",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Google-connected Sand Springs data center project",
+        "outlet": "Tulsa Flyer",
+        "url": "https://tulsaflyer.org/2026/01/15/government/post/google-connected-sand-springs-data-center-project/",
+        "date": "2026-01-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Lawsuit challenges Sand Springs data center land deal",
+        "outlet": "Tulsa Flyer",
+        "url": "https://tulsaflyer.org/2026/03/24/government/post/lawsuit-challenges-sand-springs-data-center-land-deal/",
+        "date": "2026-03-24",
+        "tone": "bad"
+      },
+      {
+        "title": "Project Spring data center lawsuit moved to Tulsa County",
+        "outlet": "KJRH",
+        "url": "https://www.kjrh.com/news/local-news/project-spring-data-center-lawsuit-moved-to-tulsa-county",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "What to know: Project Spring in Sand Springs still in limbo",
+        "outlet": "News On 6",
+        "url": "https://www.newson6.com/data-centers-in-oklahoma/what-to-know-project-spring-in-sand-springs-still-in-limbo",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Proposed Sand Springs Data Center raises water and sovereignty concerns",
+        "outlet": "Osage News",
+        "url": "https://osagenews.org/?p=43080",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "About 827 acres near North Highway 97 and Rock School Road, annexed by Sand Springs in summer 2025 and rezoned by the city council in February 2026. Developer White Rose Partners; its site says Google is interested in buying the project and Google is described as the likely end user (not confirmed by Google). County is Osage: Tulsa Flyer (2026-01-15) says Google would be a top taxpayer in Osage County and the annexation suit was filed in Osage County District Court; the lead had guessed Tulsa County. No MW, dollar or building count published; counted as a hyperscale campus. Promoted from lead ok-tulsa-google-spring."
   }
 ]

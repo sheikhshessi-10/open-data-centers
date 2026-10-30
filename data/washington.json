@@ -113,7 +113,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Microsoft page: operating in East Wenatchee with a new datacenter in development; expects to be among the largest taxpayers once built. Trackers say a 170-acre Pangborn-area site bought 2020 (unverified). Stage 'building' reflects new development; existing part runs."
+    "notes": "Microsoft page: operating in East Wenatchee with a new datacenter in development; expects to be among the largest taxpayers once built. Trackers say a 170-acre Pangborn-area site bought 2020 (unverified). Stage 'building' reflects new development; existing part runs. Pass 4 (2026-10-28): Microsoft's undated local page (https://local.microsoft.com/blog/understanding-microsoft-datacenters-in-central-washington/) says 'Microsoft operates datacenters in East Wenatchee and Quincy and is developing new datacenters in Malaga and East Wenatchee', so some East Wenatchee capacity runs (possibly leased space); stage of this campus left 'building'. No Microsoft Washington campus beyond Quincy, East Wenatchee and Malaga found."
   },
   {
     "id": "wa-chelan-microsoft-malaga",
@@ -898,8 +898,8 @@
     "state": "WA",
     "county": "King County",
     "town": "Tukwila",
-    "lat": null,
-    "lng": null,
+    "lat": 47.492005,
+    "lng": -122.29326,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -942,7 +942,10 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Tukwila SEA1: 75,776 sq ft raised floor, 109 MW utility power (https://www.csquare.com/data-centers/seattle). Tukwila SEA2 (29,279 sq ft, 8.6 MW) not included. Different owner from wa-king-sabey-tukwila. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Tukwila SEA1: 75,776 sq ft raised floor, 109 MW utility power (https://www.csquare.com/data-centers/seattle). Centersquare's SEA spec sheet (checked 2026-10-28) gives 12301 Tukwila International Blvd and 3355 South 120th Place, Tukwila, WA 98168; King County confirmed. Possible overlap: OSM names 12301 Tukwila International Blvd 'Intergate Seattle West Building A', and Intergate.Seattle is Sabey's campus (wa-king-sabey-tukwila), so SEA1 may be a Centersquare-run building inside the Sabey campus. Check before counting both. SEA2 (6101 South 180th Street, 8.6 MW) and Lynnwood SEA3 (17.3 MW) not included. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-SEA-SpecSheet.pdf",
+    "pin_address": "12301 Tukwila International Blvd, Tukwila, WA 98168",
+    "pin_geocoder": "osm"
   },
   {
     "id": "wa-douglas-bitdeer-pangborn",
@@ -998,5 +1001,109 @@
       "metrics": "2026-10-15"
     },
     "notes": "Bitcoin mine running since May 2018, being converted to an AI cloud data center: crypto equipment removal began March 2026, target Q4 2026, building permit applications filed (Bitdeer 20-F, 2026-04-30). Bitdeer calls it 'Wenatchee, Washington' and 'Pangborn, Washington'; the county comes from Pangborn (Pangborn Memorial Airport area, Douglas County) and is not stated by Bitdeer. Small; listed as a crypto-to-AI conversion."
+  },
+  {
+    "id": "wa-kittitas-bluefern-cleelum",
+    "name": "Bullfrog Flats data center (Cle Elum)",
+    "owner": "Blue Fern Development",
+    "operator": null,
+    "tier": "large",
+    "state": "WA",
+    "county": "Kittitas County",
+    "town": "Cle Elum",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-07-28",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 200000000,
+        "unit": "USD (about)",
+        "kind": "real",
+        "source": "https://komonews.com/newsletter-daily/cle-elum-adopts-emergency-moratorium-as-200m-ai-data-center-plan-stirs-concerns-computing-facilities-electricity-demand-water-supplies-community-increasing-rates",
+        "date": "2026"
+      },
+      "power_mw": {
+        "value": 20,
+        "unit": "MW (about)",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/officials-in-washington-city-introduce-data-center-moratorium-to-try-and-block-20mw-project/",
+        "date": "2026"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Puget Sound Energy",
+        "unit": "utility",
+        "kind": "real",
+        "source": "https://www.yakimaherald.com/news/northwest/cle-elum-passed-a-data-center-ban-one-might-be-built-there-anyway/article_1b8aeff7-18de-54f3-9bd8-9be74394971b.html",
+        "date": "2026"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Cle Elum council adopted an emergency six-month moratorium on data centers on July 31, 2026, three days after the plan was unveiled; advisory committee formed",
+        "source": "https://www.dailyrecordnews.com/news/cle-elum-calls-timeout-on-development-applications-for-data-centers/article_43b63382-e7de-48da-9816-e760c936c24a.html",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Cle Elum passed a data center ban. One might be built there anyway",
+        "outlet": "Yakima Herald-Republic (Seattle Times)",
+        "url": "https://www.yakimaherald.com/news/northwest/cle-elum-passed-a-data-center-ban-one-might-be-built-there-anyway/article_1b8aeff7-18de-54f3-9bd8-9be74394971b.html",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Cle Elum adopts emergency moratorium as $200M AI data center plan stirs concerns",
+        "outlet": "KOMO",
+        "url": "https://komonews.com/newsletter-daily/cle-elum-adopts-emergency-moratorium-as-200m-ai-data-center-plan-stirs-concerns-computing-facilities-electricity-demand-water-supplies-community-increasing-rates",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Cle Elum calls timeout on development applications for data centers",
+        "outlet": "Daily Record (Ellensburg)",
+        "url": "https://www.dailyrecordnews.com/news/cle-elum-calls-timeout-on-development-applications-for-data-centers/article_43b63382-e7de-48da-9816-e760c936c24a.html",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Officials in Washington city introduce data center moratorium to try and block 20MW project",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/officials-in-washington-city-introduce-data-center-moratorium-to-try-and-block-20mw-project/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "About 100,000 sq ft, ~20 MW, ~$200M computing facility near I-90 inside Blue Fern's 1,100-acre Bullfrog Flats master-planned community (bought June 2025), next to a Puget Sound Energy substation; Blue Fern has applied for power. The city is deciding whether the 2002 development agreement already allows it despite the moratorium. Plans unveiled about July 28, 2026 (three days before the July 31 moratorium); mayor said no application had been received. Read via search summaries 2026-10-28. Promoted from lead wa-kittitas-bluefern-cleelum."
   }
 ]

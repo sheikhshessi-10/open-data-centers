@@ -170,7 +170,13 @@
     },
     "official_statements": [],
     "opposition": [],
-    "scrutiny": [],
+    "scrutiny": [
+      {
+        "what": "EPA ECHO shows Clean Air Act status 'Violation w/in 1 Year' for 'AMAZON DATA SVCS INC PNE100' at 600 Ben Fairless Dr (facility 110072197980); last inspection 2026-06-22. Violation details not read.",
+        "source": "https://echo.epa.gov/detailed-facility-report?fid=110072197980",
+        "date": "2026-10-28"
+      }
+    ],
     "news": [
       {
         "title": "Amazon plans to invest $20 billion in Pennsylvania to expand cloud infrastructure and advance AI innovation",
@@ -3299,5 +3305,218 @@
       "news": "2026-10-15"
     },
     "notes": "Two data centers (401,800 and 195,000 sq ft) and a substation on Wagner Avenue/Street in the township industrial park; residents said they felt 'blindsided' as a warehouse plan changed to data centers (DCD)."
+  },
+  {
+    "id": "pa-monroe-depg-smithfield-gateway",
+    "name": "Smithfield Gateway Data Center",
+    "owner": "DEPG Mosier Associates LP and DEPG of Shawnee II LP (DEPG Smithfield Master LP)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Monroe County",
+    "town": "Smithfield Township (East Stroudsburg)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-04-03",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 242,
+        "unit": "MW (our math: 250 MVA requested load x 0.97 power factor, from the FirstEnergy Step 1 Detailed Load Study, 230 kV delivery point)",
+        "kind": "estimate",
+        "source": "https://smithfieldtownship.com/wp-content/uploads/2026/08/09-SG-Detailed-Load-Study-Report.pdf",
+        "date": "2026-06-22"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Conditional use application for a single, two-story 250,000 square foot building (Smithfield Gateway Data Center).",
+        "source": "https://smithfieldtownship.com/odp/gatewaydc/",
+        "date": "2026-08-11"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Official township project page: conditional use application filed 2026-04-03, resubmitted 2026-08-11, for a single two-story 250,000 sq ft data center behind St. Luke's and Wawa; planning commission 2026-10-21 and Board of Supervisors conditional use hearing 2026-10-28, which may be postponed after the applicant's 2026-10-20 extension request (outcome not known). FirstEnergy load study (issued 2026-06-22): new 230 kV breaker-and-a-half substation at Pasture Lane, East Stroudsburg, cutting into the Foxhill-Shawnee 230 kV line; about 49 months after a service contract. A separate sketch plan (Phases 1B, 2A, 2B) shows two more 125,000 sq ft data center buildings and a substation on parcels 16.8.2.7 and 16.8.2.7-2. Utility: Met-Ed (FirstEnergy). Promoted from lead pa-monroe-depg-smithfield-gateway."
+  },
+  {
+    "id": "pa-washington-prime-starpointe",
+    "name": "Prime Data Centers Starpointe campus",
+    "owner": "Prime Data Centers",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Washington County",
+    "town": "Hanover Township (Starpointe Business Park)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-08-05",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "Behind-the-meter 350 MW natural gas plant fed by a lateral from the Rover Pipeline; DEP air permit under review",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+        "date": "2026-09-02"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": {
+        "value": 300,
+        "unit": "construction jobs (at least)",
+        "kind": "real",
+        "source": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+        "date": "2026-09-02"
+      },
+      "jobs_promised_perm": {
+        "value": 60,
+        "unit": "permanent jobs (40 to 60)",
+        "kind": "real",
+        "source": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+        "date": "2026-09-02"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 155,
+        "unit": "acres under contract from ALTIAN Development LLC (about)",
+        "kind": "real",
+        "source": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+        "date": "2026-09-02"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Washington County data center draws hundreds to Hanover Township",
+        "outlet": "WESA",
+        "url": "https://www.wesanews.org/environment-energy/2026-08-07/washington-county-data-center-draws-hundreds-hanover-township",
+        "date": "2026-08-07",
+        "tone": "bad"
+      },
+      {
+        "title": "Developer details expansive Starpointe data center proposal",
+        "outlet": "Herald-Standard",
+        "url": "https://www.heraldstandard.com/news/local_news/2026/sep/02/developer-details-expansive-starpointe-data-center-proposal/",
+        "date": "2026-09-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Hanover Township to hold hearing on Starpointe data center application",
+        "outlet": "Observer-Reporter",
+        "url": "https://www.observer-reporter.com/news/local-news/2026/aug/05/hanover-township-to-hold-hearing-on-starpointe-data-center-application/",
+        "date": "2026-08-05",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Seven buildings, about 1.8 million sq ft (WESA earlier reported 1.7M sq ft and a 450 MW plant; Herald-Standard 2026-09-02 says 350 MW). Investment 'several hundred million dollars' (not recorded as a number). Conditional use hearings continued Sept 21, 24, 29, 30, 2026; outcome not found. Start hoped for early 2027, 14-16 months per building. Promoted from lead pa-washington-starpointe-data-center-project."
+  },
+  {
+    "id": "pa-lawrence-stonebridge-powdermills",
+    "name": "Powder Mills data center campus",
+    "owner": "Stonebridge Associates",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lawrence County",
+    "town": "North Beaver and Mahoning townships",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-07-15",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center campus proposed at former dynamite factory site in Lawrence County, Pennsylvania",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/data-center-campus-proposed-at-former-dynamite-factory-site-in-lawrence-county-pennsylvania/",
+        "date": "2026-07-15",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "16-building campus and substation on the 569-acre former Powder Mill Works explosives site off Route 551, half in North Beaver and half in Mahoning Township (DCD). WKBN (undated, about mid-2026: https://www.wkbn.com/news/local-news/zoning-hearing-addresses-data-center-application-in-lawrence-county/amp/) reports North Beaver's zoning hearing board reviewing the rejection of Stonebridge's application (escrow fee not paid; decision due within 45 days) and a parallel Mahoning hearing; Stonebridge is suing both townships over two zoning restrictions (WFMJ). Trackers cite $15B+; not confirmed. One tracker calls it cancelled; not confirmed. Promoted from lead pa-lawrence-stonebridge-powdermills."
   }
 ]

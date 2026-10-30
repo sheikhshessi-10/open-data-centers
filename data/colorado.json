@@ -681,5 +681,293 @@
       "metrics": "2026-10-15"
     },
     "notes": "8636 S Peoria Street (Englewood mailing address); 240,549 sq ft, 18 MW critical load (https://www.flexential.com/data-centers/co/denver/englewood-data-center). Census geocoder places it in Douglas County. Same owner and county as co-douglas-flexential-parker, but a different site about 8 miles away. Included as about 20 MW and over 100,000 sq ft."
+  },
+  {
+    "operator": "DataBank",
+    "tier": "large",
+    "lat": 39.590065,
+    "lng": -104.846964,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 20,
+        "unit": "MW critical IT load (DEN2 4 + DEN5 16)",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/denver/centennial-campus/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Xcel Energy, off-site substation",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/denver/centennial-campus/",
+        "date": "2026-10-28"
+      },
+      "acres": {
+        "value": 11,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/denver/centennial-campus/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "11-acre campus near the Denver Tech Center: DEN2 (6900 South Peoria Street, 31,510 IT sq ft, 4 MW) and DEN5 'Centennial II' (6961 S Quentin Street, 56,000 IT sq ft, 16 MW), both listing onsite carriers (company page checked 2026-10-28). Both addresses fall in Arapahoe County (OSM). Pin is DEN5. At the 20 MW bar exactly.",
+    "id": "co-arapahoe-databank-centennial",
+    "name": "DataBank Centennial Campus (DEN2, DEN5)",
+    "owner": "DataBank",
+    "state": "CO",
+    "county": "Arapahoe County",
+    "town": "Centennial",
+    "stage": "running",
+    "pin_source": "https://www.databank.com/data-centers/denver/centennial-campus/",
+    "pin_address": "6961 S Quentin Street, Centennial, CO 80112",
+    "pin_geocoder": "osm"
+  },
+  {
+    "operator": "EdgeConneX",
+    "tier": "large",
+    "lat": 39.560853,
+    "lng": -104.827547,
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 22.2,
+        "unit": "MW N+1, our sum of data sheet figures (DEN01 3 + DEN02 up to 19.2); the data sheet says 21 potential MW and the web page says DEN02 up to 24 MW",
+        "kind": "estimate",
+        "source": "https://edgeconnex.com/wp-content/uploads/2024/09/Denver-Data-Sheet.pdf",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Two-building campus in the Denver Tech Center: DEN01 (8535 Highfield Pkwy, Bldg. 3, Suite 500/600, 29,800 sq ft, 3 MW N+1) and DEN02 (8451 Highfield Pkwy, 115,500 sq ft, five planned 10,500 sq ft data halls, up to 19.2 MW N+1), per EdgeConneX's Denver data sheet and location page (https://www.edgeconnex.com/locations/americas/denver-co/), checked 2026-10-28. OSM puts 8535 Highfield Pkwy and Highfield Parkway itself in Douglas County (pin is DEN01). Whether DEN02 is fully built is unclear: one tracker lists it as planned for 2028. Just over the 20 MW bar only when DEN02 is fully fitted out.",
+    "id": "co-douglas-edgeconnex-englewood",
+    "name": "EdgeConneX Denver campus (DEN01, DEN02)",
+    "owner": "EdgeConneX",
+    "state": "CO",
+    "county": "Douglas County",
+    "town": "Englewood",
+    "stage": "running",
+    "pin_source": "https://edgeconnex.com/wp-content/uploads/2024/09/Denver-Data-Sheet.pdf",
+    "pin_address": "8535 Highfield Pkwy, Bldg. 3, Englewood, CO 80112",
+    "pin_geocoder": "osm"
+  },
+  {
+    "id": "co-douglas-centersquare-englewood-den2",
+    "name": "Centersquare DEN2 (Englewood)",
+    "owner": "Centersquare",
+    "operator": "Centersquare",
+    "tier": "large",
+    "state": "CO",
+    "county": "Douglas County",
+    "town": "Englewood",
+    "lat": 39.5608018,
+    "lng": -104.8307315,
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 27.4,
+        "unit": "MW utility power",
+        "kind": "real",
+        "source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-DEN-SpecSheet.pdf",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Company spec sheet (Csquare DEN market sheet, read 2026-10-28): 8534 Concord Center Drive, Englewood, CO 80112; 21,938 sq ft; utility power 27.4 MW. The Census geocoder was down (502) on 2026-10-28; OpenStreetMap places the building (tagged 'CSquare - DEN2') in Douglas County, just south of County Line Road, so the county is Douglas, not Arapahoe as the lead guessed. Opening year not found. Promoted from lead co-arapahoe-centersquare-englewood-den2. Sister site DEN1 (Littleton) not checked in this pass.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-DEN-SpecSheet.pdf",
+    "pin_address": "8534 Concord Center Drive, Englewood, CO 80112",
+    "pin_geocoder": "osm"
+  },
+  {
+    "id": "co-el-paso-broadstone-primestone",
+    "name": "Project Primestone (Vineyards Research Park)",
+    "owner": "Broadstone Net Lease",
+    "operator": "Emergent Data Centers",
+    "tier": "large",
+    "state": "CO",
+    "county": "El Paso County",
+    "town": "Colorado Springs",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 303000000,
+        "unit": "USD (Broadstone's stated value)",
+        "kind": "real",
+        "source": "https://pikespeakbulletin.org/?p=20887",
+        "date": "2026-08-17"
+      },
+      "power_mw": {
+        "value": 200,
+        "unit": "MW (100 MW per building, two buildings; load study requested from Colorado Springs Utilities)",
+        "kind": "real",
+        "source": "https://pikespeakbulletin.org/?p=20887",
+        "date": "2026-08-17"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 60,
+        "unit": "personnel (up to)",
+        "kind": "real",
+        "source": "https://pikespeakbulletin.org/?p=20887",
+        "date": "2026-08-17"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Colorado Springs Utilities",
+        "unit": "utility",
+        "kind": "real",
+        "source": "https://gazette.com/2026/10/11/appeals-filed-against-project-primestone-high-tech-gpu-testing-lab/",
+        "date": "2026-10-11"
+      },
+      "acres": {
+        "value": 33.8,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://pikespeakbulletin.org/?p=20887",
+        "date": "2026-08-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Six residents filed appeals of the city's administrative approval; hearing set for Nov 12, 2026",
+        "source": "https://gazette.com/2026/10/11/appeals-filed-against-project-primestone-high-tech-gpu-testing-lab/",
+        "date": "2026-10-11"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Appeals filed against Project Primestone high-tech GPU testing lab",
+        "outlet": "Colorado Springs Gazette",
+        "url": "https://gazette.com/2026/10/11/appeals-filed-against-project-primestone-high-tech-gpu-testing-lab/",
+        "date": "2026-10-11",
+        "tone": "bad"
+      },
+      {
+        "title": "Project Primestone isn't a data center - it will just look and feel like one",
+        "outlet": "Pikes Peak Bulletin",
+        "url": "https://pikespeakbulletin.org/?p=20887",
+        "date": "2026-08-17",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "3819 Janitell Rd., Southside Colorado Springs (Vineyard Property urban renewal area), next to T5@Colorado. Two 110,000 sq ft buildings for pre-production GPU burn-in testing for an unnamed 'Fortune 20' tenant; developers' project statement says it is 'not a data center', but Broadstone's CEO said it will 'look and feel like a data center'; included because it is a 100-200 MW GPU compute facility. Land entity ERCOR Janitell Road, LLC (Broadstone affiliate); Prime Stone Group X LLC (reported Sansone Development subsidiary) acquired the site. Gazette (2026-10-11): administratively approved Sept 21, 2026, building permit issued Sept 30, 2026. City and PPRBD records not read. Address not geocoded (Census geocoder down 2026-10-28). Promoted from lead co-el-paso-broadstone-primestone."
   }
 ]

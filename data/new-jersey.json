@@ -988,8 +988,8 @@
     "state": "NJ",
     "county": "Hudson County",
     "town": "Weehawken",
-    "lat": null,
-    "lng": null,
+    "lat": 40.76025,
+    "lng": -74.026118,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -1032,7 +1032,10 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Weehawken EWR2 on the Hudson River waterfront: 199,110 sq ft raised floor, 45.7 MW utility power (https://www.csquare.com/data-centers/new-york-new-jersey). Trackers give 300 Boulevard East (not confirmed by company). Promoted from lead nj-hudson-centersquare-weehawken. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Weehawken EWR2 on the Hudson River waterfront: 199,110 sq ft raised floor, 45.7 MW utility power (https://www.csquare.com/data-centers/new-york-new-jersey). Centersquare's EWR spec sheet (checked 2026-10-28) gives 300 JFK Blvd East and 1919 Park Avenue, Weehawken, NJ 07086; Hudson County confirmed. Pin is 1919 Park Avenue (OSM could not find 300 JFK Blvd East). Promoted from lead nj-hudson-centersquare-weehawken. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-EWR-SpecSheet.pdf",
+    "pin_address": "1919 Park Avenue, Weehawken, NJ 07086",
+    "pin_geocoder": "osm"
   },
   {
     "id": "nj-hudson-centersquare-secaucus-ewr5",
@@ -1043,8 +1046,8 @@
     "state": "NJ",
     "county": "Hudson County",
     "town": "Secaucus",
-    "lat": null,
-    "lng": null,
+    "lat": 40.78617,
+    "lng": -74.0692821,
     "stage": "running",
     "announced": null,
     "confidence": "medium",
@@ -1087,6 +1090,95 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Secaucus EWR5, off the Lincoln Tunnel: 59,572 sq ft raised floor, 26.3 MW utility power (https://www.csquare.com/data-centers/new-york-new-jersey). Different owner from the Equinix and CoreSite Secaucus records. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Secaucus EWR5, off the Lincoln Tunnel: 59,572 sq ft raised floor, 26.3 MW utility power (https://www.csquare.com/data-centers/new-york-new-jersey). Different owner from the Equinix and CoreSite Secaucus records. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-EWR-SpecSheet.pdf",
+    "pin_address": "15 Enterprise Avenue North, Secaucus, NJ 07094",
+    "pin_geocoder": "osm"
+  },
+  {
+    "id": "nj-gloucester-hexa-williamstown",
+    "name": "Hexa Builders data center, Black Horse Pike (Williamstown)",
+    "owner": "Hexa Builders",
+    "operator": null,
+    "tier": "large",
+    "state": "NJ",
+    "county": "Gloucester County",
+    "town": "Monroe Township",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Monroe Township rejected Hexa's application (May 2026) and enacted a township-wide data center ban; Hexa sued for $300M (state court, June 2026; removed to federal court in Camden July 6, 2026; township moved to dismiss)",
+        "source": "https://www.inquirer.com/south-jersey/monroe-new-jersey-data-center-ban-lawsuit-20260717.html",
+        "date": "2026-07-17"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Monroe data center ban lawsuit",
+        "outlet": "Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/south-jersey/monroe-new-jersey-data-center-ban-lawsuit-20260717.html",
+        "date": "2026-07-17",
+        "tone": "neutral"
+      },
+      {
+        "title": "Monroe Township data center lawsuit and ban",
+        "outlet": "Philadelphia Inquirer",
+        "url": "https://www.inquirer.com/south-jersey/monroe-township-data-center-lawsuit-ban-collingswood-20260805.html",
+        "date": "2026-08-05",
+        "tone": "neutral"
+      },
+      {
+        "title": "Hexa Builders Monroe Township lawsuit",
+        "outlet": "New Jersey 101.5",
+        "url": "https://nj1015.com/hexa-builders-monroe-township-lawsuit/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Data center fight moves to NJ courts, with developers blaming local bans on 'public hysteria'",
+        "outlet": "New Jersey Monitor",
+        "url": "https://newjerseymonitor.com/?p=24758",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "About 1 million sq ft data center proposed at 3043 Black Horse Pike, Williamstown section of Monroe Township, Gloucester County (Inquirer, NJ101.5, NJ Monitor; read via search summaries 2026-10-28). Township repealed earlier approvals, called the application incomplete and banned data centers township-wide; Hexa's 102-page, 20-count complaint seeks $300M in damages (a damages claim, not the project cost, so investment_usd is null). Federal docket D.N.J. (filed/removed July 6, 2026). No MW figure published; counted as large on the ~1M sq ft size. Promoted from lead nj-gloucester-hexa-williamstown."
   }
 ]

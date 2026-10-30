@@ -126,5 +126,90 @@
     "pin_address": "784 Hamburg Rd, New Castle, DE",
     "pin_geocoder": "osm",
     "pin_precision": "address"
+  },
+  {
+    "id": "de-kent-unknown-harrington-logistics",
+    "name": "Former Harrington Logistics data center proposal",
+    "owner": null,
+    "operator": null,
+    "tier": "large",
+    "state": "DE",
+    "county": "Kent County",
+    "town": "Harrington",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 24,
+        "unit": "MW (proposed)",
+        "kind": "real",
+        "source": "https://technical.ly/civics/harrington-rejects-data-center-while-mystery-delaware-project-lingers",
+        "date": "2026-08-20"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Harrington City Council voted unanimously (Aug 17, 2026) against the ordinance/zoning change that would have allowed data centers in city limits, blocking this proposal",
+        "source": "https://www.delawarepublic.org/science-health-tech/2026-08-18/harrington-shoots-down-ordinance-that-would-allow-data-centers-in-city-limits",
+        "date": "2026-08-18"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Harrington rejects data center while mystery Delaware project lingers",
+        "outlet": "Technical.ly",
+        "url": "https://technical.ly/civics/harrington-rejects-data-center-while-mystery-delaware-project-lingers",
+        "date": "2026-08-20",
+        "tone": "neutral"
+      },
+      {
+        "title": "Harrington shoots down ordinance that would allow data centers in city limits",
+        "outlet": "Delaware Public Media",
+        "url": "https://www.delawarepublic.org/science-health-tech/2026-08-18/harrington-shoots-down-ordinance-that-would-allow-data-centers-in-city-limits",
+        "date": "2026-08-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "Harrington City Council rejects data center ordinance after heated community meeting",
+        "outlet": "WBOC",
+        "url": "https://www.wboc.com/news/harrington-city-council-rejects-data-center-ordinance-after-heated-community-meeting/video_3bbd706a-76fe-5bcb-8975-2fb45ff4dd7c.html",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Proposed 24 MW data center at the former Harrington Logistics property, Harrington (Kent County). Developer not named in the news read (a tracker names Maguire Hayden; not used). Council had deferred Ordinance 25-08 (data centers as conditional use in manufacturing zones) on Dec 15, 2025, then rejected the zoning change Aug 17, 2026. Separate from the unnamed 100 MW Kent County load in Delmarva's queue (lead de-kent-harrington-100mw). Read via search summaries 2026-10-28. Promoted from lead de-kent-harrington-logistics-24mw."
   }
 ]

@@ -1800,5 +1800,170 @@
       "news": "2026-10-15"
     },
     "notes": "Vision Park, south of 360th St. Microsoft confirmed as end user but declined to discuss plans. Trackers report ~415 acres and $420M; not verified. Only one news source read; Van Meter city workshop packet (3-23-26) cited by tracker not read."
+  },
+  {
+    "id": "ia-dallas-copt-van-meter",
+    "name": "COPT Defense data center shell campus near Des Moines (Van Meter)",
+    "owner": "COPT Defense Properties",
+    "operator": null,
+    "tier": "large",
+    "state": "IA",
+    "county": "Dallas County",
+    "town": "Van Meter",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-10-28",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 1000,
+        "unit": "MW (planned capacity)",
+        "kind": "estimate",
+        "source": "https://d1io3yog0oux5.cloudfront.net/_4042c7bd5d961b2321e9b2739a90d0af/copt/news/2024-10-28_COPT_Defense_Acquires_Land_for_Data_Center_Shell_516.pdf",
+        "date": "2024-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 365,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://d1io3yog0oux5.cloudfront.net/_4042c7bd5d961b2321e9b2739a90d0af/copt/news/2024-10-28_COPT_Defense_Acquires_Land_for_Data_Center_Shell_516.pdf",
+        "date": "2024-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Acquired a 365-acre land parcel near Des Moines, Iowa to expand its data center shell program; the site can accommodate approximately 3.3 million square feet, supported by an estimated 1 gigawatt of power capacity.",
+        "source": "https://d1io3yog0oux5.cloudfront.net/_4042c7bd5d961b2321e9b2739a90d0af/copt/news/2024-10-28_COPT_Defense_Acquires_Land_for_Data_Center_Shell_516.pdf",
+        "date": "2024-10-28"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {},
+    "notes": "COPT Defense press release (2024-10-28): bought a 365-acre parcel near Des Moines in late September 2024 for $32M (land price) to expand its data center shell program; existing zoning allows data centers; about 3.3 million sq ft supported by an estimated 1 GW. COPT's 2025 10-K land table lists 365 acres / 3.3M sq ft of data center shell land. Town and county (Van Meter, Dallas County) from DCD reporting, not the release. COPT builds its shells for one Fortune 100 cloud customer (10-K), not named. Promoted from lead ia-dallas-copt-van-meter."
+  },
+  {
+    "id": "ia-adair-applied-digital",
+    "name": "Applied Digital Adair data center",
+    "owner": "Applied Digital",
+    "operator": "Applied Digital",
+    "tier": "large",
+    "state": "IA",
+    "county": "Adair County",
+    "town": "Adair",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-04-02",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 1500000000,
+        "unit": "USD (company said $1-1.5 billion construction cost; upper figure)",
+        "kind": "real",
+        "source": "https://www.adaircounty.iowa.gov/files/meetings/2024-04-02_minutes_4647.pdf",
+        "date": "2024-04-02"
+      },
+      "power_mw": {
+        "value": 200,
+        "unit": "MW (with potential to grow)",
+        "kind": "real",
+        "source": "https://www.adaircounty.iowa.gov/files/meetings/2024-04-02_minutes_4647.pdf",
+        "date": "2024-04-02"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 70,
+        "unit": "jobs (company said 40 to 70)",
+        "kind": "real",
+        "source": "https://www.adaircounty.iowa.gov/files/meetings/2024-04-02_minutes_4647.pdf",
+        "date": "2024-04-02"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Lance Cummins and Nick Phillips, Applied Digital, ... told the Board that they are currently working on a potential site in Adair to build a 200-megawatt data center with potential to grow ... The construction cost of the project would be a billion to a billion and a half dollars.",
+        "source": "https://www.adaircounty.iowa.gov/files/meetings/2024-04-02_minutes_4647.pdf",
+        "date": "2024-04-02"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Adair County supervisors held hearings on Ordinance #40 regulating data center placement and setbacks after residents' concerns (motion not to proceed failed 2-3; setbacks revised)",
+        "source": "https://www.adaircounty.iowa.gov/files/meetings/2024-04-24_minutes_5812.pdf",
+        "date": "2024-04-24"
+      },
+      {
+        "what": "Adair County Board of Supervisors agenda item: moratorium on the development and operation of data centers and high-density computing facilities (adopted March 18, 2026 per reports)",
+        "source": "https://adaircounty.iowa.gov/files/meetings/2026-03-18_agenda_board_of_supervisors_87466.pdf",
+        "date": "2026-03-18"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Applied Digital faces opposition to planned data center in Adair County, Iowa",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/applied-digital-faces-opposition-to-planned-data-center-in-adair-county-iowa/",
+        "date": null,
+        "tone": "bad"
+      },
+      {
+        "title": "County supervisors hear data center concerns",
+        "outlet": "Adair County Free Press (Creston News)",
+        "url": "https://www.crestonnews.com/adair-county-free-press/2024/04/17/county-supervisors-hear-data-center-concerns",
+        "date": "2024-04-17",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Adair County supervisors' minutes (2024-04-02): Applied Digital described a 200 MW data center near Adair, a 300,000 sq ft first building with a second later, 40-70 employees, $1-1.5B construction cost, own water hauled in and 'own electric grid'. Trackers place it on the 1200 block of Fallow Avenue next to a NextEra substation (not verified). The 2024-04-24 minutes say the company called it 'very early' with no plans yet. County adopted a temporary moratorium on data centers in March 2026; whether Applied Digital is still pursuing the site was not found, so stage is announced (could be stalled). Promoted from lead ia-adair-applied-digital."
   }
 ]

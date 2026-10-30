@@ -618,5 +618,254 @@
     },
     "pin_source": "https://services1.arcgis.com/99lidPhWCzftIe9K/arcgis/rest/services/DAQPermitCompApproval/FeatureServer/0/query?outFields=*&outSR=4326&f=json&where=DAQ_ID%3D16281",
     "pin_address": "Joule Capital Partners LLC - Site #1 Data Center, 4000 ft south of West 11000 N Street, Fillmore area UT (Utah DAQ approval order site DAQ_ID 16281 point; Sites #2-#6 also permitted nearby)"
+  },
+  {
+    "id": "ut-salt-lake-oracle-west-jordan",
+    "name": "Oracle Utah Compute Center (Project Sequoia), West Jordan",
+    "owner": "Oracle",
+    "operator": "Oracle",
+    "tier": "large",
+    "state": "UT",
+    "county": "Salt Lake County",
+    "town": "West Jordan",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": "2008-05",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 285000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.datacenterknowledge.com/operations-and-management/oracle-confirms-285m-utah-data-center",
+        "date": "2008-08"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Oracle breaks ground on new facility in West Jordan",
+        "outlet": "KSL",
+        "url": "https://www.ksl.com/article/4610166/oracle-breaks-ground-on-new-facility-in-west-jordan",
+        "date": "2008-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Oracle Confirms $285M Utah Data Center",
+        "outlet": "Data Center Knowledge",
+        "url": "https://www.datacenterknowledge.com/operations-and-management/oracle-confirms-285m-utah-data-center",
+        "date": "2008-08",
+        "tone": "neutral"
+      },
+      {
+        "title": "Oracle Resumes $300 Million Utah Project",
+        "outlet": "Data Center Knowledge",
+        "url": "https://www.datacenterknowledge.com/operations-and-management/oracle-resumes-300-million-utah-project",
+        "date": "2010",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Promoted from lead ut-salt-lake-oracle-west-jordan. Oracle picked West Jordan in May 2008 and broke ground in October 2008 on a ~179,000 sq ft, $285M 'compute center' built in four 'super cell' modules; work halted in 2009 (Sun acquisition) and resumed in 2010. Trackers list it as operational since about 2012 at 6136 W 10120 S, ~28 MW; no primary source for the opening date or current MW was found, so 'running' rests on trackers plus the construction history. Oracle's FY2026 10-K says substantially all of its ~181 cloud data center locations are leased, so whether Oracle still owns this one is unconfirmed. News dates are approximate (year or month only)."
+  },
+  {
+    "operator": "DataBank",
+    "tier": "large",
+    "lat": 40.480638,
+    "lng": -111.906358,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 45.9,
+        "unit": "MW critical IT load (SLC2 3.25 + SLC3 7 + SLC4 3.67 + SLC5 10 + SLC6 22)",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/salt-lake-city/granite-point-campus/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "66 MW on-site substation",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/salt-lake-city/granite-point-campus/",
+        "date": "2026-10-28"
+      },
+      "acres": {
+        "value": 23,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/salt-lake-city/granite-point-campus/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Five data centers on 14850-14944 S Pony Express Rd, Bluffdale (257,770 IT sq ft); SLC6 (14870 S Pony Express Road, 88,250 IT sq ft, 22 MW) is the newest. Company page checked 2026-10-28; pin is SLC6 (OSM, Salt Lake County). Not the NSA Utah Data Center (also Bluffdale).",
+    "id": "ut-salt-lake-databank-granite-point",
+    "name": "DataBank Granite Point Campus (SLC2-SLC6)",
+    "owner": "DataBank",
+    "state": "UT",
+    "county": "Salt Lake County",
+    "town": "Bluffdale",
+    "stage": "running",
+    "pin_source": "https://www.databank.com/data-centers/salt-lake-city/granite-point-campus/",
+    "pin_address": "14870 S Pony Express Road, Bluffdale, UT 84065",
+    "pin_geocoder": "osm"
+  },
+  {
+    "id": "ut-millard-creekstone-delta-gigasite",
+    "name": "Creekstone Delta Gigasite",
+    "owner": "Creekstone Energy",
+    "operator": null,
+    "tier": "large",
+    "state": "UT",
+    "county": "Millard County",
+    "town": "Delta",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 17082408000,
+        "unit": "USD over 20 years",
+        "kind": "real",
+        "source": "https://business.utah.gov/?p=87333",
+        "date": "2026-04-09"
+      },
+      "power_mw": {
+        "value": 10000,
+        "unit": "MW (planned, 10 GW)",
+        "kind": "real",
+        "source": "https://business.utah.gov/?p=87333",
+        "date": "2026-04-09"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 106,
+        "unit": "new jobs",
+        "kind": "real",
+        "source": "https://business.utah.gov/?p=87333",
+        "date": "2026-04-09"
+      },
+      "jobs_actual": null,
+      "tax_break": {
+        "value": "50% REDTIF post-performance state tax credit for 20 years (projected new state tax revenue $344,381,185)",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://business.utah.gov/?p=87333",
+        "date": "2026-04-09"
+      },
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Creekstone Energy, LLC Commits $17 Billion to Millard County Data Center Project ... began construction late last year in Millard County.",
+        "source": "https://business.utah.gov/?p=87333",
+        "date": "2026-04-09"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "World's largest data center campus could be coming to central Utah",
+        "outlet": "Deseret News",
+        "url": "https://www.deseret.com/business/2025/08/15/worlds-largest-data-center-campus-could-be-coming-to-central-utah/",
+        "date": "2025-08-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Creekstone Energy closes funding round to advance world's largest data center campus in Utah",
+        "outlet": "KSL",
+        "url": "https://www.ksl.com/article/51403916/creekstone-energy-closes-funding-round-to-advance-worlds-largest-data-center-campus-in-utah",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer of Delta data center announces 'revolutionary' tech to turn natural gas into water",
+        "outlet": "Utah News Dispatch",
+        "url": "https://utahnewsdispatch.com/?p=19618",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Utah Governor's Office of Economic Opportunity (2026-04-09): $17.08B capital investment over 20 years, 106 jobs, 10 GW planned near Delta, construction began late 2025; 50% REDTIF credit for 20 years. Company/trade reports: 1,100+ acres (trackers: Phase 1 220 MW on 1,143 acres), on-site gas (about 300 MW by 2027), a 13,000-acre, 1+ GW solar lease (March 2026), BluSky AI agreement for up to 50 MW (Aug 2025). The 'building' stage reflects GOEO's statement; early work reported is a gas connection, not data halls. Promoted from lead ut-millard-creekstone-delta."
   }
 ]

@@ -681,12 +681,30 @@
         "source": "https://kentuckylantern.com/2026/07/22/developer-proposes-hyperscale-data-center-at-the-site-at-former-eastern-kentucky-steel-mill/",
         "date": "2026-07-22"
       },
-      "jobs_promised_perm": null,
+      "jobs_promised_perm": {
+        "value": 200,
+        "unit": "permanent jobs (more than 200 direct full-time at full build-out; about $30M annual payroll)",
+        "kind": "real",
+        "source": "https://webgen1files1.revize.com/russellky/Project_Ashland_Municipal_Data_Center_Due_Diligence_Questionnaire_Answered%20(FINAL).pdf",
+        "date": "2026-07-22"
+      },
       "jobs_promised_build": null,
       "power_source": null,
-      "utility": null,
+      "utility": {
+        "value": "Kentucky Power (AEP-KY); draft Phase 1 letter of agreement for 155 MW, reconnecting an existing 138 kV feed, load ramp from Nov 1, 2027",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://webgen1files1.revize.com/russellky/Project_Ashland_Municipal_Data_Center_Due_Diligence_Questionnaire_Answered%20(FINAL).pdf",
+        "date": "2026-07-22"
+      },
       "cooling_type": null,
-      "water_use": null,
+      "water_use": {
+        "value": 150000,
+        "unit": "gallons per day (developer estimate of 100,000-150,000 at full 2,000 MW)",
+        "kind": "estimate",
+        "source": "https://webgen1files1.revize.com/russellky/Project_Ashland_Municipal_Data_Center_Due_Diligence_Questionnaire_Answered%20(FINAL).pdf",
+        "date": "2026-07-22"
+      },
       "tax_break": null,
       "community_deal": null,
       "jobs_actual": null,
@@ -716,10 +734,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15",
+      "metrics": "2026-10-28",
       "news": "2026-10-15"
     },
-    "notes": "Eight two-story buildings; $8-12 billion on computing infrastructure; up to 2 GW. Company answered the City of Russell's due-diligence questionnaire, posted on the city website (https://webgen1files1.revize.com/russellky/Project_Ashland_Municipal_Data_Center_Due_Diligence_Questionnaire_Answered%20(FINAL).pdf). The former AK Steel mill sits between Ashland and Russell; county assignment (Greenup) follows the Lantern map and the City of Russell's role, check parcel records. investment_usd is the low end of the stated $8-12B range."
+    "notes": "Eight two-story buildings; $8-12 billion on computing infrastructure; up to 2 GW. Company answered the City of Russell's due-diligence questionnaire, posted on the city website (https://webgen1files1.revize.com/russellky/Project_Ashland_Municipal_Data_Center_Due_Diligence_Questionnaire_Answered%20(FINAL).pdf). The former AK Steel mill sits between Ashland and Russell; county assignment (Greenup) follows the Lantern map and the City of Russell's role, check parcel records. investment_usd is the low end of the stated $8-12B range. Wave 4 (2026-10-28): County question settled as far as records allow. The developer's answers to the City of Russell questionnaire (acquisition entity RDC KY, LLC) say 'a majority of the data center buildings are planning in the city of Russell and the unincorporated area of Boyd County' and that 'the property spans jurisdictional boundaries'; Rubix will coordinate with Greenup County Emergency Management. So the campus straddles Greenup County (City of Russell) and Boyd County. County kept as Greenup County (the Census county of the lead local government, Russell); Boyd County share noted here. Questionnaire also gives about 500 acres (450 buildable), phase 1 of about 155 MW ramping to about 2,000 MW total (about 1,400 MW IT), eight two-story buildings, $8-12B before GPUs, about $40M a year in local property taxes at full build-out (developer estimate). The questionnaire date is not printed; it was posted by 2026-07-22 (cited by the Kentucky Lantern that day)."
   },
   {
     "id": "ky-jefferson-poe-powerhouse-camp-ground-road",
@@ -1169,5 +1187,189 @@
       "news": "2026-10-15"
     },
     "notes": "Original plan (March 2025): 2 million sq ft, eight buildings, 600 MW, $6B on 267 acres off Highway 53. June 2025: moved to a 30-acre drive-in theater site at 3210 DW Griffith Lane between LaGrange and Buckner, next to LG&E's Buckner substation, at reduced size (new size not captured). Metrics left null because the published figures describe the abandoned original site. Current status after mid-2025 not confirmed; Lantern map (Aug 2026) still lists it."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Kentucky Public Service Commission denied the Kentucky Power discounted-rate contract for the Ebon facility (case 2022-00387, order 2023-08-28: 'Kentucky Power's proposed Contract with Ebon is denied'); intervenors included the Attorney General/KIUC, Mountain Association, Kentuckians for the Commonwealth, Appalachian Citizens' Law Center, Sierra Club and Kentucky Resources Council",
+        "source": "https://psc.ky.gov/pscscf/2022%20Cases/2022-00387/20230828_PSC_ORDER.pdf",
+        "date": "2023-08-28"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Regulators reject Kentucky Power contract for $250M cryptomining facility",
+        "outlet": "Louisville Public Media",
+        "url": "https://lpm.org/news/2023-08-29/regulators-reject-kentucky-power-contract-for-250m-cryptomining-facility",
+        "date": "2023-08-29",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "id": "ky-lawrence-ebon-big-sandy",
+    "name": "Ebon International crypto mining complex at Big Sandy plant",
+    "owner": "Ebon International",
+    "state": "KY",
+    "county": "Lawrence County",
+    "town": "Louisa",
+    "stage": "blocked",
+    "announced": "2022-08-23",
+    "confidence": "high",
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Kentucky Power and Ebon International signed an economic development contract in August 2022 for a crypto mining / computing complex of up to 250 MW on land leased from Kentucky Power at the Big Sandy Generating Station near Louisa. The PSC denied the contract on 2023-08-28, finding Kentucky Power lacked capacity and the deal would likely raise other customers' costs. Contract executed 2022-08-23 (PSC order). Whether Ebon went ahead on other terms was not checked; stage 'blocked' reflects the regulator denial. News: Louisville Public Media 2023-08-29 (https://lpm.org/news/2023-08-29/regulators-reject-kentucky-power-contract-for-250m-cryptomining-facility).",
+    "metrics": {
+      "investment_usd": {
+        "value": 250000000,
+        "unit": "USD (Kentucky Power later testimony; first stated as about $50 million)",
+        "kind": "real",
+        "source": "https://psc.ky.gov/pscscf/2022%20Cases/2022-00387/20230828_PSC_ORDER.pdf",
+        "date": "2023-08-28"
+      },
+      "power_mw": {
+        "value": 250,
+        "unit": "MW expected load (100 MW first two years, 250 MW after; 25 MW firm, 225 MW interruptible)",
+        "kind": "real",
+        "source": "https://psc.ky.gov/pscscf/2022%20Cases/2022-00387/20230828_PSC_ORDER.pdf",
+        "date": "2023-08-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 100,
+        "unit": "jobs (Ebon expected 50 to 100; contract addendum required at least 25)",
+        "kind": "real",
+        "source": "https://psc.ky.gov/pscscf/2022%20Cases/2022-00387/20230828_PSC_ORDER.pdf",
+        "date": "2023-08-28"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Kentucky Power (AEP); land leased to Ebon by Kentucky Power adjacent to the Big Sandy generating station",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://psc.ky.gov/pscscf/2022%20Cases/2022-00387/20230828_PSC_ORDER.pdf",
+        "date": "2023-08-28"
+      },
+      "acres": null
+    }
+  },
+  {
+    "id": "ky-pike-md-squared-pikeville",
+    "name": "MD Squared Power data center, Kentucky Enterprise Industrial Park",
+    "owner": "MD Squared Power LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "KY",
+    "county": "Pike County",
+    "town": "Pikeville",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-06-05",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 250000000,
+        "unit": "USD (initial phase, 'exceeding')",
+        "kind": "real",
+        "source": "https://pikevilleky.gov/wp-content/uploads/2026/06/Pikeville-Press-Release-6.5.26.pdf",
+        "date": "2026-06-05"
+      },
+      "power_mw": {
+        "value": 30,
+        "unit": "MW initial phase (25-30 MW reported)",
+        "kind": "real",
+        "source": "https://www.wymt.com/2026/06/05/pikeville-signs-agreement-explore-data-center-development/",
+        "date": "2026-06-05"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": {
+        "value": 190,
+        "unit": "construction jobs (more than)",
+        "kind": "real",
+        "source": "https://pikevilleky.gov/wp-content/uploads/2026/06/Pikeville-Press-Release-6.5.26.pdf",
+        "date": "2026-06-05"
+      },
+      "jobs_promised_perm": {
+        "value": 40,
+        "unit": "permanent full-time jobs",
+        "kind": "real",
+        "source": "https://pikevilleky.gov/wp-content/uploads/2026/06/Pikeville-Press-Release-6.5.26.pdf",
+        "date": "2026-06-05"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "The City of Pikeville ... has signed a preliminary agreement, known as a Memorandum of Understanding (MOU), with MD Squared Power LLC ... to explore a potential data center development at the Kentucky Enterprise Industrial Park ... The initial phase of the proposed project represents a potential capital investment exceeding $250 million.",
+        "source": "https://pikevilleky.gov/wp-content/uploads/2026/06/Pikeville-Press-Release-6.5.26.pdf",
+        "date": "2026-06-05"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Pikeville signs agreement to explore data center development",
+        "outlet": "WYMT",
+        "url": "https://www.wymt.com/2026/06/05/pikeville-signs-agreement-explore-data-center-development/",
+        "date": "2026-06-05",
+        "tone": "neutral"
+      },
+      {
+        "title": "City of Pikeville announces review of a potential data center at KY Enterprise Industrial Park",
+        "outlet": "LEX18",
+        "url": "https://www.lex18.com/news/covering-kentucky/city-of-pikeville-announces-review-of-a-potential-data-center-at-ky-enterprise-industrial-park",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "City press release (2026-06-05): MOU signed April 20, 2026 with Lexington-based MD Squared Power LLC; 120-day exclusive negotiation; no land transferred; no final development agreement until an independent review is done and the City Commission approves it at a public meeting. Kentucky Enterprise Industrial Park is a ~190-acre city-owned park. The 120-day window ended about Aug 18, 2026; whether it was extended or a final agreement reached was not found. Opponents cited 100 MW for a full build (not confirmed). Promoted from lead ky-pike-md-squared-pikeville."
   }
 ]

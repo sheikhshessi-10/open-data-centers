@@ -321,7 +321,13 @@
       "community_deal": "not_asked"
     },
     "official_statements": [],
-    "opposition": [],
+    "opposition": [
+      {
+        "what": "Sierra Club and public comments plus a Change.org petition (123 signatures) demanding emission controls on the 150 diesel generators during the Georgia EPD air permit review",
+        "source": "https://air.gaepd.org/Permits/View/ON-29899",
+        "date": "2026-05-22"
+      }
+    ],
     "scrutiny": [],
     "news": [
       {
@@ -334,9 +340,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28",
+      "opposition": "2026-10-28"
     },
-    "notes": "Equinix's first xScale campus in the Hampton area, about 40 miles from downtown Atlanta; Equinix said in Aug 2025 the site was being graded. Sold into the xScale JV (AMER 3) in Jan 2026 for $459M per Equinix 10-Q. Exact parcel not confirmed: may be the same land as Henderson Farms (ga-henry-southeast-property-henderson-farms) or Hampton Technology Park (ga-henry-hampton-technology-park). Hampton overlap check (2026-10-15), UNRESOLVED. For Equinix = Henderson Farms: both use Central Georgia EMC (Equinix deal per Data Centre Magazine, Aug 2026; Henderson Farms per DRI #4680) and both surfaced around March 2025. Against: trackers place Equinix at 1000 Site Parkway, about 3.6 miles from Henderson Farms (GA-20 W, parcel 039-01015000); sizes differ (Equinix reported 4 buildings and 240 MW vs 3 x 195,000 sq ft and 200 MW); the Henderson Farms DRI was filed in March 2026 for Southeast Property Holdings, after Equinix had sold its campus into the xScale JV (Jan 2026). Hampton Technology Park (Lower Woolsey Road, Georgia Power, 1,500 MW, filed Feb 2026) is probably a third, separate campus. A Henry County parcel owner lookup would settle it. Pass 3 (2026-10-15): DRI forms re-read: Hampton Technology Park is parcels 003-01042003 and 003-01042000 (DRI #4624); Henderson Farms data center is parcel 039-01015000 on GA-20 W (DRI #4680). Those two are different land, so they are separate campuses. Equinix's parcel is still unknown (only trackers give 1000 Site Parkway); neither DRI names Equinix. No merge."
+    "notes": "Equinix's first xScale campus in the Hampton area, about 40 miles from downtown Atlanta; Equinix said in Aug 2025 the site was being graded. Sold into the xScale JV (AMER 3) in Jan 2026 for $459M per Equinix 10-Q. Exact parcel not confirmed: may be the same land as Henderson Farms (ga-henry-southeast-property-henderson-farms) or Hampton Technology Park (ga-henry-hampton-technology-park). Hampton overlap check (2026-10-15), UNRESOLVED. For Equinix = Henderson Farms: both use Central Georgia EMC (Equinix deal per Data Centre Magazine, Aug 2026; Henderson Farms per DRI #4680) and both surfaced around March 2025. Against: trackers place Equinix at 1000 Site Parkway, about 3.6 miles from Henderson Farms (GA-20 W, parcel 039-01015000); sizes differ (Equinix reported 4 buildings and 240 MW vs 3 x 195,000 sq ft and 200 MW); the Henderson Farms DRI was filed in March 2026 for Southeast Property Holdings, after Equinix had sold its campus into the xScale JV (Jan 2026). Hampton Technology Park (Lower Woolsey Road, Georgia Power, 1,500 MW, filed Feb 2026) is probably a third, separate campus. A Henry County parcel owner lookup would settle it. Pass 3 (2026-10-15): DRI forms re-read: Hampton Technology Park is parcels 003-01042003 and 003-01042000 (DRI #4624); Henderson Farms data center is parcel 039-01015000 on GA-20 W (DRI #4680). Those two are different land, so they are separate campuses. Equinix's parcel is still unknown (only trackers give 1000 Site Parkway); neither DRI names Equinix. No merge. Wave 4 (2026-10-28): Equinix is NOT Henderson Farms (settled); Equinix vs Hampton Technology Park is side by side and still unresolved. Georgia EPD air permit 7374-151-0068-E-01-0 (issued 2026-06-30, application 29899 filed 2025-10-03) is for 'Equinix Atlanta Data Center, LLC' at 1100 Site Parkway, Hampton GA 30228 (Henry County, AIRS 151-00068): 149 diesel emergency generators plus a fire pump across four buildings, Title V source with a 249 tpy NOx cap. Its air-model receptor points (UTM 16N about 749,700-749,880 E / 3,694,860-3,695,260 N, i.e. about 33.365 N, -84.315 W) sit beside Lower Woolsey Road, about 3.5 miles west of the Henderson Farms land (GA-20 W at McDonough Street, parcels 039-01015000 etc.). So Equinix is NOT Henderson Farms. It is close to the Hampton Technology Park area (DRI #4624, Lower Woolsey Road, parcels 003-01042003/003-01042000), but that DRI names a different owner (Hampton Technology Park Owner, LLC), a different utility (Georgia Power, not Central Georgia EMC) and five buildings on 603 acres; kept separate on owner, utility and size, but the two may share land; a Henry County parcel lookup for 1100 Site Parkway would settle it. A Change.org petition with 123 signatures asked for emission controls on the 150 generators (cited in the EPD narrative)."
   },
   {
     "id": "ga-rockdale-grind-capital-rockforge",
@@ -3548,7 +3555,7 @@
     "tier": "large",
     "state": "GA",
     "county": "Douglas County",
-    "town": null,
+    "town": "Lithia Springs",
     "lat": null,
     "lng": null,
     "stage": "building",
@@ -3603,9 +3610,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "Governor's 2017 release: 1M+ sq ft metro Atlanta campus in Douglas County, possibly several million sq ft across two sites. Switch page describes a 2,000+ acre expansion campus and shows KEEP 2.0 construction video. Stage set to 'building' because the company page uses future tense; some buildings may already run. Switch's separate Bartow filing is ga-bartow-switch-atlanta-north."
+    "notes": "Governor's 2017 release: 1M+ sq ft metro Atlanta campus in Douglas County, possibly several million sq ft across two sites. Switch page describes a 2,000+ acre expansion campus and shows KEEP 2.0 construction video. Stage set to 'building' because the company page uses future tense; some buildings may already run. Switch's separate Bartow filing is ga-bartow-switch-atlanta-north. Wave 4 (2026-10-28): Stage checked against Georgia EPD air permits for 'The Keep Campus' (AIRS 097-00091, owner Switch Ltd.), 1-4 Switch Way and 580 Douglas Hills Road, Lithia Springs (Douglas County). Permits: S-01-0 (2018-02-09), S-01-1 (2019-06-28, corporate office generator), S-01-2 (2022-01-31), S-01-3 (2025-04-15, application 29449). The 2024 narrative lists 'Reduced/Existing' generators at 1 Switch Way, 'Updated' generators at 3 Switch Way and 'New' generators at 2 and 4 Switch Way. So building 1 (1 Switch Way) has existing equipment and buildings 2-4 are being added: stage stays 'building'; no official source says when building 1 began serving customers."
   },
   {
     "id": "ga-fayette-qts-fayetteville",
@@ -3931,7 +3938,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "DRI #4624. Lower Woolsey Road; five buildings, about 4M sq ft. End user not named. Probably not Equinix's site: Equinix's Hampton campus is served by Central Georgia EMC and was being graded in 2025, while this DRI names Georgia Power and was filed Feb 2026 (checked 2026-10-15). Pass 3 (2026-10-15): Different land from Henderson Farms: DRI #4624 lists parcels 003-01042003 and 003-01042000; Henderson Farms DRI #4680 lists 039-01015000. Not tied to Equinix by any filing."
+    "notes": "DRI #4624. Lower Woolsey Road; five buildings, about 4M sq ft. End user not named. Probably not Equinix's site: Equinix's Hampton campus is served by Central Georgia EMC and was being graded in 2025, while this DRI names Georgia Power and was filed Feb 2026 (checked 2026-10-15). Pass 3 (2026-10-15): Different land from Henderson Farms: DRI #4624 lists parcels 003-01042003 and 003-01042000; Henderson Farms DRI #4680 lists 039-01015000. Not tied to Equinix by any filing. Wave 4 (2026-10-28): Equinix's permitted campus (1100 Site Parkway, Georgia EPD permit 7374-151-0068-E-01-0) lies near Lower Woolsey Road, so it is a neighbor of this park; kept separate because owner, utility and size differ (see ga-henry-equinix-xscale-hampton). No Georgia EPD air permit found under 'Hampton' as of 2026-10-28."
   },
   {
     "id": "ga-newton-aws-covington-alcovy",
@@ -4524,7 +4531,7 @@
     "town": "Cartersville",
     "lat": null,
     "lng": null,
-    "stage": "announced",
+    "stage": "permitted",
     "announced": "2023-08-29",
     "confidence": "high",
     "metrics": {
@@ -4576,9 +4583,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "DRI #4061 filed by the City of Cartersville; near Old Alabama Rd and Bates Rd; one ~1,620-ft-long building plus new on-site substation. No public update since the 2023 filing."
+    "notes": "DRI #4061 filed by the City of Cartersville; near Old Alabama Rd and Bates Rd; one ~1,620-ft-long building plus new on-site substation. No public update since the 2023 filing. Wave 4 (2026-10-28): Georgia EPD issued air permit 7375-015-0156-E-01-0 to 'The Keep 2 Campus' (AIRS 015-00156, owner Switch Ltd., Cartersville, Bartow County) on 2025-09-26 (application 29677 filed 2025-04-23): diesel emergency generators and a fire pump for a proposed greenfield campus, 249 tpy NOx cap, Title V after startup. Stage moved announced -> permitted on that permit. Source: https://air.gaepd.org/Permits/View/ON-29677"
   },
   {
     "id": "ga-coweta-bridgeport",
@@ -5807,7 +5814,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "North of GA-20 at McDonough Street. Conditional use permit for three 195,000 sq ft buildings and a substation (first data center approved in Henry County). Larger Henderson Farms plan with data center campus and training facility filed as DRI #4680 (Mar 24, 2026). Parent company unknown; may be the Equinix xScale Hampton site (ga-henry-equinix-xscale-hampton). 2026-10-15: may or may not be the Equinix xScale Hampton campus (same utility, Central Georgia EMC, but trackers place Equinix about 3.6 miles away and sizes differ); unresolved, see ga-henry-equinix-xscale-hampton notes. DRI #4680 data center parcel: 039-01015000 on GA-20 W. Pass 3 (2026-10-15): DRI #4680 Initial Form re-read: applicant Southern Consulting Services (McDonough); parcels 039-01015000, 039-01015004, 040-01004004 and 040-01004; no Equinix mention. Separate from Hampton Technology Park (different parcels). Equinix link still unresolved."
+    "notes": "North of GA-20 at McDonough Street. Conditional use permit for three 195,000 sq ft buildings and a substation (first data center approved in Henry County). Larger Henderson Farms plan with data center campus and training facility filed as DRI #4680 (Mar 24, 2026). Parent company unknown; may be the Equinix xScale Hampton site (ga-henry-equinix-xscale-hampton). 2026-10-15: may or may not be the Equinix xScale Hampton campus (same utility, Central Georgia EMC, but trackers place Equinix about 3.6 miles away and sizes differ); unresolved, see ga-henry-equinix-xscale-hampton notes. DRI #4680 data center parcel: 039-01015000 on GA-20 W. Pass 3 (2026-10-15): DRI #4680 Initial Form re-read: applicant Southern Consulting Services (McDonough); parcels 039-01015000, 039-01015004, 040-01004004 and 040-01004; no Equinix mention. Separate from Hampton Technology Park (different parcels). Equinix link still unresolved. Wave 4 (2026-10-28): Equinix question settled: Equinix's Hampton campus has its own Georgia EPD air permit at 1100 Site Parkway (permit 7374-151-0068-E-01-0, 2026-06-30), about 3.5 miles west near Lower Woolsey Road. Henderson Farms is a separate campus (see ga-henry-equinix-xscale-hampton)."
   },
   {
     "id": "ga-monroe-cloverleaf-rumble-technology-campus",
@@ -8145,9 +8152,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "DRI #3576 (Jan 2022): site clearing and grading for a future Microsoft data center at 0 Williams Road, Palmetto. Microsoft's local page says construction began April 2024 (Turner Construction) with completion estimated by early October 2025 (https://local.microsoft.com/blog/palmetto-datacenter-construction-update/, mid-2024). Whether it is now running is not confirmed. An earlier Palmetto filing 'Microsoft CCO06 Data Center' (DRI #3463, 2021) was terminated. Separate from Microsoft Union City ATL50 (ga-fulton-microsoft-union-city). Lat/lng from the DRI coordinates."
+    "notes": "DRI #3576 (Jan 2022): site clearing and grading for a future Microsoft data center at 0 Williams Road, Palmetto. Microsoft's local page says construction began April 2024 (Turner Construction) with completion estimated by early October 2025 (https://local.microsoft.com/blog/palmetto-datacenter-construction-update/, mid-2024). Whether it is now running is not confirmed. An earlier Palmetto filing 'Microsoft CCO06 Data Center' (DRI #3463, 2021) was terminated. Separate from Microsoft Union City ATL50 (ga-fulton-microsoft-union-city). Lat/lng from the DRI coordinates. Wave 4 (2026-10-28): Stage checked against Georgia EPD air permits for 'Microsoft Corporation - CCO06 Facility' (AIRS 121-00968), 0 Williams Road, Palmetto (Fulton County). Permit S-01-0 (2022-10-26): 21 generators for building 1, installed 2023; S-01-1 (2024-07-10): 17 more for building 2 (2025); E-02-0 (2025-06-04, application 29582): 83 more for buildings 3-5 (2025), campus becomes a Title V source with a 249 tpy NOx cap. So building 1 has had generators since 2023 and buildings 3-5 were being added in 2025: stage stays 'building' (whole campus not finished; no source says buildings are serving customers). CCO06 is the facility name Microsoft used for this Palmetto site (the 2021 DRI #3463 was also 'CCO06')."
   },
   {
     "id": "ga-fulton-databank-atl4",
@@ -8390,8 +8397,8 @@
     "state": "GA",
     "county": "Douglas County",
     "town": "Lithia Springs",
-    "lat": null,
-    "lng": null,
+    "lat": 33.744052,
+    "lng": -84.581278,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -8434,7 +8441,10 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Lithia Springs ATL1: 102,421 sq ft raised floor, 81.5 MW utility power (https://www.csquare.com/data-centers/atlanta). Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Lithia Springs ATL1: 102,421 sq ft raised floor, 81.5 MW utility power (https://www.csquare.com/data-centers/atlanta). Address 375 Riverside Pkwy #100 and #200, Lithia Springs, GA 30122, per Centersquare's Atlanta spec sheet (checked 2026-10-28); OSM places the building in Douglas County, so the county is confirmed. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-ATL-SpecSheet.pdf",
+    "pin_address": "375 Riverside Pkwy, Lithia Springs, GA 30122",
+    "pin_geocoder": "osm"
   },
   {
     "id": "ga-fulton-microsoft-east-point",

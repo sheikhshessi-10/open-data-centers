@@ -1693,5 +1693,102 @@
       "news": "2026-10-15"
     },
     "notes": "No formal proposal filed. Landowners petitioned to annex 400+ acres into Mason; State Boundary Commission found the petition legally sufficient Oct 2026. A council member faces a recall."
+  },
+  {
+    "id": "mi-oakland-sansone-wixom",
+    "name": "Wixom Industrial One data center (30625 S. Wixom Road)",
+    "owner": "Wixom Industrial One",
+    "operator": null,
+    "tier": "large",
+    "state": "MI",
+    "county": "Oakland County",
+    "town": "Wixom",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 55,
+        "unit": "acres (about; sources say 54-55)",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/city-officials-in-michigan-denied-request-to-lift-data-center-moratorium/",
+        "date": "2026"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Wixom City Council unanimously refused to waive its data center moratorium for the project (July 2026); developer sued the city in federal court in Detroit Aug 7, 2026",
+        "source": "https://whmi.com/news/article/developer-sues-city-of-wixom-over-data-center-moratorium",
+        "date": null
+      },
+      {
+        "what": "City data center moratorium ordinance (from March 2026)",
+        "source": "https://www.wixomgov.org/departments/construction-development-services-building/data-center-moratorium-ordinance",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Developer sues City of Wixom over data center moratorium",
+        "outlet": "WHMI",
+        "url": "https://whmi.com/news/article/developer-sues-city-of-wixom-over-data-center-moratorium",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "City officials in Michigan denied request to lift data center moratorium",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/city-officials-in-michigan-denied-request-to-lift-data-center-moratorium/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Michigan city rejects data center waiver request",
+        "outlet": "GovTech (TNS)",
+        "url": "https://govtech.com/products/michigan-city-rejects-data-center-waiver-request",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Wixom plans data center rules",
+        "outlet": "Planet Detroit",
+        "url": "https://planetdetroit.org/2026/03/wixom-plans-data-center-rules/",
+        "date": "2026-03",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Three buildings totaling 519,000+ sq ft (earlier reports: about 500,000 sq ft) on about 54-55 acres at 30625 S. Wixom Road, north of I-96. Developer Wixom Industrial One (Dennis Griffin) brought in St. Louis-based Sansone Group. No MW or dollar figure published; counted as large on building size. Read via search summaries 2026-10-28; lawsuit status after filing not found. Promoted from lead mi-oakland-sansone-wixom."
   }
 ]

@@ -1470,7 +1470,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "350 E Cermak Rd, 1,005,500 sq ft over 8 stories, 70+ network providers (https://www.digitalrealty.com/data-centers/americas/chicago/ord10). One of the largest carrier hotels in the US. Digital Realty also runs ORD11 at 1600 S Federal St (146,000 sq ft), not a separate record. Tenants include Equinix CH1 (5th floor, 107,295 sq ft), CH2 and CH4, all listed at 350 E Cermak Rd (https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch1); not separate records.",
+    "notes": "350 E Cermak Rd, 1,005,500 sq ft over 8 stories, 70+ network providers (https://www.digitalrealty.com/data-centers/americas/chicago/ord10). One of the largest carrier hotels in the US. Digital Realty also runs ORD11 at 600 South Federal Street (146,000 sq ft, 8 stories; the company calls it an extension of the 350 East Cermak carrier hub, https://www.digitalrealty.com/data-centers/americas/chicago/ord11; address corrected 2026-10-28), not a separate record. Tenants include Equinix CH1 (5th floor, 107,295 sq ft), CH2 and CH4, all listed at 350 E Cermak Rd (https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch1); not separate records.",
     "pin_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
     "pin_address": "350 E CERMAK RD, CHICAGO, IL, 60616"
   },
@@ -1572,7 +1572,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "9333, 9355 and 9377 Grand Ave; 110,000 + 224,500 + 130,500 sq ft (https://www.digitalrealty.com/data-centers/americas/chicago). Digital Realty also lists ORD23 in Northlake (186,500 sq ft). MW not published.",
+    "notes": "9333, 9355 and 9377 Grand Ave; 110,000 + 224,500 + 130,500 sq ft (https://www.digitalrealty.com/data-centers/americas/chicago). Digital Realty also lists ORD23 in Northlake (186,500 sq ft). MW not published. ORD23 (505 North Railroad Avenue, Northlake) is its own record, il-cook-digital-realty-northlake-ord23 (2026-10-28).",
     "pin_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
     "pin_address": "9377 GRAND AVE, FRANKLIN PARK, IL, 60131"
   },
@@ -2839,10 +2839,10 @@
     "operator": "Centersquare",
     "tier": "large",
     "state": "IL",
-    "county": "Cook County",
+    "county": "DuPage County",
     "town": "Elk Grove Village",
-    "lat": null,
-    "lng": null,
+    "lat": 41.992317,
+    "lng": -87.958232,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -2885,7 +2885,10 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Company page lists 111,906 sq ft raised floor. No street address given; Elk Grove Village lies mostly in Cook County, confirm the parcel (part of the village is in DuPage). Centersquare also lists ORD1 (Chicago, 32.8 MW, floors 4, 7 and 8 of an 8-story building), likely a tenant floor in an existing carrier hotel, so not added as its own record."
+    "notes": "Centersquare ORD2: 111,906 sq ft raised floor, 25.9 MW utility power, two-story purpose-built building 3 miles from O'Hare. Centersquare's ORD spec sheet (checked 2026-10-28) gives 2425 Busse Road, Elk Grove Village, IL 60007. OSM places that building in Addison Township, DuPage County, so the county was corrected from Cook to DuPage on 2026-10-28 (the record id still says 'cook'). ORD1 (350 East Cermak Road, Chicago, 32.8 MW, floors 4, 7 and 8 of a carrier hotel) is a tenant suite, not added. ORD4 is il-dupage-centersquare-lisle.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-ORD-SpecSheet.pdf",
+    "pin_address": "2425 Busse Road, Elk Grove Village, IL 60007",
+    "pin_geocoder": "osm"
   },
   {
     "id": "il-dupage-centersquare-lisle",
@@ -2940,7 +2943,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Company page lists 66,875 sq ft raised floor. No street address given. Not the cancelled CloudCenters Lisle proposal (il-dupage-cloudcenters-lisle).",
+    "notes": "Centersquare ORD4: 66,875 sq ft raised floor, 88.9 MW utility power. Address 4513 Western Avenue, Lisle, IL 60532 confirmed by Centersquare's ORD spec sheet (checked 2026-10-28); DuPage County. Not the cancelled CloudCenters Lisle proposal (il-dupage-cloudcenters-lisle).",
     "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-ORD-SpecSheet.pdf",
     "pin_address": "4513 WESTERN AVE, LISLE, IL, 60532"
   },
@@ -3402,5 +3405,145 @@
       "metrics": "2026-10-15"
     },
     "notes": "Hut 8's 10-K (2026-02-25) says it owns 7.2 acres in Batavia, Illinois, and lists one Illinois site under development ('Site 04', 50 MW, use TBD). A tracker places a ~50 MW Hut 8 site at 1780 Hubbard Ave, Batavia. That the 50 MW site is Batavia is likely but not stated. Merges lead il-kane-hut8-batavia."
+  },
+  {
+    "operator": "Aligned Data Centers",
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "announced": "2026-02-17",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 864,
+        "unit": "MW of power consumption guaranteed for 10 years under Aligned's FERC-approved transmission service agreement with ComEd (Cluster 1)",
+        "kind": "real",
+        "source": "https://coalcity-il.gov/wp-content/uploads/2020/12/Background-Info-Slides-5-17-26.pdf",
+        "date": "2026-05-17"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": {
+        "value": "Air-cooled heat rejection with a closed-loop system; water mainly for domestic use",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://aligneddc.com/?p=8657",
+        "date": "2026-10-28"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "ComEd; new substation stepping down from 345 kV lines",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://coalcity-il.gov/wp-content/uploads/2020/12/Background-Info-Slides-5-17-26.pdf",
+        "date": "2026-05-17"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Aligned says the campus is designed to be a long-term asset for its neighbors, creating high-paying local jobs and new tax revenue; it uses an air-cooled heat rejection system combined with a closed loop system.",
+        "source": "https://aligneddc.com/?p=8657",
+        "date": "2026-10-28"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Planned Aligned campus on industrial park land at the southeast corner of Reed and Carbon Hill Roads, Coal City (Grundy County per OSM for both roads). Village page https://coalcity-il.gov/?p=18892 (checked 2026-10-28): community meeting 2026-02-17; PUD submittal (prepared by Kimley-Horn) under preliminary review at meetings on 2026-08-18, 09-01, 09-09 and 10-14, next meeting moved from 10-27 to 11-04; Zoning Board of Appeals hearing on the conditional use not yet scheduled; annexation documents posted. Village background slides (2026-05-17): Aligned signed a letter of intent in 2024; its transmission service agreement with ComEd guarantees 10 years of power use at 864 MW, with a new 345 kV substation; the slides cite the Illinois data center tax exemption ($250M+ investment, 20+ jobs). Trackers say about 11 buildings on about 300 acres (not confirmed). Residents raised concerns at an annexation hearing (WCSJ, https://www.wcsjnews.com/news/local/coal-city-board-holds-public-hearing-for-possible-annexation-hears-concerns-from-residents-about-future/article_0b7f1e0a-b6c3-450b-ae02-ea9b81697047.html, date not checked). Promoted from lead il-grundy-aligned-coal-city.",
+    "id": "il-grundy-aligned-coal-city",
+    "name": "Aligned Data Centers Coal City campus",
+    "owner": "Aligned Data Centers",
+    "state": "IL",
+    "county": "Grundy County",
+    "town": "Coal City",
+    "stage": "announced"
+  },
+  {
+    "id": "il-cook-digital-realty-northlake-ord23",
+    "name": "Digital Realty ORD23 Northlake (505 North Railroad Avenue)",
+    "owner": "Digital Realty",
+    "operator": "Digital Realty",
+    "tier": "large",
+    "state": "IL",
+    "county": "Cook County",
+    "town": "Northlake",
+    "lat": 41.9189911,
+    "lng": -87.9128954,
+    "pin_source": "https://www.digitalrealty.com/data-centers/americas/chicago/ord23",
+    "pin_address": "505 North Railroad Avenue, Northlake, IL 60164",
+    "pin_geocoder": "osm",
+    "pin_precision": "address",
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 315000000,
+        "unit": "USD (purchase price paid by Digital Realty to Carter Validus Mission Critical REIT, 2017; not build cost)",
+        "kind": "real",
+        "source": "https://rejournals.com/digital-realty-acquires-chicago-data-center-sells-for-315m/",
+        "date": "2017-10-24"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Digital Realty acquires Chicago data center, sells for $315M",
+        "outlet": "REJournals",
+        "url": "https://rejournals.com/digital-realty-acquires-chicago-data-center-sells-for-315m/",
+        "date": "2017-10-24",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Digital Realty lists ORD23 at 505 North Railroad Avenue, Northlake: 1 story, over 185,000 sq ft leasable (186,500 on the Chicago metro page), near its Franklin Park and Elk Grove campuses (https://www.digitalrealty.com/data-centers/americas/chicago/ord23). Carter Validus Mission Critical REIT agreed in Oct 2017 to sell the building to Digital Realty for $315M (net book value about $227.3M), per a company statement reported by REJournals. Large on the $315M price and on floor area (100,000+ sq ft rule). MW not published by the company; trackers give 2.4 to 40 MW, not used. Separate from Franklin Park (il-cook-digital-realty-franklin-park), Aligned (505/501 Northwest Ave), T5 and Microsoft Northlake. Pin: OpenStreetMap match for the company address; county by FCC Census area lookup (Cook County, 2026-10-28)."
   }
 ]

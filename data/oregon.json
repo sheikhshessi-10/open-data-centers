@@ -114,12 +114,21 @@
     "official_statements": [],
     "opposition": [],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Apple seeks to build out Prineville data center",
+        "outlet": "The Bulletin",
+        "url": "https://bendbulletin.com/?p=873755",
+        "date": "2015-04-16",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-10-28"
     },
-    "notes": "Confirmed by Business Oregon commission memo (2023) listing two Apple data centers in Prineville under LRZ abatement. Size, investment and opening year not yet sourced."
+    "notes": "Confirmed by Business Oregon commission memo (2023) listing two Apple data centers in Prineville under LRZ abatement. Size, investment and opening year not yet sourced. Pass 4 (2026-10-28): The Bulletin (2015-04-16): Apple built 2 of 8 planned pods in 2012 and filed a Crook County structural permit (~$5.88M) for the last two, due by end of 2015; Apple also filed plans for a second data center on an adjacent parcel inside a 114-acre urban growth boundary expansion. A tracker (Cleanview) lists 'Building 3' operational 2023 at 35 MW and 275,220 sq ft; not confirmed. No 2024-2026 expansion news found. Stage stays 'running'."
   },
   {
     "id": "or-wasco-google-the-dalles",
@@ -153,14 +162,20 @@
       "cooling_type": null,
       "water_use": null,
       "tax_break": {
-        "value": "LRZ abatements for two Google data centers in The Dalles plus SIP determinations for two Google projects there (Business Oregon 2023). Wasco County also approved a 15-year enterprise zone abatement for a new data center on 23 acres near Taylor Lakes, with minimum $1.4M initial and $1M a year payments (Gorge Radio).",
+        "value": "LRZ abatements for two Google data centers in The Dalles plus SIP determinations for two Google projects there (Business Oregon 2023). 2021 deal for the newer River Road buildings: 20-year agreement (Nov 2021) with the City of The Dalles and Wasco County; city/county capture 50% of property taxes on the first new building and 60% on the second, plus a one-time $3M payment per building; abates an estimated $147M over 20 years (Columbia Community Connection, 2023-11-28, https://columbiacommunityconnection.com/the-dalles/google-going-great-guns-here-comes-another-one). Wasco County also approved a 15-year enterprise zone abatement for a data center on 23 acres near Taylor Lakes (Gorge Radio).",
         "unit": "text",
         "kind": "real",
         "source": "https://www.oregon.gov/biz/Publications/Boards/Business%20Oregon%20Commission/2023/AmazonSIPAgendaItem.pdf",
         "date": "2023-06-02"
       },
       "local_tax_paid": null,
-      "community_deal": null
+      "community_deal": {
+        "value": "Water agreement approved unanimously by The Dalles City Council on Nov 8, 2021: Google transfers water rights tied to the former smelter site to the city and buys water through the city utility",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.opb.org/article/2021/11/09/google-the-dalles-water-data-center",
+        "date": "2021-11-09"
+      }
     },
     "transparency": {
       "power_use": "not_asked",
@@ -179,14 +194,35 @@
         "what": "Water secrecy fight: The Dalles went to court to keep Google's water use secret after the county DA ordered release; records were later released. City water deal: Google funds about $28.5M of water system expansion.",
         "source": "https://www.datacenterdynamics.com/en/news/the-dalles-city-council-passes-controversial-google-data-center-water-deal/",
         "date": null
+      },
+      {
+        "what": "Google treats its water use as a trade secret; amount of groundwater tied to the new site undisclosed (OPB)",
+        "source": "https://www.opb.org/article/2021/11/09/google-the-dalles-water-data-center",
+        "date": "2021-11-09"
       }
     ],
-    "news": [],
+    "news": [
+      {
+        "title": "The Dalles approves controversial water deal with Google",
+        "outlet": "OPB",
+        "url": "https://www.opb.org/article/2021/11/09/google-the-dalles-water-data-center",
+        "date": "2021-11-09",
+        "tone": "neutral"
+      },
+      {
+        "title": "Google going great guns; here comes another one",
+        "outlet": "Columbia Community Connection",
+        "url": "https://columbiacommunityconnection.com/the-dalles/google-going-great-guns-here-comes-another-one",
+        "date": "2023-11-28",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
     },
-    "notes": "Google's first company-built data center (2006); fourth building started 2015 (company page). Scrutiny date not verified (null; DCD page blocked fetch). Leads for news: Gorge Radio enterprise zone story, DCK $600M expansion story. Water deal and enterprise-zone details need a metric pass."
+    "notes": "Google's first company-built data center (2006); fourth building started 2015 (company page). Scrutiny date not verified (null; DCD page blocked fetch). Leads for news: Gorge Radio enterprise zone story, DCK $600M expansion story. Water deal and enterprise-zone details need a metric pass. Pass 4 (2026-10-28): 'Second The Dalles campus' checked: Google's newer buildings sit on the former aluminum smelter site at 3500 River Road, Port of The Dalles (OPB 2021-11-09: up to two new data centers there; Columbia Community Connection 2023-11-28: walls up on the first ~288,000 sq ft building, Whiting-Turner applied for a second ~290,000 sq ft building est. up to $600M, Google's fifth in The Dalles). OSM puts the original campus, the River Road site and a 'Taylor Lake' Google site within about 1.5 km of each other in the same industrial area, so they are kept as phases of this one campus, not a new record. Trackers say River Road building 1 went live Dec 2024; not confirmed."
   },
   {
     "id": "or-morrow-amazon-boardman",
@@ -1039,5 +1075,152 @@
       "news": "2026-10-15"
     },
     "notes": "Promoted from lead. Area Development (2020, quoting CEO Chris Downie): Hillsboro 3 is 358,000 sq ft, 36 MW on 20 acres; campus nearly 700,000 sq ft and almost 60 MW. DCF 2023: five data centers and a sixth planned, 54 MW addition. Trade reports (not read): Hillsboro 6, 350,000 sq ft, 27 MW, announced Sept 2025. Flexential named in the 2026 enterprise zone lawsuit (OPB, WWeek). Company page 403/404."
+  },
+  {
+    "operator": "EdgeConneX",
+    "tier": "large",
+    "lat": 45.550975,
+    "lng": -122.915981,
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 48.2,
+        "unit": "MW at full build, our sum of data sheet figures (POR01 3 + POR02 6 + POR03-04 39.2 planned)",
+        "kind": "estimate",
+        "source": "https://www.edgeconnex.com/wp-content/uploads/2024/09/Portland-Data-Sheet.pdf",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Company page (checked 2026-10-28): 'The Portland Edge Data Center campus houses two purpose-built, Tier-3 designed facilities, with an additional facility planned', 14 miles from downtown Portland. POR01 18,700 sq ft raised floor; POR02 two data halls, 16,850 sq ft; web page says POR03 up to 21 MW planned. EdgeConneX's Portland data sheet (2024) gives POR01 3 MW N+1, POR02 6 MW N+1, POR03 and POR04 39.2 MW planned, and addresses POR01 6327 NW Evergreen Pkwy, Building C, Suite C-300 and POR02 6297 NE Evergreen Pkwy, Building A, Hillsboro, OR 97124 (directories write POR01 as NE; OSM geocodes the NE form in Washington County, used for the pin). Large only once POR03/04 are built; the running part is 9 MW. Promoted from lead or-washington-edgeconnex-hillsboro.",
+    "id": "or-washington-edgeconnex-hillsboro",
+    "name": "EdgeConneX Portland campus (POR01-POR03)",
+    "owner": "EdgeConneX",
+    "state": "OR",
+    "county": "Washington County",
+    "town": "Hillsboro",
+    "stage": "running",
+    "pin_source": "https://www.edgeconnex.com/wp-content/uploads/2024/09/Portland-Data-Sheet.pdf",
+    "pin_address": "6327 NE Evergreen Parkway, Building C, Hillsboro, OR 97124",
+    "pin_geocoder": "osm"
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "investment_usd": {
+        "value": 100000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://bendbulletin.com/?p=503968",
+        "date": "2023-07-21"
+      },
+      "power_mw": {
+        "value": 11,
+        "unit": "MW (about 10-11 MW over two phases; 25-30 MW if a third facility were built)",
+        "kind": "estimate",
+        "source": "https://columbiainsight.org/data-center-on-columbia-river-would-nearly-double-town-energy-consumption/",
+        "date": "2023-05-09"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Voters recalled two Port of Cascade Locks commissioners who backed the deal; two others who supported talks lost re-election; port and Roundhouse then dropped the project",
+        "source": "https://bendbulletin.com/?p=503968",
+        "date": "2023-07-21"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "BPA load study: the data center would raise the city's wholesale power rate about 22% (from $46.58 to about $57/MWh), nearly $5M more a year once fully online",
+        "source": "https://columbiainsight.org/data-center-on-columbia-river-would-nearly-double-town-energy-consumption/",
+        "date": "2023-05-09"
+      }
+    ],
+    "news": [
+      {
+        "title": "Cascade Locks rejects $100 million data center in the Columbia River Gorge",
+        "outlet": "The Bulletin (from The Oregonian)",
+        "url": "https://bendbulletin.com/?p=503968",
+        "date": "2023-07-21",
+        "tone": "bad"
+      },
+      {
+        "title": "Data center on Columbia River would nearly double town's energy consumption",
+        "outlet": "Columbia Insight",
+        "url": "https://columbiainsight.org/data-center-on-columbia-river-would-nearly-double-town-energy-consumption/",
+        "date": "2023-05-09",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Startup led by Stephen D. King sought a 25-year lease on the empty port-owned Flex 6 building (phase one, ~3.6-4 MW) plus a nearby 10-acre lot (phase two, +7.2 MW, needing a new substation). Port and Roundhouse jointly ended it in July 2023 after the recalls: 'We just didn't feel like there was enough public support' (port manager Jeremiah Blue). In scope on the $100M bar, not on MW.",
+    "id": "or-hoodriver-roundhouse-cascade-locks",
+    "name": "Roundhouse Digital Infrastructure data center (Flex 6, Port of Cascade Locks)",
+    "owner": "Roundhouse Digital Infrastructure",
+    "state": "OR",
+    "county": "Hood River County",
+    "town": "Cascade Locks",
+    "stage": "cancelled",
+    "announced": null,
+    "confidence": "medium"
   }
 ]

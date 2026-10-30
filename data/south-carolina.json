@@ -514,13 +514,13 @@
   },
   {
     "id": "sc-colleton-eagle-rock-walterboro",
-    "name": "Eagle Rock Partners Colleton County campus",
+    "name": "Eagle Rock Partners Colleton County campus (Rhodes Technology Park)",
     "owner": "Eagle Rock Partners",
     "operator": null,
     "tier": "large",
     "state": "SC",
     "county": "Colleton County",
-    "town": "Walterboro",
+    "town": null,
     "lat": null,
     "lng": null,
     "stage": "announced",
@@ -590,6 +590,11 @@
         "what": "Colleton County Council first vote on a six-month data center moratorium (May 2026)",
         "source": "https://scdailygazette.com/2026/06/26/sc-counties-enacting-data-center-moratoriums/",
         "date": "2026-06-26"
+      },
+      {
+        "what": "SELC lawsuit settled: Colleton County agreed to create a 'Data Center Exclusion Area' banning data centers across most of the county's ACE Basin, including the 850-acre Ashepoo headwaters parcel where Eagle Rock first proposed its campus",
+        "source": "https://www.live5news.com/2026/10/05/settlement-bans-data-center-development-across-most-colleton-countys-ace-basin/",
+        "date": "2026-10-05"
       }
     ],
     "scrutiny": [],
@@ -614,15 +619,22 @@
         "url": "https://www.live5news.com/2026/09/23/new-proposed-colleton-county-data-center-campus-draws-residents-questions/",
         "date": "2026-09-22",
         "tone": "neutral"
+      },
+      {
+        "title": "Settlement bans data center development across most of Colleton County's ACE Basin",
+        "outlet": "Live 5 News",
+        "url": "https://www.live5news.com/2026/10/05/settlement-bans-data-center-development-across-most-colleton-countys-ace-basin/",
+        "date": "2026-10-05",
+        "tone": "bad"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15",
-      "news": "2026-10-15",
-      "opposition": "2026-10-15"
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
     },
-    "notes": "UPDATE Sept. 2026: Eagle Rock Partners now proposes 'Rhodes Technology Park' west of I-95 off Mount Carmel Road, more than 1,200 acres, 10 data centers and two substations, 1,000 MW, $6B, inside the new digital infrastructure overlay district; development agreement being finalized; Santee Cooper energy and transmission study under way; construction about 2028-2029 (Live 5 News, Sept. 22, 2026). Kept as the same record (same developer, same county, same 1 GW / $6B project moved to a new site); the town field 'Walterboro' reflects the first site. Lead sc-colleton-smoaks-overlay may be this same site. EARLIER: About four miles southeast of Walterboro on timberland near the ACE Basin; 860 acres, about 1,000 MW, $6B (SC Daily Gazette). Seven state legislators signed a proclamation against it (SC Daily Gazette, Feb. 5, 2026). No amended zoning application filed as of Mar. 10, 2026; described as 'stalled' Apr. 24, 2026. County council took a first vote on a six-month moratorium in May 2026 (SC Daily Gazette, June 26, 2026). The Sept. 14, 2026 overlay district is a separate site near Smoaks (lead sc-colleton-smoaks-overlay). Stage left at 'announced'. Pass 3 (2026-10-15): Lead sc-colleton-smoaks-overlay re-checked: Live 5 says Rhodes is inside the new overlay district, Post and Courier says the overlay covers Weyerhaeuser land near Smoaks with no project named. Probably the same land but no source ties them; lead kept open, no merge."
+    "notes": "UPDATE Sept. 2026: Eagle Rock Partners now proposes 'Rhodes Technology Park' west of I-95 off Mount Carmel Road, more than 1,200 acres, 10 data centers and two substations, 1,000 MW, $6B, inside the new digital infrastructure overlay district; development agreement being finalized; Santee Cooper energy and transmission study under way; construction about 2028-2029 (Live 5 News, Sept. 22, 2026). Kept as the same record (same developer, same county, same 1 GW / $6B project moved to a new site); the town field 'Walterboro' reflects the first site. Lead sc-colleton-smoaks-overlay may be this same site. EARLIER: About four miles southeast of Walterboro on timberland near the ACE Basin; 860 acres, about 1,000 MW, $6B (SC Daily Gazette). Seven state legislators signed a proclamation against it (SC Daily Gazette, Feb. 5, 2026). No amended zoning application filed as of Mar. 10, 2026; described as 'stalled' Apr. 24, 2026. County council took a first vote on a six-month moratorium in May 2026 (SC Daily Gazette, June 26, 2026). The Sept. 14, 2026 overlay district is a separate site near Smoaks (lead sc-colleton-smoaks-overlay). Stage left at 'announced'. Pass 3 (2026-10-15): Lead sc-colleton-smoaks-overlay re-checked: Live 5 says Rhodes is inside the new overlay district, Post and Courier says the overlay covers Weyerhaeuser land near Smoaks with no project named. Probably the same land but no source ties them; lead kept open, no merge. Wave 4 (2026-10-28): The first site (850 acres near the Ashepoo headwaters, SE of Walterboro) is now inside the county's Data Center Exclusion Area under the Oct 2026 SELC settlement (Live 5, 2026-10-05), so only the Rhodes Technology Park site remains; town set to null (Rhodes is in unincorporated Colleton County off Mount Carmel Road, west of I-95). Lead sc-colleton-smoaks-overlay is probably this same land but not proven: Live 5 (2026-09-22) puts Rhodes inside 'the new overlay district' off Mount Carmel Road, which runs to within about 2 miles of Smoaks (our OpenStreetMap check), and Post and Courier (2026-09-17) says an overlay was applied to a Weyerhaeuser property near Smoaks; but the overlay covers much of the county's rural land (Live 5, 2026-09-14). Lead kept open. The county's Sept 14, 2026 repeal of its moratorium applies to areas west of I-95, where Rhodes sits."
   },
   {
     "id": "sc-spartanburg-valara-northmark",

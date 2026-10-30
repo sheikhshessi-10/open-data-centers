@@ -236,7 +236,7 @@
     "operator": "CyrusOne",
     "tier": "large",
     "state": "TX",
-    "county": "Dallas County",
+    "county": "Denton County",
     "town": "Carrollton",
     "lat": null,
     "lng": null,
@@ -286,9 +286,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "Carrollton spans Dallas, Denton and Collin counties; the parcel's county is not confirmed. Dallas County assumed; verify."
+    "notes": "County corrected from Dallas County to Denton County (pass 4, 2026-10-28). Address 1649 W Frankford Rd, Carrollton TX 75007 (Texas TDLR building records and datacenterhawk, per search results; TDLR page returned 503). OpenStreetMap places the CyrusOne building at 32.99221, -96.93040; the FCC Census Area API (geo.fcc.gov) returns Denton County (48121) for that point and for both corners of the building footprint. Census geocoder was down. Record id still says 'dallas'. Company page gives 45 MW and 600,000 sq ft technical space, no street address."
   },
   {
     "id": "tx-harris-cyrusone-houston",
@@ -2633,13 +2633,13 @@
   },
   {
     "id": "tx-harris-skybox-houston",
-    "name": "Skybox Houston I",
-    "owner": "Skybox Datacenters",
+    "name": "Element Critical Houston One (formerly Skybox Houston I)",
+    "owner": "Element Critical",
     "operator": "Skybox Datacenters",
     "tier": "large",
     "state": "TX",
     "county": "Harris County",
-    "town": "Houston",
+    "town": "Katy",
     "lat": null,
     "lng": null,
     "stage": "running",
@@ -2690,7 +2690,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Listed under Completed Projects. No street address; Harris County assumed (Houston spans Harris, Fort Bend and Montgomery). Possibly now Element Critical Houston One (22000 Franz Road, Katy, 26 MW): see lead tx-harris-element-critical-houston-one."
+    "notes": "Listed under Skybox's Completed Projects. Now owned by Element Critical as 'Houston One' at 22000 Franz Road, Katy (Harris County per OSM road match): Covering Katy reports Element Critical expanding its Katy data center (existing 118,248 sq ft, 26 MW, adding a 10 MW hall and planning a larger campus on about 12 acres nearby): https://coveringkaty.com/business/element-critical-expands-katy-data-center-to-meet-growing-ai/ ; DCD says Skybox sold its Houston data center to Element Critical: https://www.datacenterdynamics.com/en/news/skybox-eyes-six-building-data-center-campus-in-san-angelo-texas/ . Trackers date the sale to March 2021 and say Skybox kept operating and leasing it (not confirmed from a primary source). Merged from lead tx-harris-element-critical-houston-one on 2026-10-28. No exact pin (OSM matched the road only)."
   },
   {
     "id": "tx-travis-skybox-austin-i",
@@ -3598,10 +3598,17 @@
         "url": "https://www.riotplatforms.com/riot-announces-fee-simple-acquisition-of-land-and-first-data-center-lease-with-amd-at-the-rockdale-site/",
         "date": "2026-01-16",
         "tone": "neutral"
+      },
+      {
+        "title": "AI firm Anthropic tied to $9.1 billion deal at former Alcoa site in Rockdale",
+        "outlet": "Austin American-Statesman (via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/ai-firm-anthropic-tied-9-151851166.html",
+        "date": "2026-08-12",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
-    "notes": "Large bitcoin mine on former Alcoa smelter land. Converting full 700 MW to data center tenants; AMD leases 25 MW critical IT with options to 200 MW. Rockdale has a dedicated water supply (company).",
+    "notes": "Large bitcoin mine on former Alcoa smelter land. Converting full 700 MW to data center tenants; AMD leases 25 MW critical IT with options to 200 MW. Rockdale has a dedicated water supply (company). Aug 2026: Riot disclosed a second data center lease at Rockdale with 'one of the world's leading frontier AI labs': $9.1B over 20 years (to 2048), up to $16.1B with two 5-year extensions, 191 MW of IT load. Bloomberg, citing people close to the deal, says the tenant is Anthropic; neither company confirmed (Austin American-Statesman, 2026-08-12).",
     "scrutiny": [],
     "checked": {
       "metrics": "2026-10-15",
@@ -5294,7 +5301,7 @@
     "town": null,
     "lat": 31.006265,
     "lng": -97.021193,
-    "stage": "announced",
+    "stage": "building",
     "announced": null,
     "confidence": "high",
     "metrics": {
@@ -5351,13 +5358,20 @@
         "url": "https://pulse2.com/openai-and-softbank-invest-1-billion-in-sb-energy-as-stargate-data-center-buildout-accelerates",
         "date": "2026-01-09",
         "tone": "neutral"
+      },
+      {
+        "title": "Data Centers (project list: Milam Data Center, Under Construction)",
+        "outlet": "SB Energy",
+        "url": "https://sbenergy.com/digital-infrastructure/",
+        "date": "2026-10-28",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Promoted from lead tx-milam-sbenergy-stargate. SB Energy release (dateline Jan 9, 2026) calls it the previously announced 1.2 GW Milam County site and says it was designed to minimize water use. Construction status not confirmed by a local source; stage left 'announced'. A tracker lists 595 acres and $3B (unverified).",
+    "notes": "Promoted from lead tx-milam-sbenergy-stargate. SB Energy release (dateline Jan 9, 2026) calls it the previously announced 1.2 GW Milam County site and says it was designed to minimize water use. A tracker lists 595 acres and $3B (unverified). Stage announced -> building (2026-10-28): SB Energy's data center page (https://sbenergy.com/digital-infrastructure/) lists 'Milam Data Center' as 'Under Construction' with a total site capacity of ~750 MW (vs the 1.2 GW in the January announcement; not reconciled).",
     "pin_source": "https://www15.tceq.texas.gov/crpub/index.cfm?fuseaction=regent.validateRE&re_name_txt=SB%20ENERGY&cnty_name=MILAM",
     "pin_address": "1899 County Road 133, Burlington, TX 76519"
   },
@@ -6313,7 +6327,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "City signed a letter of intent with MSB Global in December 2024 for about 30 AI data center buildings on former Luminant mine land off Thermo Road; city manager projected $100M a year in tax revenue. Hopkins County district court issued a temporary injunction (Feb 2026) against power-system construction; trial likely 2027 (KLTV July 2026). Stage 'paused' reflects the injunction. Texas AG filed an amicus brief backing the city. KETK reports a separate resident suit over disclosure."
+    "notes": "City signed a letter of intent with MSB Global in December 2024 for about 30 AI data center buildings on former Luminant mine land off Thermo Road; city manager projected $100M a year in tax revenue. Hopkins County district court issued a temporary injunction (Feb 2026) against power-system construction; trial likely 2027 (KLTV July 2026). Stage 'paused' reflects the injunction. Texas AG filed an amicus brief backing the city. KETK reports a separate resident suit over disclosure. Pass 4 (2026-10-28): CyrusOne's separate proposal on former Monticello Thermo Mine land along SH 11 is now its own record tx-hopkins-cyrusone-sulphur-springs; no source ties the two projects to one parcel. MSB had called its campus 'Matrix': 30 buildings of 100 MW (3,000 MW) by end of 2028 (KETK/KLTV per search results, not re-read)."
   },
   {
     "id": "tx-henderson-diode-cedar-creek",
@@ -7464,8 +7478,8 @@
     "state": "TX",
     "county": "Tarrant County",
     "town": "Fort Worth",
-    "lat": 32.83334,
-    "lng": -97.044091,
+    "lat": 32.835035,
+    "lng": -97.047506,
     "stage": "running",
     "announced": null,
     "confidence": "medium",
@@ -7508,11 +7522,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Fort Worth DFW1, under five minutes from DFW Airport: 133,298 sq ft raised floor, 51.9 MW utility power (https://www.csquare.com/data-centers/dallas-fortworth). Fort Worth near DFW Airport is in Tarrant County. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
-    "pin_address": "1490 FAA Blvd, Fort Worth, TX 76155",
+    "notes": "Fort Worth DFW1, under five minutes from DFW Airport: 133,298 sq ft raised floor, 51.9 MW utility power (https://www.csquare.com/data-centers/dallas-fortworth). Centersquare's DFW spec sheet (checked 2026-10-28) gives 14901 FAA Boulevard, Fort Worth, TX 76155 (the earlier pin address '1490 FAA Blvd' was a typo); Tarrant County confirmed (OSM). Allen DFW2 (8.6 MW) and Dallas DFW3 (11830 Webb Chapel Rd, 18.3 MW) are small and not included. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_address": "14901 FAA Boulevard, Fort Worth, TX 76155",
     "pin_geocoder": "osm",
     "pin_precision": "address",
-    "pin_source": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2024019689"
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-DFW-SpecSheet.pdf"
   },
   {
     "id": "tx-austin-cleanspark-sealy",
@@ -8414,5 +8428,1298 @@
       "metrics": "2026-10-15"
     },
     "notes": "Ionic Digital 10-Q for Q2 2026 (SEC, filed 2026-09-01): the Ward County facility is leased to a single tenant under a lease signed 2025-10-14, lease commencement 2025-12-19, term to January 2037, about $1.9B fixed payments; a February 2026 amendment adds 89 MW when available. The Energy Mag (2025-10-15): Nscale leases the Cedarvale facility in Barstow, full 234 MW (about 240 MW), for about 104,000 Nvidia GB300 chips for Microsoft; Microsoft option to add 700 MW from late 2027. Bloomberg Government (2025-10-15): Nscale's Texas site for Microsoft opens Q3 2026. Former Celsius bitcoin mine. Stage kept at building: running not confirmed. Ionic's four Midland bitcoin sites are not added here."
+  },
+  {
+    "id": "tx-cameron-fluidstack-harlingen",
+    "name": "Fluidstack Cameron County AI campus (near Harlingen)",
+    "owner": "Fluidstack",
+    "operator": "Fluidstack",
+    "tier": "large",
+    "state": "TX",
+    "county": "Cameron County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": "2026-09-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 4000000000,
+        "unit": "USD (first phase)",
+        "kind": "real",
+        "source": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": {
+        "value": 2500,
+        "unit": "construction jobs (more than)",
+        "kind": "real",
+        "source": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11"
+      },
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": {
+        "value": 0,
+        "unit": "USD; none: county says no tax abatements or county incentives, full local property tax",
+        "kind": "real",
+        "source": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11"
+      },
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 1100,
+        "unit": "acres (more than)",
+        "kind": "real",
+        "source": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "We pay our own way: our energy, our infrastructure, our water, and full local property taxes. (Kate Franko, Fluidstack)",
+        "source": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Fluidstack Breaks Ground on $4 Billion AI Data Center Campus in Cameron County Under Strict Protections",
+        "outlet": "Rio Grande Guardian",
+        "url": "https://riograndeguardian.com/stories/fluidstack-breaks-ground-on-4-billion-ai-data-center-campus-in-cameron-county-under-strict,83362",
+        "date": "2026-09-11",
+        "tone": "neutral"
+      },
+      {
+        "title": "Fluidstack Gets Site-Work Permit for $4 Billion Texas AI Data Center",
+        "outlet": "The Energy Mag",
+        "url": "https://theenergymag.com/news/2026-09-11/fluidstack-texas-ai-worksite-permit",
+        "date": "2026-09-11",
+        "tone": "neutral"
+      },
+      {
+        "title": "Fluidstack Starts $4 Billion Texas AI Campus Phase Planned for 1.5 GW",
+        "outlet": "The Energy Mag",
+        "url": "https://www.theenergymag.com/news/2026-09-22/fluidstack-texas-ai-construction-cameron-county",
+        "date": "2026-09-22",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Promoted from lead tx-cameron-fluidstack. Unincorporated Cameron County on 1,100+ acres between FM 509 (west) and FM 106 (east), east of Valley International Airport in Harlingen, west of the Port of Harlingen, near Rio Hondo. The county issued a worksite permit (clearing, grading, utilities, roads, stormwater ponds); vertical construction needs later permits not yet issued (as of 2026-09-11). Several hundred permanent jobs promised (no exact number). Community benefit agreements to be announced. The 1.5 GW figure is from an Energy Mag headline only. Fluidstack builds for Anthropic elsewhere, but no source names the tenant here. Check overlap with lead tx-cameron-eneus-harlingen (a different developer, also near Harlingen)."
+  },
+  {
+    "id": "tx-collin-coreweave-plano",
+    "name": "CoreWeave Plano data center (1000 Coit Road)",
+    "owner": "Lincoln Property Company (Lincoln Rackhouse), per Dallas Innovates",
+    "operator": "CoreWeave",
+    "tier": "large",
+    "state": "TX",
+    "county": "Collin County",
+    "town": "Plano",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": "2023-07-26",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 1600000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://communityimpact.com/dallas-fort-worth/plano-south/development/2023/07/26/coreweave-to-open-16b-data-center-in-plano",
+        "date": "2023-07-26"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "CoreWeave to open $1.6B data center in Plano",
+        "outlet": "Community Impact",
+        "url": "https://communityimpact.com/dallas-fort-worth/plano-south/development/2023/07/26/coreweave-to-open-16b-data-center-in-plano",
+        "date": "2023-07-26",
+        "tone": "neutral"
+      },
+      {
+        "title": "Rising Demand for AI, ML, and Streaming Tech Solutions Fuels New $1.6B CoreWeave Data Center in North Texas",
+        "outlet": "Dallas Innovates",
+        "url": "https://dallasinnovates.com/?p=242526",
+        "date": "2023-07",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Existing ~450,000 sq ft building at 1000 Coit Road. Plano City Council approved property tax abatements through 2031 (Community Impact; amount not stated; trackers say ~$141M total tax benefits, unverified). CoreWeave expected full operation by Dec 31, 2023 (Community Impact); trackers list it as operating since end of 2023. No CoreWeave statement confirming the opening was fetched, so 'running' rests on the planned date plus trackers. Not pinned."
+  },
+  {
+    "id": "tx-hill-nexus-hubbard",
+    "name": "Nexus Hubbard campus (Apex DFW HB1), Anthropic-linked",
+    "owner": "Nexus Data Centers (Nexus Data Centers Hubbard LLC)",
+    "operator": "Nexus Data Centers",
+    "tier": "large",
+    "state": "TX",
+    "county": "Hill County",
+    "town": "Hubbard",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": "2026-02",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 400000000,
+        "unit": "USD (Building 1, TDLR filing)",
+        "kind": "real",
+        "source": "https://hoodline.com/2026/06/small-texas-town-becomes-ground-zero-for-400-million-ai-data-hub/",
+        "date": "2026-06-30"
+      },
+      "power_mw": {
+        "value": 612.93,
+        "unit": "MW behind-the-meter gas generation (plus 152.75 MW emergency diesel), Nexus Hubbard Power LLC TCEQ filing",
+        "kind": "real",
+        "source": "https://hoodline.com/2026/06/small-texas-town-becomes-ground-zero-for-400-million-ai-data-hub/",
+        "date": "2026-06-30"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "natural gas, behind the meter (no grid sales)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://hoodline.com/2026/06/small-texas-town-becomes-ground-zero-for-400-million-ai-data-hub/",
+        "date": "2026-06-30"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Small Texas Town Becomes Ground Zero For $400 Million AI Data Hub",
+        "outlet": "Hoodline",
+        "url": "https://hoodline.com/2026/06/small-texas-town-becomes-ground-zero-for-400-million-ai-data-hub/",
+        "date": "2026-06-30",
+        "tone": "neutral"
+      },
+      {
+        "title": "Google backs £11bn debt deal for Anthropic Texas campus",
+        "outlet": "Resultsense",
+        "url": "https://www.resultsense.com/news/2026-07-31-anthropic-texas-datacentre-15bn-financing/",
+        "date": "2026-07-31",
+        "tone": "neutral"
+      },
+      {
+        "title": "Google to provide financial backing for multi-billion-dollar Anthropic data center in Texas - report",
+        "outlet": "DCD",
+        "url": "https://www.datacenterdynamics.com/en/news/google-to-provide-financial-backing-for-multi-billion-dollar-anthropic-data-center-in-texas-report/",
+        "date": "2026-07",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Building 1 'Nexus - Apex DFW HB1' registered with TDLR (TABS2026022673, https://www.tdlr.texas.gov/TABS/Projects/TABS2026022673; the TDLR site was down for maintenance on 2026-10-28, details via Hoodline) at 357 HCR 3372 outside Hubbard; ~491,378 sq ft; planned construction Jan 6, 2026 to Oct 29, 2027. A second building is reportedly registered with TDLR (TABS2026023798). Hill County approved a reinvestment zone in Feb 2026; Nexus withdrew its county tax-abatement request in April 2026. TCEQ permit for the gas plant pending (notice 183046). Residents raised water, noise and health concerns at hearings. WSJ/FT/Bloomberg (via DCD, Resultsense): Anthropic signed a lease here; Nexus seeks ~$15B financing led by Morgan Stanley for a 1.6 GW campus and gas plant, with Google guaranteeing some lease payments; campus reported at ~2,000-2,800 acres and possibly up to 7.7 GW. Tenant and size come from unnamed-source reporting, not the companies. Stage 'building' rests on the TDLR construction dates and closed financing (Mar 2026); not checked on the ground."
+  },
+  {
+    "id": "tx-borden-sbenergy-borden",
+    "name": "SB Energy Borden County Data Center Campus",
+    "owner": "SB Energy (SoftBank)",
+    "operator": "SB Energy",
+    "tier": "large",
+    "state": "TX",
+    "county": "Borden County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-09",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 840,
+        "unit": "MW total site capacity (approx.)",
+        "kind": "real",
+        "source": "https://sbenergy.com/digital-infrastructure/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "SB Energy S-1/A (IPO filing)",
+        "outlet": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm",
+        "date": "2026-09-21",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Listed on SB Energy's data center page (~840 MW). SB Energy's S-1/A (2026-09-21) says the Borden County and Scurry County sites together are ~1.7 GW-IT of near-term critical IT capacity in ERCOT with secured interconnection (subject to ERCOT large-load verification), at an earlier stage than its contracted portfolio and not in backlog; tenant not named. SB Energy builds OpenAI's Stargate Milam and PORTS sites, but no source ties OpenAI to this site. Trackers place it near Gail (unverified)."
+  },
+  {
+    "id": "tx-scurry-sbenergy-scurry",
+    "name": "SB Energy Scurry County Data Center",
+    "owner": "SB Energy (SoftBank)",
+    "operator": "SB Energy",
+    "tier": "large",
+    "state": "TX",
+    "county": "Scurry County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-09",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 900,
+        "unit": "MW total site capacity (approx.)",
+        "kind": "real",
+        "source": "https://sbenergy.com/digital-infrastructure/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "SB Energy S-1/A (IPO filing)",
+        "outlet": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm",
+        "date": "2026-09-21",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Listed on SB Energy's data center page (~900 MW). Named with Borden County in SB Energy's S-1/A (2026-09-21) as pipeline sites (~1.7 GW-IT combined) not yet contracted; tenant not named. SB Energy reportedly held a public open house in Snyder on Oct 1, 2026 about the proposed project and a development agreement with Scurry County (search summary only, not opened). Separate from Soluna Project Rosa (tx-scurry-soluna-rosa)."
+  },
+  {
+    "id": "tx-bexar-amazon-sh211-potranco",
+    "name": "AWS San Antonio west side campus (SH 211 / Potranco Road)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Bexar County",
+    "town": "San Antonio",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 65000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://spectrumlocalnews.com/tx/austin/news/2026/03/31/amazon-data-center-coming-to-san-antonio",
+        "date": "2026-03-31"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Amazon data center coming to San Antonio",
+        "outlet": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/tx/austin/news/2026/03/31/amazon-data-center-coming-to-san-antonio",
+        "date": "2026-03-31",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {},
+    "notes": "EPA ECHO lists two Amazon construction stormwater permit sites on San Antonio's far west side: 'AMAZON DATA CENTER SH 211' (SE of TX-211 and Lambda Dr, facility 110071065018) and 'AMAZON WEB SERVICE DATA CENTER' (SE of FM 1957 / Potranco Rd and Micron Dr, facility 110070930014), retrieved 2026-10-28. Treated as one campus on the SH 211 / Potranco corridor. Spectrum News (2026-03-31) reports a new Amazon-owned 'Lavender Hill' building at 2200 State Highway 211: about 93,000 sq ft, two stories, $65M, TDLR filing TABS2026015940, construction Nov 20, 2026 to Sept 29, 2028; the investment figure covers that building only. Trackers list running AWS buildings here; not confirmed by a good source, so stage 'permitted'. Microsoft's Lambda Drive campus (tx-bexar-microsoft-lambda-drive) is nearby, different owner. TDLR site was down on 2026-10-28."
+  },
+  {
+    "id": "tx-bexar-amazon-donop-road",
+    "name": "AWS San Antonio south side campus (Donop Road)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Bexar County",
+    "town": "Elmendorf",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 65000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://hoodline.com/2026/03/amazon-plots-65m-data-fortress-on-san-antonio-s-south-side/",
+        "date": "2026-03-24"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Amazon plots $65M data fortress on San Antonio's South Side",
+        "outlet": "Hoodline",
+        "url": "https://hoodline.com/2026/03/amazon-plots-65m-data-fortress-on-san-antonio-s-south-side/",
+        "date": "2026-03-24",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {},
+    "notes": "EPA ECHO lists 'AWS - ALE 61' and 'AWS ALE 64' at 12807 Donop Road (Elmendorf / San Antonio), construction stormwater permit records (facilities 110070874814 and 110072247236), retrieved 2026-10-28. Hoodline (2026-03-24) reports an Amazon Data Services filing for a new building of 119,407 sq ft, about $65M, along Donop Road, construction targeted for late 2026. Trackers list an existing AWS building at 12807 Donop Road; not confirmed by a good source, so stage 'permitted'."
+  },
+  {
+    "id": "tx-wharton-amazon-boling",
+    "name": "AWS Boling campus (Project Eagle)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Wharton County",
+    "town": "Boling",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2026-07-20",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 10000000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://www.govtech.com/artificial-intelligence/amazon-clears-first-hurdle-for-10b-data-center-near-houston",
+        "date": "2026-10-02"
+      },
+      "power_mw": {
+        "value": 780,
+        "unit": "MW (peak, 13 buildings x ~60 MW)",
+        "kind": "estimate",
+        "source": "https://www.govtech.com/artificial-intelligence/amazon-clears-first-hurdle-for-10b-data-center-near-houston",
+        "date": "2026-10-02"
+      },
+      "water_use": {
+        "value": 78200000,
+        "unit": "gallons over 2.5 years (groundwater permits, 3 wells; restrooms, construction, fire protection)",
+        "kind": "real",
+        "source": "https://www.govtech.com/artificial-intelligence/amazon-clears-first-hurdle-for-10b-data-center-near-houston",
+        "date": "2026-10-02"
+      },
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 2700,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://www.bicmagazine.com/departments/AI-Infrastructure/amazon-data-center-plans-advance-near-boling-texas/",
+        "date": "2026-07-20"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Wharton County residents contested Amazon's groundwater permits before the Coastal Bend Groundwater Conservation District (well, power-bill and generator pollution concerns); permits approved Sept 8, 2026",
+        "source": "https://www.govtech.com/artificial-intelligence/amazon-clears-first-hurdle-for-10b-data-center-near-houston",
+        "date": "2026-10-02"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Amazon data center plans advance near Boling, Texas",
+        "outlet": "BIC Magazine",
+        "url": "https://www.bicmagazine.com/departments/AI-Infrastructure/amazon-data-center-plans-advance-near-boling-texas/",
+        "date": "2026-07-20",
+        "tone": "neutral"
+      },
+      {
+        "title": "Amazon clears first hurdle for $10B data center near Houston",
+        "outlet": "Houston Chronicle (via GovTech)",
+        "url": "https://www.govtech.com/artificial-intelligence/amazon-clears-first-hurdle-for-10b-data-center-near-houston",
+        "date": "2026-10-02",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {},
+    "notes": "Amazon Data Services filed four TDLR registrations (buildings A-D on Eaglewood Road, near FM 1301 and FM 442), each 189,060 sq ft and about $300M, about $1.2B total, on a site of about 2,700 acres (BIC Magazine, 2026-07-20). Houston Chronicle (via GovTech, 2026-10-02): nearly 3,000 acres, $10B project; Coastal Bend Groundwater Conservation District approved groundwater permits on Sept 8, 2026 over residents' objections; a 13-building plan at about 60 MW each could peak at 780 MW (reported, not confirmed by Amazon); surface water for cooling not yet filed with LCRA. DCD reports a later filing for six more buildings (article blocked, not read). Stage 'permitted' (groundwater permits granted; construction start not confirmed)."
+  },
+  {
+    "operator": "Data Foundry (Switch)",
+    "tier": "large",
+    "lat": 30.198902,
+    "lng": -97.713626,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 150000000,
+        "unit": "USD (Texas 1, reported at opening)",
+        "kind": "estimate",
+        "source": "https://datacenterknowledge.com/business/data-foundry-opens-texas-1-data-center",
+        "date": "2011-07-20"
+      },
+      "power_mw": {
+        "value": 60,
+        "unit": "MW facility power, our sum of Data Foundry 01 (24 MW, https://www.datafoundry.com/data-centers/data-foundry-01/) and Data Foundry 02 (36 MW)",
+        "kind": "estimate",
+        "source": "https://www.datafoundry.com/data-centers/data-foundry-02/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Two separate 400 MW-capable substations feed the Data Ranch",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.datafoundry.com/data-centers/data-ranch/",
+        "date": "2026-10-28"
+      },
+      "acres": {
+        "value": 40,
+        "unit": "acres (Data Ranch campus)",
+        "kind": "real",
+        "source": "https://www.datafoundry.com/data-centers/data-ranch/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "The Austin campus includes three current facilities with expansion capabilities up to 44 MW at full buildout.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1710583/000119312521146812/d144261dex991.htm",
+        "date": "2021-05-03"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data Foundry Opens Texas 1 Data Center",
+        "outlet": "Data Center Knowledge",
+        "url": "https://datacenterknowledge.com/business/data-foundry-opens-texas-1-data-center",
+        "date": "2011-07-20",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Data Foundry's 40-acre Data Ranch in Austin holds Data Foundry 01 (Texas 1, 130,000 sq ft, 24 MW, opened July 2011) and Data Foundry 02 (Texas 2, 325,000 sq ft master-planned, 36 MW), per datafoundry.com pages checked 2026-10-28 (https://www.datafoundry.com/data-centers/data-foundry-01/ and data-foundry-02/). Switch bought Data Foundry for $420M in 2021 (Switch 8-K exhibit, 2021-05-03, which put the Austin campus at up to 44 MW at full buildout; the newer company pages total 60 MW). Data Foundry's contact page gives Data Foundry 01 at 4100 Smith School Rd, Bldg 1 and Data Foundry 02 at 4100 Smith School Rd, Bldg 2, Austin, TX 78744; OSM names the building there 'Data Foundry - Texas 1' in Travis County (pin). Different project from tx-williamson-switch-round-rock (Dell Way, Round Rock). Data Foundry 00 (7401 E Ben White Blvd #1000, Austin) not included (no size).",
+    "id": "tx-travis-switch-data-ranch",
+    "name": "Switch Austin Data Ranch (Data Foundry 01 / Texas 1 and Data Foundry 02)",
+    "owner": "Switch",
+    "state": "TX",
+    "county": "Travis County",
+    "town": "Austin",
+    "stage": "running",
+    "pin_source": "https://www.datafoundry.com/contact-us/",
+    "pin_address": "4100 Smith School Rd, Austin, TX 78744",
+    "pin_geocoder": "osm"
+  },
+  {
+    "operator": "Data Foundry (Switch)",
+    "tier": "large",
+    "lat": 29.944626,
+    "lng": -95.423538,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 60,
+        "unit": "MW master-planned facility power",
+        "kind": "real",
+        "source": "https://www.datafoundry.com/data-centers/houston-2/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 18,
+        "unit": "acres (campus)",
+        "kind": "real",
+        "source": "https://www.datafoundry.com/data-centers/houston-2/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "The Houston campus has one existing data center with the ability to support 18 MW of customer power at full buildout.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1710583/000119312521146812/d144261dex991.htm",
+        "date": "2021-05-03"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Houston 2: 350,000 sq ft, 60-MW master-planned data center with a 185 mph wind rating on an 18-acre campus (Data Foundry page, checked 2026-10-28). Switch's 2021 acquisition release put it at 18 MW of customer power at full buildout, so the 60 MW is total facility power at master-plan scale. Data Foundry's contact page gives 660 Greens Pkwy, Houston, TX 77067 (Greenspoint, Harris County per OSM address point). Houston 1 (Marathon Oil Tower downtown) is a small suite, not added. Promoted from lead tx-harris-switch-df-houston.",
+    "id": "tx-harris-switch-houston-2",
+    "name": "Switch Houston 2 (Data Foundry)",
+    "owner": "Switch",
+    "state": "TX",
+    "county": "Harris County",
+    "town": "Houston",
+    "stage": "running",
+    "pin_source": "https://www.datafoundry.com/contact-us/",
+    "pin_address": "660 Greens Pkwy, Houston, TX 77067",
+    "pin_geocoder": "osm"
+  },
+  {
+    "operator": "DataBank",
+    "tier": "large",
+    "lat": 29.844019,
+    "lng": -95.557275,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 29.1,
+        "unit": "MW critical IT load (HOU1 15.6 + HOU2 9 + HOU3 6.5)",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/houston/westway-park-campus/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "CenterPoint Energy off-site substation, multiple 25 MW feeds",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/houston/westway-park-campus/",
+        "date": "2026-10-28"
+      },
+      "acres": {
+        "value": 46,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/houston/westway-park-campus/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Three data centers, 231,570 IT sq ft: HOU1 5150 Westway Park Blvd (110,190 IT sq ft, 15.6 MW), HOU2 5170 Westway Park Blvd (79,520, 9 MW), HOU3 11003 Corporate Centre Dr (41,860, 6.5 MW), all listing onsite carriers (company page checked 2026-10-28). Northwest Houston, Harris County (OSM). Pin is HOU1 (OSM address point).",
+    "id": "tx-harris-databank-westway-park",
+    "name": "DataBank Westway Park Campus (HOU1, HOU2, HOU3)",
+    "owner": "DataBank",
+    "state": "TX",
+    "county": "Harris County",
+    "town": "Houston",
+    "stage": "running",
+    "pin_source": "https://www.databank.com/data-centers/houston/westway-park-campus/",
+    "pin_address": "5150 Westway Park Blvd, Houston, TX 77041",
+    "pin_geocoder": "osm"
+  },
+  {
+    "id": "tx-el-paso-carlyle-fort-bliss",
+    "name": "Fort Bliss Army enhanced-use-lease AI data center",
+    "owner": "Carlyle (conditionally selected by the U.S. Army)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "El Paso County",
+    "town": "Fort Bliss",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-03-26",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 1384,
+        "unit": "acres of Army land (about)",
+        "kind": "real",
+        "source": "https://www.army.mil/article/291360",
+        "date": "2026-03-26"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Global Investment Firm Carlyle (NASDAQ: CG) was selected for a project on about 1,384 acres at Fort Bliss, Texas",
+        "source": "https://www.army.mil/article/291360",
+        "date": "2026-03-26"
+      },
+      {
+        "text": "...with Initial Operating Capability (IOC) at Fort Bliss projected for Fiscal Year 2027",
+        "source": "https://www.army.mil/article/291360",
+        "date": "2026-03-26"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Companies to enter negotiations to build commercial data center on Army installations",
+        "outlet": "Breaking Defense",
+        "url": "https://breakingdefense.com/2026/03/companies-to-enter-negotiations-to-build-commercial-data-center-on-army-installations/",
+        "date": "2026-03-26",
+        "tone": "neutral"
+      },
+      {
+        "title": "Commercial data centers at Army bases Fort Bliss and Dugway (title from URL)",
+        "outlet": "DefenseScoop",
+        "url": "https://defensescoop.com/2026/03/26/commercial-data-centers-army-bases-fort-bliss-dugway/",
+        "date": "2026-03-26",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Army Enhanced Use Lease (10 U.S.C. 2667). Carlyle was conditionally selected for exclusive negotiations; no final lease as of the Army release. The Army Corps of Engineers runs lease talks and environmental reviews. Developer pays; no upfront government cost. Capacity not stated by the Army (secondary reports of 2.5-3 GW and of 100 MW initially are unconfirmed). Separate from Meta's El Paso campus. Promoted from lead tx-el-paso-carlyle-fort-bliss."
+  },
+  {
+    "id": "tx-collin-cyrusone-richardson-dfw6",
+    "name": "CyrusOne DFW6 Richardson",
+    "owner": "CyrusOne",
+    "operator": "CyrusOne",
+    "tier": "large",
+    "state": "TX",
+    "county": "Collin County",
+    "town": "Richardson",
+    "lat": 32.9853391,
+    "lng": -96.6951747,
+    "pin_source": "https://communityimpact.com/richardson/business/cyrusone-investing-nearly-80m-in-richardson-data-center/",
+    "pin_address": "1510 E. Lookout Drive, Richardson, TX 75082",
+    "pin_geocoder": "osm",
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 79800000,
+        "unit": "USD (estimated cost to retrofit the existing building, TDLR filing TABS2024018795)",
+        "kind": "real",
+        "source": "https://communityimpact.com/richardson/business/cyrusone-investing-nearly-80m-in-richardson-data-center/",
+        "date": "2024-05-22"
+      },
+      "power_mw": {
+        "value": 21,
+        "unit": "MW IT capacity",
+        "kind": "real",
+        "source": "https://www.cyrusone.com/data-centers/north-america/richardson-texas",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "CyrusOne investing nearly $80M in Richardson data center",
+        "outlet": "Community Impact",
+        "url": "https://communityimpact.com/richardson/business/cyrusone-investing-nearly-80m-in-richardson-data-center/",
+        "date": "2024-05-22",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Company page: 130,000 sq ft facility, 56,000 sq ft technical space, 21 MW IT. Retrofit of an existing 125,115 sq ft building (no added floor space), construction planned mid-June 2024 to about mid-April 2025 per TDLR filing TABS2024018795 (via Community Impact). Stage 'running' because the company lists DFW6 among its data centers without an 'In Development' tag; no dated opening statement found. Separate campus from tx-collin-cyrusone-allen (2300 Chelsea Blvd, Allen). County by OSM address match (Richardson spans Dallas and Collin counties). Promoted from lead tx-dallas-cyrusone-richardson-dfw6."
+  },
+  {
+    "id": "tx-reeves-landbridge-powerbridge-alpha",
+    "name": "Alpha Digital Campus",
+    "owner": "PowerBridge LLC (on LandBridge land)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Reeves County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-05-06",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 2000,
+        "unit": "MW of initial co-located power generation (up to)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526209075/lb-ex99_1.htm",
+        "date": "2026-05-06"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 3400,
+        "unit": "acres (option to lease, up to about)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526209075/lb-ex99_1.htm",
+        "date": "2026-05-06"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Entered into a lease development agreement with PowerBridge LLC, providing the option to lease up to ~3,400 acres in Reeves County, Texas for a giga-scale data center campus with up to 2 GW of initial co-located power generation (Alpha Digital Campus).",
+        "source": "https://www.sec.gov/Archives/edgar/data/1995807/000119312526209075/lb-ex99_1.htm",
+        "date": "2026-05-06"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "LandBridge Q1 2026 results (SEC 8-K exhibit 99.1, filed 2026-05-06): lease development agreement with PowerBridge LLC giving the option to lease up to about 3,400 acres in Reeves County for a giga-scale data center campus with up to 2 GW of initial co-located generation, named the Alpha Digital Campus. No town, tenant or construction date stated. Also reported by DCD (https://www.datacenterdynamics.com/en/news/landbridge-powerbridge-partner-for-2gw-data-center-campus-in-west-texas/, date not verified). No source links it to tx-reeves-microsoft-pecos (Microsoft's Pecos campus, powered by Chevron's Project Kilby, announced 2026-06-22); overlap not ruled out. Promoted from lead tx-reeves-landbridge-powerbridge-alpha."
+  },
+  {
+    "id": "tx-travis-tesla-cortex",
+    "name": "Tesla Cortex AI training cluster (Giga Texas)",
+    "owner": "Tesla",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Travis County",
+    "town": "Del Valle (Giga Texas)",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas. We are currently building Cortex 2 at Gigafactory Texas to further increase our AI training compute capacity.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+        "date": "2026-01-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Tesla 2025 Form 10-K (filed 2026-01-29): 'In 2025, we further expanded Cortex, our training cluster at Gigafactory Texas' and 'We are currently building Cortex 2 at Gigafactory Texas to further increase our AI training compute capacity.' Tesla's Q3 2026 10-Q shows 'SI infrastructure' not yet placed in service of $10.956B (2026-09-30) vs $6.816B (2025-12-31), not tied to a site. Size (fan blogs: 200 MW permit, up to 500 MW for Cortex 2, 250 MW live April 2026) not confirmed by Tesla or a permit, so left blank. Running = Cortex 1; Cortex 2 under construction per the 10-K. Promoted from lead tx-travis-tesla-cortex."
+  },
+  {
+    "id": "tx-mclennan-infrakey-lacy-lakeview",
+    "name": "Infrakey Lacy Lakeview data center district (Ross / Elm Mott)",
+    "owner": "Infrakey (InfraKey Capital / Infrakey DC Parks)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "McLennan County",
+    "town": "Ross (near Elm Mott)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-11-24",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 10000000000,
+        "unit": "USD (about, full build)",
+        "kind": "real",
+        "source": "https://www.texastribune.org/2026/05/14/waco-data-center-lacy-lakeview-infrakey-texas/",
+        "date": "2026-05-14"
+      },
+      "power_mw": null,
+      "water_use": {
+        "value": 2000000,
+        "unit": "gallons per day at full build (about; first phase about 300,000), planned from reclaimed wastewater",
+        "kind": "real",
+        "source": "https://www.texastribune.org/2026/05/14/waco-data-center-lacy-lakeview-infrakey-texas/",
+        "date": "2026-05-14"
+      },
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 520,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.texastribune.org/2026/05/14/waco-data-center-lacy-lakeview-infrakey-texas/",
+        "date": "2026-05-14"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Residents' petition against the project (1,500+ signatures by early Dec 2025) and community meeting in Ross on 2025-12-07",
+        "source": "https://www.kwtx.com/2025/12/03/residents-oppose-proposed-10-billion-data-center-near-elm-mott/",
+        "date": "2025-12-03"
+      },
+      {
+        "what": "Data center opponent Amy Gage elected to Lacy Lakeview council (May 2, 2026); the only incumbent backing the project lost",
+        "source": "https://www.texastribune.org/2026/05/14/waco-data-center-lacy-lakeview-infrakey-texas/",
+        "date": "2026-05-14"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Proposed data center project for Waco area would be paradigm-changer",
+        "outlet": "The Texas Tribune / KERA",
+        "url": "https://www.texastribune.org/2025/11/24/texas-waco-data-center-project/",
+        "date": "2025-11-24",
+        "tone": "neutral"
+      },
+      {
+        "title": "Residents oppose proposed $10 billion data center near Elm Mott",
+        "outlet": "KWTX",
+        "url": "https://www.kwtx.com/2025/12/03/residents-oppose-proposed-10-billion-data-center-near-elm-mott/",
+        "date": "2025-12-03",
+        "tone": "bad"
+      },
+      {
+        "title": "$10 billion data center proposal advances near Lacy Lakeview",
+        "outlet": "KBTX",
+        "url": "https://www.kbtx.com/2026/05/13/10-billion-data-center-proposal-advances-near-lacy-lakeview/",
+        "date": "2026-05-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Waco data center Lacy Lakeview Infrakey (Waco Bridge story, title from URL)",
+        "outlet": "The Texas Tribune",
+        "url": "https://www.texastribune.org/2026/05/14/waco-data-center-lacy-lakeview-infrakey-texas/",
+        "date": "2026-05-14",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "520 acres of farmland west of Elm Mott in the Ross area, in Waco's extraterritorial jurisdiction; Lacy Lakeview signed an MOU in June 2025 and would need to annex the site plus a roughly three-mile corridor. InfraKey petitioned Waco in May 2026 to release 500+ acres from its ETJ. Waco has not agreed to the wastewater plan; no formal approvals as of 2026-05-14. Trade press reports up to 925 MW (not confirmed from a primary source). Promoted from lead tx-mclennan-infrakey-elm-mott (id changed to the city partner's name)."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "investment_usd": {
+        "value": 5000000000,
+        "unit": "USD (low end of company's $5B-$10B range if fully built)",
+        "kind": "real",
+        "source": "https://www.cyrusone.com/data-centers/north-america/sulphur-springs-texas",
+        "date": "2026-10-28"
+      },
+      "power_mw": null,
+      "water_use": {
+        "value": 1250,
+        "unit": "gallons per day per building (average, company estimate)",
+        "kind": "real",
+        "source": "https://www.cyrusone.com/data-centers/north-america/sulphur-springs-texas",
+        "date": "2026-10-28"
+      },
+      "power_source": {
+        "value": "New onsite natural gas generation at startup, owned, built and operated by an unnamed 'leading US power company'; grid interconnection later",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.cyrusone.com/data-centers/north-america/sulphur-springs-texas",
+        "date": "2026-10-28"
+      },
+      "cooling_type": {
+        "value": "Closed-loop cooling; initial fill water trucked in",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.cyrusone.com/data-centers/north-america/sulphur-springs-texas",
+        "date": "2026-10-28"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "The project is still in the due diligence and planning phase, and a final site plan has not yet been determined.",
+        "source": "https://www.cyrusone.com/data-centers/north-america/sulphur-springs-texas",
+        "date": "2026-10-28"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Company community page: phased campus on the former Monticello Thermo Mine along State Highway 11, Hopkins County, near Sulphur Springs; customer unnamed. Possible overlap with tx-hopkins-msb-sulphur-springs (MSB Global, city-owned former Luminant mine land off Thermo Road, under injunction): both are on former Thermo mine land, but the CyrusOne page names neither MSB nor the city, and its power is to come from an unnamed power company, while the MSB land is the subject of the city's lawsuit with Vistra/Luminant. No source ties the two together, so kept as separate records; merge if a source shows the same parcel. Promotes lead tx-hopkins-cyrusone-sulphur-springs.",
+    "id": "tx-hopkins-cyrusone-sulphur-springs",
+    "name": "CyrusOne Sulphur Springs campus (former Monticello Thermo Mine)",
+    "owner": "CyrusOne",
+    "state": "TX",
+    "county": "Hopkins County",
+    "town": "Sulphur Springs",
+    "stage": "announced",
+    "announced": null,
+    "confidence": "high"
   }
 ]

@@ -2098,7 +2098,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Planned as AI data center. Power available end Q3 2026; power and data center infrastructure targeted Q2 2027. Trackers call it Clarington/Hannibal Industrial Park. Stage building is uncertain (design and prep work)."
+    "notes": "Planned as AI data center. Power available end Q3 2026; power and data center infrastructure targeted Q2 2027. 30-year land lease from the Monroe County Port Authority at the Hannibal Industrial Park (Clarington address), a former aluminum processing site with existing switchyards and transmission; 570 MW in two phases (266 MW, then 304 MW pending regional transmission planning), announced 2024-06-28 (https://theenergymag.com/news/2024-06-28/bitdeer-bitcoin-mining-power-ohio-monroe/). Stage building is uncertain (design and prep work). OVERLAP CHECK (2026-10-28): separate from oh-monroe-mara-hannibal (MARA, on Long Ridge land next to the Long Ridge gas plant); both are on the former Ormet complex but have different owners, landlords and power contracts. Parcel numbers not checked."
   },
   {
     "id": "oh-trumbull-bitdeer-niles",
@@ -3242,8 +3242,8 @@
     "state": "OH",
     "county": "Delaware County",
     "town": "Lewis Center",
-    "lat": null,
-    "lng": null,
+    "lat": 40.167366,
+    "lng": -83.009899,
     "stage": "running",
     "announced": null,
     "confidence": "medium",
@@ -3286,7 +3286,10 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Lewis Center CMH1, Polaris area north of Columbus: 18,704 sq ft raised floor, 35.8 MW utility power (https://www.csquare.com/data-centers/columbus). Small floor area; counts only on utility power. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Lewis Center CMH1, Polaris area north of Columbus: 18,704 sq ft raised floor, 35.8 MW utility power (https://www.csquare.com/data-centers/columbus). Address 8180 Green Meadows Drive, Lewis Center, OH 43035, per Centersquare's Columbus spec sheet (checked 2026-10-28); Orange Township, Delaware County confirmed (OSM). Small floor area; counts only on utility power. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-CMH-SpecSheet.pdf",
+    "pin_address": "8180 Green Meadows Drive, Lewis Center, OH 43035",
+    "pin_geocoder": "osm"
   },
   {
     "id": "oh-monroe-mara-hannibal",
@@ -3353,7 +3356,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Operating bitcoin mine bought from Arkon Energy on 2024-11-05 (with Hopedale, OH; $67M+ for 222 MW interconnect-approved capacity). On 2026-04-30 MARA agreed to buy Long Ridge Energy & Power from FTAI Infrastructure (about $1.5B including debt): the gas plant next to the mine plus over 1,600 acres. MARA plans an AI/critical IT buildout starting 1H 2027, ready mid-2028, up to 600 gross MW. Bitdeer's separate Clarington site (oh-monroe-bitdeer-clarington) is also in Monroe County and Bitdeer has called it 'Clarington/Hannibal'; different owner, but check they are distinct parcels."
+    "notes": "Operating bitcoin mine bought from Arkon Energy on 2024-11-05 (with Hopedale, OH; $67M+ for 222 MW interconnect-approved capacity). On 2026-04-30 MARA agreed to buy Long Ridge Energy & Power from FTAI Infrastructure (about $1.5B including debt): the gas plant next to the mine plus over 1,600 acres. MARA plans an AI/critical IT buildout starting 1H 2027, ready mid-2028, up to 600 gross MW. OVERLAP CHECK (2026-10-28): kept separate from oh-monroe-bitdeer-clarington. Both sit on the former Ormet aluminum complex on the Ohio River, but they are different owners on different land: MARA's mine is next to the Long Ridge gas plant (MARA is buying Long Ridge), while Bitdeer holds a 30-year lease of Monroe County Port Authority land in the Hannibal Industrial Park (Clarington address) with its own 570 MW utility contract (https://theenergymag.com/news/2024-06-28/bitdeer-bitcoin-mining-power-ohio-monroe/). Parcel numbers not checked."
   },
   {
     "id": "oh-harrison-mara-hopedale",
@@ -3645,5 +3648,338 @@
       "metrics": "2026-10-15"
     },
     "notes": "Microsoft local page: site on Beech Road, New Albany; July 2026 update says 'New Albany site nears completion' (site preparation), with future phases planned. Earlier reporting: 184 acres at 3287 Beech Road (lead oh-licking-microsoft-campuses). County: the Beech Road address is in the Licking County part of New Albany per the lead; Microsoft's page names no county. Not the same as Google, Meta or AWS New Albany records. Paused April 2025, restarted."
+  },
+  {
+    "id": "oh-butler-amazon-trenton",
+    "name": "AWS Trenton campus (Madison and St. Clair townships annexation)",
+    "owner": "Amazon (Amazon Web Services)",
+    "operator": null,
+    "tier": "large",
+    "state": "OH",
+    "county": "Butler County",
+    "town": "Trenton",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 5000000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://local12.com/news/local/trenton-5-billion-amazon-data-center-proposal-annexation-townships-madison-st-clair-cincinnati",
+        "date": "2026-09-12"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 601,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://local12.com/news/local/trenton-5-billion-amazon-data-center-proposal-annexation-townships-madison-st-clair-cincinnati",
+        "date": "2026-09-12"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Madison Township and St. Clair Township trustees voted to reject Trenton's annexation petition for the AWS site",
+        "source": "https://www.wvxu.org/local-news/2026-08-25/madison-township-trenton-annex-hyperscale-data-center",
+        "date": "2026-08-25"
+      },
+      {
+        "what": "Woodsdale and Trenton Environmental Resistance (resident group) opposes the project",
+        "source": "https://www.wvxu.org/local-news/2026-08-25/madison-township-trenton-annex-hyperscale-data-center",
+        "date": "2026-08-25"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Madison Township rejects Trenton's effort to annex land for hyperscale data center",
+        "outlet": "WVXU",
+        "url": "https://www.wvxu.org/local-news/2026-08-25/madison-township-trenton-annex-hyperscale-data-center",
+        "date": "2026-08-25",
+        "tone": "bad"
+      },
+      {
+        "title": "$5B Amazon project pits city against townships",
+        "outlet": "Local 12 (WKRC)",
+        "url": "https://local12.com/news/local/trenton-5-billion-amazon-data-center-proposal-annexation-townships-madison-st-clair-cincinnati",
+        "date": "2026-09-12",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {},
+    "notes": "Proposed $5B AWS hyperscale campus on about 601 acres in Madison and St. Clair townships that Trenton is trying to annex (243 acres from Madison Township, 358 controlled by St. Clair). Reported 18 buildings of about 220,000 sq ft near Duke Energy's Madison gas plant; Trenton forecasts about $10M a year in tax at full build-out from 2033. Amazon offered each township $5M (WVXU). Amazon has not confirmed publicly. Both townships rejected the annexation petition Aug 24-25, 2026, sending it to a Butler County Commission hearing. Separate from Prologis's Project Mila in Trenton (oh-butler-prologis-trenton). Promoted from lead oh-butler-amazon-cincinnati-campus on two good sources (WVXU, Local 12)."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Cryptocurrency mining makes use of former paper mill",
+        "outlet": "Spectrum News",
+        "url": "https://www.mynews13.com/fl/orlando/news/2021/12/11/cryptocurrency-mining-makes-use-of-former-paper-mill",
+        "date": "2021-12-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Energy Harbor to provide nuclear electricity for Ohio bitcoin mining centre",
+        "outlet": "NucNet",
+        "url": "https://www.nucnet.org/news/energy-harbor-to-provide-nuclear-electricity-for-ohio-bitcoin-mining-centre-7-2-2021",
+        "date": "2021-07-27",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "id": "oh-coshocton-standardpower-coshocton",
+    "name": "Standard Power Coshocton (former WestRock paper mill)",
+    "owner": "Standard Power",
+    "state": "OH",
+    "county": "Coshocton County",
+    "town": "Coshocton",
+    "stage": "running",
+    "announced": null,
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Bitcoin co-mining (hosting) site at the former WestRock paper mill in Coshocton (mill closed 2015; Standard Power bought it in 2018). Dec 2021: about 1,200 miners running, most mill structures being demolished for 34 more miner containers and a data center, old on-site substation being reactivated (Spectrum News). Stage 'running' is the last confirmed status (Dec 2021); current status and MW not checked. Standard Power also has pa-beaver-standardpower-beavervalley. A 2021 report mentioned a planned second site in nearby Conesville (not checked). Not the same project as oh-coshocton-aligned-conesville (Aligned, Conesville Industrial Park). No 2024-2026 news found on this site (searched 2026-10-28).",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 41,
+        "unit": "MW (our math: 34 planned miner containers at about 1.2 MW each, per Spectrum News; current load unknown)",
+        "kind": "estimate",
+        "source": "https://www.mynews13.com/fl/orlando/news/2021/12/11/cryptocurrency-mining-makes-use-of-former-paper-mill",
+        "date": "2021-12-13"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Nuclear power under a five-year Energy Harbor supply deal starting December 2021",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.nucnet.org/news/energy-harbor-to-provide-nuclear-electricity-for-ohio-bitcoin-mining-centre-7-2-2021",
+        "date": "2021-07-27"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    }
+  },
+  {
+    "id": "oh-trumbull-oppidan-mcdonald-steel",
+    "name": "Oppidan data center campus (former McDonald Steel site)",
+    "owner": "Oppidan (developer); land assembled by AP McDonald LLC (Applied Partners)",
+    "operator": null,
+    "tier": "large",
+    "state": "OH",
+    "county": "Trumbull County",
+    "town": "McDonald",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": "2025-11-07",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 1000000000,
+        "unit": "USD ('could be a $1 billion data center'; still under negotiation)",
+        "kind": "estimate",
+        "source": "https://businessjournaldaily.com/major-data-center-planned-for-mcdonald-steel-site/",
+        "date": "2025-11-10"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 250,
+        "unit": "full-time jobs ($85,000-$150,000)",
+        "kind": "real",
+        "source": "https://www.vindy.com/news/local-news/2026/09/company-touts-proposed-data-center-for-mcdonald/",
+        "date": "2026-09-17"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 360,
+        "unit": "acres (former McDonald Steel property)",
+        "kind": "real",
+        "source": "https://www.tribtoday.com/news/local-news/2026/09/mcdonald-passes-1-year-moratorium-on-data-centers/",
+        "date": "2026-09-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "McDonald Village Council voted 5-0 at a special meeting for a 12-month moratorium on data centers",
+        "source": "https://www.tribtoday.com/news/local-news/2026/09/mcdonald-passes-1-year-moratorium-on-data-centers/",
+        "date": "2026-09-17"
+      },
+      {
+        "what": "Residents pushed back at public meetings over pollution, noise, truck traffic and a preschool about 100 yards away",
+        "source": "https://www.wkbn.com/news/local-news/mcdonald-news/mcdonald-residents-push-back-against-proposed-data-center/",
+        "date": "2026-09"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Major data center planned for McDonald Steel site",
+        "outlet": "Business Journal Daily",
+        "url": "https://businessjournaldaily.com/major-data-center-planned-for-mcdonald-steel-site/",
+        "date": "2025-11-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Company touts proposed data center for McDonald",
+        "outlet": "The Vindicator",
+        "url": "https://www.vindy.com/news/local-news/2026/09/company-touts-proposed-data-center-for-mcdonald/",
+        "date": "2026-09-17",
+        "tone": "neutral"
+      },
+      {
+        "title": "McDonald passes 1-year moratorium on data centers",
+        "outlet": "Tribune Chronicle",
+        "url": "https://www.tribtoday.com/news/local-news/2026/09/mcdonald-passes-1-year-moratorium-on-data-centers/",
+        "date": "2026-09-17",
+        "tone": "bad"
+      },
+      {
+        "title": "McDonald, Ohio council places moratorium on allowing data centers in village",
+        "outlet": "WKBN",
+        "url": "https://www.wkbn.com/news/local-news/mcdonald-news/mcdonald-council-places-moratorium-on-allowing-data-centers-in-village/",
+        "date": "2026-09",
+        "tone": "bad"
+      },
+      {
+        "title": "McDonald pauses data center development; YSU rethinks recruitment strategy",
+        "outlet": "Business Journal Daily",
+        "url": "https://businessjournaldaily.com/mcdonald-pauses-data-center-development-ysu-rethinks-recruitment-strategy/",
+        "date": "2026-09-17",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "100 Ohio Ave., McDonald (former U.S. Steel McDonald Works / McDonald Steel, ran 1915-2023). Applied Partners' AP McDonald LLC owned 52 acres and had 250 acres (Larry's Truck and Electric) and 65 acres (U.S. Steel) under contract in Nov 2025 (Business Journal). Minnesota developer Oppidan proposed 8-12 data center buildings plus 2-4 admin buildings in a five-year phased build, about 250 jobs and $7.3M a year in local taxes; no site plan filed; its consultants found heavy metals, petroleum and asbestos on site (Vindicator, Tribune Chronicle, Sept 2026). Village council passed a 12-month moratorium in Sept 2026 (stage 'blocked'). Possibly the '$1 billion data center that fell apart' in Mahoning Matters (2026-09-28), but that story could not be opened (site timed out and blocks scripted requests), so the link and whether Oppidan has formally walked away are unconfirmed. Promotes lead oh-trumbull-oppidan-mcdonald-steel."
+  },
+  {
+    "id": "oh-licking-edgeconnex-new-albany",
+    "name": "EdgeConneX New Albany campus (Innovation Campus Way)",
+    "owner": "EdgeConneX",
+    "operator": null,
+    "tier": "large",
+    "state": "OH",
+    "county": "Licking County",
+    "town": "New Albany",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "On-site natural gas plant PowerConneX II New Albany Energy Center, up to 216 MW, 12 engines, behind the meter (OPSB case 25-302-EL-BGN, certificate 2025-11-20)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/",
+        "date": "2026-10-28"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "EdgeConneX's own PowerConneX II page: 216 MW gas plant on about 48.9 acres serving a data center on the same site in New Albany, Licking County; construction began Nov 2025; first engines as early as Dec 2026, all by June 2027. DCD (https://www.datacenterdynamics.com/en/news/edgeconnex-files-to-convert-warehouse-and-build-new-700000-sq-ft-data-center-in-new-albany-ohio/, date not verified): Phase I converts the 524,525 sq ft warehouse at 9850 Innovation Campus Way; Phase II a new 700,000 sq ft two-story building plus energy center (Q3 2027). Reports of an approved 120 MW plant and a proposed 430 MW plant may be other PowerConneX phases; not linked here. Stage 'building' rests on the plant construction start. Promoted from lead oh-licking-edgeconnex-new-albany."
   }
 ]

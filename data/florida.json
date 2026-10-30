@@ -855,5 +855,90 @@
       "metrics": "2026-10-15"
     },
     "notes": "9701 S. John Young Pkwy, Orlando; 129,000+ sq ft on a 16-acre site (https://www.coresite.com/data-center/or1-orlando-fl). Size test: no MW published, so it counts as a large colocation campus on floor area (100,000+ sq ft rule, pass 3)."
+  },
+  {
+    "id": "fl-sarasota-north-port-holdings-300",
+    "name": "North Port 300 data center campus (Activity Center 6)",
+    "owner": "North Port Holdings 300 LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "FL",
+    "county": "Sarasota County",
+    "town": "North Port",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 50,
+        "unit": "MW (about)",
+        "kind": "estimate",
+        "source": "https://www.wusf.org/politics-issues/2026-09-05/seven-hours-400-comments-packed-city-hall-north-port-moves-halt-data-centers",
+        "date": "2026-09-05"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "About 400 public comments over a seven-hour meeting; North Port moved to halt data centers with an 18-month moratorium (this application reported exempt)",
+        "source": "https://www.wusf.org/politics-issues/2026-09-05/seven-hours-400-comments-packed-city-hall-north-port-moves-halt-data-centers",
+        "date": "2026-09-05"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Seven hours, 400 comments: packed City Hall as North Port moves to halt data centers",
+        "outlet": "WUSF (Suncoast Searchlight)",
+        "url": "https://www.wusf.org/politics-issues/2026-09-05/seven-hours-400-comments-packed-city-hall-north-port-moves-halt-data-centers",
+        "date": "2026-09-05",
+        "tone": "bad"
+      },
+      {
+        "title": "North Port releases new information on proposed data center as commission considers moratorium",
+        "outlet": "ABC7 Sarasota (mysuncoast.com)",
+        "url": "https://www.mysuncoast.com/2026/08/29/north-port-releases-new-information-proposed-data-center-commission-considers-moratorium/",
+        "date": "2026-08-29",
+        "tone": "neutral"
+      },
+      {
+        "title": "North Port workshop looks at impact of proposed data center",
+        "outlet": "ABC7 Sarasota (mysuncoast.com)",
+        "url": "https://www.mysuncoast.com/2026/09/03/north-port-workshop-looks-impact-proposed-data-center/",
+        "date": "2026-09-03",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "Seven-building, about 896,000 sq ft data center campus plus mixed use on private land north of I-75 and south of Yorkshire Street (Activity Center 6 since 2002). City staff finished an initial review and were waiting on the applicant to fix deficiencies (ABC7, Aug 29, 2026); not approved. The ~50 MW figure is from the Suncoast Searchlight report and may be an estimate. City documents not read. Promoted from lead fl-sarasota-north-port-holdings-300."
   }
 ]

@@ -326,9 +326,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "Five buildings at 1200-1500 N 40th Street near Sky Harbor. QTS page lists the campus but does not state build status; 'running' is from trackers and Phoenix council records (not opened). Check stage. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged.",
+    "notes": "Five buildings at 1200-1500 N 40th Street near Sky Harbor. QTS page lists the campus but does not state build status; 'running' is from trackers and Phoenix council records (not opened). Check stage. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged. Pass 4 (2026-10-28): Still tracker-only for status (Baxtel/datacentermap: DC1 entered service 2023, later buildings 2023-2024). No official or news source found; stage left 'running'.",
     "pin_source": "https://q.com/data-centers/phoenix-2/",
     "pin_address": "1200 N 40TH ST, PHOENIX, AZ, 85008"
   },
@@ -440,9 +440,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "Construction of first two buildings began July 2019 with completion projected Q4 2019; whether all are running not re-checked. Trackers cite 225 acres at NW corner of Bullard Ave and Yuma Rd. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged.",
+    "notes": "Construction of first two buildings began July 2019 with completion projected Q4 2019; whether all are running not re-checked. Trackers cite 225 acres at NW corner of Bullard Ave and Yuma Rd. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged. Pass 4 (2026-10-28): A Colliers Engineering project page (seen in search results; page now 404) said building 1 and Bullard Ave improvements were complete and buildings 2-6 under construction (undated). Still no Compass or city source; stage left 'running'.",
     "pin_source": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F006341%27",
     "pin_address": "Compass Datacenters PHX I, 400 S Bullard Ave, Goodyear AZ 85338 (Maricopa AQD facility F006341 point)"
   },
@@ -791,9 +791,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "Five buildings (~1.3M sq ft); three under construction, buildings 1-3 leased to an unnamed hyperscaler. Trackers give address 11753 W Lower Buckeye Rd.",
+    "notes": "Five buildings (~1.3M sq ft); three under construction, buildings 1-3 leased to an unnamed hyperscaler. Trackers give address 11753 W Lower Buckeye Rd. Wave 4 (2026-10-28): QTS Phoenix 4 overlap settled: NOT the same campus. Maricopa County AQD records put Prime PHX01 on parcel 500-66-005K (facility F054388, 3700 S Avondale Blvd, owner 11753 Lower Buckeye Property LLC), while 11753 W Lower Buckeye Rd is the address of QTS's own campus 'IB10 Hermosa Ranch LLC' (facility F054515, parcel 500-66-449, data center >100 MW permit P0013384) next door. The trackers' address for Prime was QTS's. QTS is now its own record (az-maricopa-qts-phoenix-4).",
     "pin_source": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F054388%27",
     "pin_address": "PHX01 (11753 Lower Buckeye Property LLC; Prime corporate address 400 N Ervay St Dallas), 3700 S Avondale Blvd, Avondale AZ 85353 (Maricopa AQD facility F054388 point)"
   },
@@ -848,9 +848,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "STACK lists PHX01 (Avondale, West Valley) and PHX02 (central Phoenix), 500 MW and 155 acres combined. Stage and opening date not confirmed; page describes both as STACK campuses. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged.",
+    "notes": "STACK lists PHX01 (Avondale, West Valley) and PHX02 (central Phoenix), 500 MW and 155 acres combined. Stage and opening date not confirmed; page describes both as STACK campuses. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged. Pass 4 (2026-10-28): STACK's 2022-11-08 release (https://www.stackinfra.com/wp-content/uploads/2022/11/STACK_PR_Phoenix_Land_Purchase110822.pdf) calls this its 'existing 80-acre, 150MW site in the Phoenix region', so it existed in 2022; it does not say it was operating. Stage left 'running'.",
     "pin_source": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F050905%27",
     "pin_address": "STACK Avondale campus site, Section 15 T1N R1W, Avondale AZ (Maricopa AQD facility F050905 point)"
   },
@@ -865,8 +865,8 @@
     "town": "Phoenix",
     "lat": 33.457557,
     "lng": -111.995289,
-    "stage": "running",
-    "announced": null,
+    "stage": "announced",
+    "announced": "2022-11-08",
     "confidence": "medium",
     "metrics": {
       "investment_usd": null,
@@ -899,15 +899,21 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "STACK Infrastructure ... announced its plans to develop a five-building, 230MW campus in the heart of central Phoenix, Arizona. This massively scalable 50-acre campus will be developed to support the increasing demand for critical capacity in this rapidly growing data center market.",
+        "source": "https://www.stackinfra.com/wp-content/uploads/2022/11/STACK_PR_Phoenix_Land_Purchase110822.pdf",
+        "date": "2022-11-08"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "See az-maricopa-stack-avondale. Stage and address not confirmed. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged.",
+    "notes": "See az-maricopa-stack-avondale. Stage and address not confirmed. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage still unconfirmed: company page re-read, gives no status; only trackers (baxtel, datacenterhawk) say running. Web search budget ran out before a news or city source was found. Stage left as is, flagged. Pass 4 (2026-10-28): Stage changed from 'running' (tracker-only) to 'announced'. STACK's own release (2022-11-08) announced plans for this 5-building, 230 MW, 50-acre campus near Sky Harbor with a dedicated onsite substation; STACK's PHX02 'Skyway' page (read 2026-10-28) now says 51 acres, nearly 250 MW, 5 buildings, and gives no status. Trackers (Baxtel) say the City of Phoenix issued the first building permit in January 2026, foundation work began September 2026, Holder Construction is GC, and buildings run through 2032; that would make it 'building', but no official or news source confirms it yet. Separate from QTS Phoenix 2 on N 40th St.",
     "pin_source": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F031911%27",
     "pin_address": "888 N 40TH ST, PHOENIX, AZ, 85008"
   },
@@ -968,9 +974,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "10256 Elliot Rd, Mesa. Tracker says PH1 opened 2022; NTT page wording is ambiguous, so stage 'building'. Pass 2 (2026-10-15): NTT PH1 page still calls PH1 'the first of seven planned data centers' (36 MW) and architect Corgan's page calls it a planned campus; trackers say PH1 running since 2022 and PH2-PH3 since 2024, but no official or news source confirms. Stage left 'building'. Pass 3 (2026-10-15): City of Mesa (2021-08-17, https://mesanow.org/news/public/article/2784) said NTT was building the 102-acre, 240 MW, seven-building campus, first building 36 MW, 'slated to open in early 2022'. Stage 'building' is sourced; 'running' rests on trackers only (no official or news source found).",
+    "notes": "10256 Elliot Rd, Mesa. Tracker says PH1 opened 2022; NTT page wording is ambiguous, so stage 'building'. Pass 2 (2026-10-15): NTT PH1 page still calls PH1 'the first of seven planned data centers' (36 MW) and architect Corgan's page calls it a planned campus; trackers say PH1 running since 2022 and PH2-PH3 since 2024, but no official or news source confirms. Stage left 'building'. Pass 3 (2026-10-15): City of Mesa (2021-08-17, https://mesanow.org/news/public/article/2784) said NTT was building the 102-acre, 240 MW, seven-building campus, first building 36 MW, 'slated to open in early 2022'. Stage 'building' is sourced; 'running' rests on trackers only (no official or news source found). Pass 4 (2026-10-28): No NTT opening announcement found; datacenterhawk says 36 MW commissioned, Baxtel says operational since 2022 (trackers only). Stage left 'building'.",
     "pin_source": "https://www.nttdata.com/en-us/services/global-data-centers/global-locations/americas/phoenix-data-centers/phoenix-ph1-data-center",
     "pin_address": "10256 E ELLIOT RD, MESA, AZ, 85212"
   },
@@ -1110,9 +1116,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-28"
     },
-    "notes": "NW of Ellsworth and Warner roads, SE Mesa. Stage 'building' assumes phase-one launch late 2026 is on track; not confirmed with a construction source. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage corrected from 'building' (a guess) to 'permitted': Mesa Planning and Zoning Board approved the 159-acre campus in late January 2025 and city staff confirmed on Feb. 3, 2025 that no council vote is needed (ABC15, citing Phoenix Business Journal, https://abc15.com/news/business/3-billion-mesa-data-center-campus-gets-green-light). No non-tracker source confirms construction has started.",
+    "notes": "NW of Ellsworth and Warner roads, SE Mesa. Stage 'building' assumes phase-one launch late 2026 is on track; not confirmed with a construction source. Pass 2 (2026-10-15): stage still not confirmed; company page gives no status and the search budget ran out. Pass 3 (2026-10-15): Stage corrected from 'building' (a guess) to 'permitted': Mesa Planning and Zoning Board approved the 159-acre campus in late January 2025 and city staff confirmed on Feb. 3, 2025 that no council vote is needed (ABC15, citing Phoenix Business Journal, https://abc15.com/news/business/3-billion-mesa-data-center-campus-gets-green-light). No non-tracker source confirms construction has started. Pass 4 (2026-10-28): No dated groundbreaking found. Novva earlier said the first data center would be complete in late 2026; Baxtel says Mesa 1 under construction with a 2027 date (tracker). Stage left 'permitted'.",
     "pin_source": "https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F055022%27",
     "pin_address": "Novva Phoenix LLC, NW corner Ellsworth Rd & Warner Rd, Mesa AZ 85212 (Maricopa AQD facility F055022 point)"
   },
@@ -2342,5 +2348,295 @@
       "metrics": "2026-10-15"
     },
     "notes": "2600 W Germann Rd, Chandler; 180,000 sq ft colocation facility, 26 MW of capacity, 40 customers (https://h5datacenters.com/phoenix-data-center.html)."
+  },
+  {
+    "id": "az-maricopa-amazon-mesa-pecos",
+    "name": "AWS Mesa Pecos Road campus",
+    "owner": "Amazon (Amazon Web Services)",
+    "operator": null,
+    "tier": "large",
+    "state": "AZ",
+    "county": "Maricopa County",
+    "town": "Mesa",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2023-09-26",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 71.3,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.aztechcouncil.org/amazon-submits-plans-for-multiple-data-centers-in-mesa/",
+        "date": "2023-09-26"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Amazon submits plans for multiple data centers in Mesa",
+        "outlet": "Phoenix Business Journal (via Arizona Technology Council)",
+        "url": "https://www.aztechcouncil.org/amazon-submits-plans-for-multiple-data-centers-in-mesa/",
+        "date": "2023-09-26",
+        "tone": "neutral"
+      },
+      {
+        "title": "Amazon Submits Docs for 2 Mesa Data Centers",
+        "outlet": "AZBEX",
+        "url": "https://azbex.com/planning-development/amazon-submits-docs-for-2-mesa-data-centers/",
+        "date": "2023-09-29",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {},
+    "notes": "10464 E. Pecos Road, Mesa: 71.3 acres (former 'Project Cork' site, bought Dec 2021 for just over $18M); presubmittal plans (Sept 2023) for two halls of about 227,000 sq ft each. EPA ECHO lists 'AMAZON WEB SERVICES MESA' at 10464 E Pecos Rd (facility 110072165193) with a Clean Water Act stormwater permit record, retrieved 2026-10-28; that is a construction stormwater permit, so stage 'permitted'. About 4 miles from the Elliot Road site (az-maricopa-amazon-mesa-elliot); Propmodo's 'two 96 MW campuses under construction in Mesa' may be these two, not confirmed. Promoted from lead az-maricopa-amazon-mesa-pecos."
+  },
+  {
+    "id": "az-maricopa-qts-phoenix-4",
+    "name": "QTS Phoenix 4 campus (Hermosa Ranch, Lower Buckeye Rd)",
+    "owner": "QTS Data Centers (IB10 Hermosa Ranch LLC)",
+    "operator": "QTS Data Centers",
+    "tier": "large",
+    "state": "AZ",
+    "county": "Maricopa County",
+    "town": "Avondale",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "QTS lists 'Phoenix 4' at 11753 W Lower Buckeye Rd, Tolleson AZ 85353 (https://q.com/data-centers/phoenix-4/, no size or status). Maricopa County AQD: facility F054515 'IB10 Hermosa Ranch' (IB10 Hermosa Ranch LLC), 11753 W Lower Buckeye Rd, Avondale, parcel 500-66-449, type 'Data Centers (>100 MW)', permit P0013384, generators 'Not Yet Installed' (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F054515%27); and earthmoving permit F056815 'Qts Data Center' (Rummel Construction), 11545 W Pioneer St, Tolleson, same parcel, status operating (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F056815%27), so site work is under way: stage 'building'. Large because AQD classes it as a >100 MW data center. Separate from Prime PHX01 (parcel 500-66-005K, 3700 S Avondale Blvd). Promotes lead az-maricopa-qts-phoenix-4."
+  },
+  {
+    "id": "az-pinal-ryan-southwest-crossing",
+    "name": "Southwest Crossing Data Park",
+    "owner": "Ryan Companies",
+    "operator": null,
+    "tier": "large",
+    "state": "AZ",
+    "county": "Pinal County",
+    "town": "Eloy",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-01-24",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 687000000,
+        "unit": "USD (construction cost could exceed)",
+        "kind": "estimate",
+        "source": "https://www.connectcre.com/stories/ryan-swapping-eloy-site-from-warehouses-to-data-center/",
+        "date": "2025-01-24"
+      },
+      "power_mw": {
+        "value": 400,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://www.connectcre.com/stories/ryan-swapping-eloy-site-from-warehouses-to-data-center/",
+        "date": "2025-01-24"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 122,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.connectcre.com/stories/ryan-swapping-eloy-site-from-warehouses-to-data-center/",
+        "date": "2025-01-24"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Ryan swapping Eloy site from warehouses to data center",
+        "outlet": "Connect CRE",
+        "url": "https://www.connectcre.com/stories/ryan-swapping-eloy-site-from-warehouses-to-data-center/",
+        "date": "2025-01-24",
+        "tone": "neutral"
+      },
+      {
+        "title": "Ryan Companies files to develop 400MW data center campus outside Phoenix, Arizona",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/ryan-companies-files-to-develop-400mw-data-center-campus-outside-phoenix-arizona",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "400MW data center campus proposed in Casa Grande, Arizona",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/400mw-data-center-campus-proposed-in-casa-grande-arizona/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Houser and Estrella roads, just east of I-10, in Eloy (Pinal County), near Casa Grande. Ryan switched the site from the planned Southwest Crossing Industrial Park to a three-building data center park: 855,000+ sq ft (up to 1.25M sq ft), 400 MW (Connect CRE, 2025-01-24; DCD cites city documents for 400 MW and $470M+). Eloy P&Z recommended the rezoning Jan 15, 2025; council approval (reported Feb 2025, unanimous, 60 ft height) seen only in a tracker, so stage stays announced. The lead's DCD 'Casa Grande' article gave ~172 acres, 4 buildings and ~$1.6B, which may reflect a later expansion (trackers list a 'Southwest Crossing Expansion'); not verified, kept as one campus. Investment figures differ by source ($470M, $687M, $1.6B). Promoted from lead az-pinal-ryan-southwest-crossing."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "investment_usd": {
+        "value": 3000000000,
+        "unit": "USD (announced)",
+        "kind": "real",
+        "source": "https://kjzz.org/content/988586/mohave-county-welcomes-3-billion-renewable-energy-data-center",
+        "date": "2019-06-06"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "Renewable-powered data center, as announced",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://kjzz.org/content/988586/mohave-county-welcomes-3-billion-renewable-energy-data-center",
+        "date": "2019-06-06"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 700,
+        "unit": "acres (over)",
+        "kind": "real",
+        "source": "https://kjzz.org/content/988586/mohave-county-welcomes-3-billion-renewable-energy-data-center",
+        "date": "2019-06-06"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Mohave County Welcomes $3 Billion Renewable Energy Data Center",
+        "outlet": "KJZZ (Fronteras Desk)",
+        "url": "https://kjzz.org/content/988586/mohave-county-welcomes-3-billion-renewable-energy-data-center",
+        "date": "2019-06-06",
+        "tone": "good"
+      },
+      {
+        "title": "Mohave County May Remove Data Centers as Economic Development Goal",
+        "outlet": "AZBEX",
+        "url": "https://azbex.com/economic-development/mohave-county-may-remove-data-centers-as-economic-development-goal/",
+        "date": "2025-07-23",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Announced June 2019 as a $3B renewable-powered data center on 700+ acres; county economic development said it was expected to operate by end of 2019 (KJZZ). AZBEX (2025-07-23): 'The Hive never started construction, and the project was officially cancelled in mid-2021'; Pegasus also proposed a 770-acre expansion code-named 'Firefly' in 2019 (outcome unknown). A tracker lists 340 MW; not recorded. Exact parcel unknown. Promotes lead az-mohave-pegasus-the-hive.",
+    "id": "az-mohave-pegasus-the-hive",
+    "name": "The Hive (Pegasus Group Holdings / Plus Minus Power)",
+    "owner": "Pegasus Group Holdings and Plus Minus Power",
+    "state": "AZ",
+    "county": "Mohave County",
+    "town": "south of Kingman",
+    "stage": "cancelled",
+    "announced": "2019-06-06",
+    "confidence": "medium"
   }
 ]

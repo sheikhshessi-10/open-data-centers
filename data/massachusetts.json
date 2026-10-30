@@ -409,8 +409,8 @@
     "state": "MA",
     "county": "Middlesex County",
     "town": "Waltham",
-    "lat": null,
-    "lng": null,
+    "lat": 42.396914,
+    "lng": -71.266561,
     "stage": "running",
     "announced": null,
     "confidence": "medium",
@@ -453,6 +453,9 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Waltham BOS1 in the Route 128 corridor: 50,150 sq ft raised floor, 38.2 MW utility power (https://www.csquare.com/data-centers/boston). Watertown BOS4 (19.1 MW) not included. Centersquare's page gives the town but no street address, so no coordinates, and the county is inferred from the town name only (confirm with the address). 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+    "notes": "Waltham BOS1 in the Route 128 corridor: 50,150 sq ft raised floor, 38.2 MW utility power (https://www.csquare.com/data-centers/boston). Centersquare's Boston spec sheet (checked 2026-10-28) gives 580 Winter Street and 115 2nd Avenue, Waltham, MA 02451; Middlesex County confirmed (OSM). Watertown BOS4 (486 Arsenal Way, 19.1 MW) not included. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county.",
+    "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-BOS-SpecSheet.pdf",
+    "pin_address": "580 Winter Street, Waltham, MA 02451",
+    "pin_geocoder": "osm"
   }
 ]

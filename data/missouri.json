@@ -1172,7 +1172,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "SW corner of Central City Rd and 20th St, west Joplin. Applicant James (Jimmer) Pinjuv, managing member of Wildwood Ranch LLC. Annexation applied 2025-12-04; P&Z approved 2026-01-12; council final approval of annexation and M-2 rezoning (Bills 2026-256/257) 2026-02-17. City, 2026-03-06: no construction permit applications; developer doing an electric power feasibility study. End user not named (trackers link Abits Group, unconfirmed). Regional listing says 200 MW+ (via DCD, not read). Promotes lead mo-jasper-wildwood-ranch-joplin. Tracker (missouridatacenters.org) reports Geronimo Power emerged as developer and a March 2026 lawsuit in Jasper County Circuit Court to void the rezoning; neither verified in a news or court source. Pass 3 (2026-10-15): Lead mo-jasper-geronimo re-checked: KOAM's Geronimo story names no site and does not mention Wildwood Ranch; kept separate."
+    "notes": "SW corner of Central City Rd and 20th St, west Joplin. Applicant James (Jimmer) Pinjuv, managing member of Wildwood Ranch LLC. Annexation applied 2025-12-04; P&Z approved 2026-01-12; council final approval of annexation and M-2 rezoning (Bills 2026-256/257) 2026-02-17. City, 2026-03-06: no construction permit applications; developer doing an electric power feasibility study. End user not named (trackers link Abits Group, unconfirmed). Regional listing says 200 MW+ (via DCD, not read). Promotes lead mo-jasper-wildwood-ranch-joplin. Tracker (missouridatacenters.org) reports Geronimo Power emerged as developer and a March 2026 lawsuit in Jasper County Circuit Court to void the rezoning; neither verified in a news or court source. Pass 3 (2026-10-15): Lead mo-jasper-geronimo re-checked: KOAM's Geronimo story names no site and does not mention Wildwood Ranch; kept separate. Wave 4 (2026-10-28): Geronimo lead settled as a separate project and promoted to its own record (mo-jasper-geronimo-sarcoxie): Joplin Globe (2026-03-25) and KOAM place Geronimo south of MO-96 and west of La Russell in eastern Jasper County, about 15+ miles east of the Wildwood Ranch land in west Joplin, and neither mentions Wildwood Ranch. Only the tracker ties them."
   },
   {
     "id": "mo-st-louis-city-contour-armory",
@@ -1379,5 +1379,262 @@
       "news": "2026-10-15"
     },
     "notes": "Off I-70 on the west edge of Warrenton. Crusoe named as developer by a Warren County economic consultant (Nov 2025, KMOV). Bloomberg (June 18, 2026, unconfirmed by the companies) reported Meta contracted capacity at Crusoe's Childress TX and Warrenton MO sites, about 1.6 GW combined. Trackers say: ~340 acres at 22151 NW Service Rd, two 805,000 sq ft buildings, Board of Aldermen approved a CUP and site plan Jan 2026 (unverified; stage kept 'announced'). Developer considering closed-loop cooling. Bloomberg page not opened (paywall); DCD page 403. Promotes lead mo-warren-warrenton."
+  },
+  {
+    "id": "mo-platte-lambda-kansas-city",
+    "name": "Lambda Kansas City AI factory (AirWorld Center, Northland)",
+    "owner": "Lambda",
+    "operator": "Lambda",
+    "tier": "large",
+    "state": "MO",
+    "county": "Platte County",
+    "town": "Kansas City",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": "2025-10-28",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 500000000,
+        "unit": "USD (initial phase, about half a billion)",
+        "kind": "real",
+        "source": "https://lambda.ai/blog/lambda-to-build-a-100mw-ai-factory-in-kansas-city-mo",
+        "date": "2025-10-28"
+      },
+      "power_mw": {
+        "value": 24,
+        "unit": "MW at launch; can scale past 100 MW",
+        "kind": "real",
+        "source": "https://lambda.ai/blog/lambda-to-build-a-100mw-ai-factory-in-kansas-city-mo",
+        "date": "2025-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Lambda Doubles Down on Midwest Expansion, To Build AI Factory in Kansas City, MO",
+        "outlet": "Lambda (company blog)",
+        "url": "https://lambda.ai/blog/lambda-to-build-a-100mw-ai-factory-in-kansas-city-mo",
+        "date": "2025-10-28",
+        "tone": "neutral"
+      },
+      {
+        "title": "State-of-the-art AI factory to locate here",
+        "outlet": "Platte County Landmark",
+        "url": "https://plattecountylandmark.com/2025/11/05/state-of-the-art-ai-factory-to-locate-here/",
+        "date": "2025-11-05",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Promoted from lead mo-unknown-lambda-kansas-city. Lambda converts an unoccupied building built in 2009 (formerly a bank's compute data center, per Missouri Business Alert) into an AI factory with 10,000+ NVIDIA Blackwell Ultra GPUs for one customer under a multi-year deal. Missouri state tax incentives, amount not published (Platte County Landmark). Platte County Landmark (2025-11-05): the Platte County EDC is under an NDA and would not give the address, but said the site is in the AirWorld Center, the business park just south of KCI airport in Platte County. DCD reports a former Bank of America campus at 11155 N Airworld Drive (article not opened, 403); no pin set. Launch was targeted for early 2026; no source found confirming it is live as of 2026-10-28, so stage is 'building'."
+  },
+  {
+    "id": "mo-jasper-geronimo-sarcoxie",
+    "name": "Geronimo Power data center and solar park (eastern Jasper County, near Sarcoxie)",
+    "owner": "Geronimo Power",
+    "operator": null,
+    "tier": "large",
+    "state": "MO",
+    "county": "Jasper County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-03",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Minnesota company plans data center park for eastern Jasper County",
+        "outlet": "Joplin Globe",
+        "url": "https://www.joplinglobe.com/news/minnesota-company-plans-data-center-park-for-eastern-jasper-county/article_6f4b47a5-fa91-4f35-91d7-5cbfc1c4b789.html",
+        "date": "2026-03-25",
+        "tone": "neutral"
+      },
+      {
+        "title": "Local lawmakers host information session on proposed Jasper County data center project",
+        "outlet": "KOAM",
+        "url": "https://www.koamnewsnow.com/news/top-stories/local-lawmakers-host-information-session-on-proposed-jasper-county-data-center-project/article_81002b67-9f0a-4764-9525-fc82524e64f1.html",
+        "date": "2026-04-23",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28"
+    },
+    "notes": "Geronimo Power (Bloomington, MN) confirmed by email to the Joplin Globe it is evaluating land south of Missouri Highway 96 and west of La Russell and County Route U for a hyperscale data center plus a solar and battery park just north of Liberty's La Russell Energy Center; size not yet known; presented to Sarcoxie City Council in early March 2026; Jasper County has no zoning and has signed no agreements. Trackers give 120-450 MW (not used). Separate from Wildwood Ranch in west Joplin (mo-jasper-wildwood-ranch-joplin): no news source links them. Promotes lead mo-jasper-geronimo."
+  },
+  {
+    "id": "mo-jackson-revitalization-unlimited-kc-tower",
+    "name": "Quality Hill vertical data center (10th and Central)",
+    "owner": "Revitalization Unlimited",
+    "operator": null,
+    "tier": "large",
+    "state": "MO",
+    "county": "Jackson County",
+    "town": "Kansas City",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 183000000,
+        "unit": "USD (estimated)",
+        "kind": "estimate",
+        "source": "https://www.kcur.org/politics-elections-and-government/2026-07-22/kansas-city-downtown-data-center-western-newspaper-union-quality-hill-20-story",
+        "date": "2026-07-22"
+      },
+      "power_mw": {
+        "value": 24,
+        "unit": "MW IT (30 MW Bloom fuel cells)",
+        "kind": "real",
+        "source": "https://www.datacenterknowledge.com/data-center-site-selection/vertical-data-centers-face-cost-proximity-trade-offs",
+        "date": "2026"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Bloom Energy fuel cells (30 MW)",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.datacenterknowledge.com/data-center-site-selection/vertical-data-centers-face-cost-proximity-trade-offs",
+        "date": "2026"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 0.23,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.kcur.org/politics-elections-and-government/2026-07-22/kansas-city-downtown-data-center-western-newspaper-union-quality-hill-20-story",
+        "date": "2026-07-22"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Kansas City Plan Commission voted 6-0 to deny the proposal (Aug 2026); developer may ask City Council to override",
+        "source": "https://fox4kc.com/news/kansas-city-planning-commission-rejects-proposal-for-20-story-data-center/amp/",
+        "date": null
+      },
+      {
+        "what": "Two 4th District councilmembers publicly oppose the project (demolition of the historic Western Newspaper Union building, few jobs)",
+        "source": "https://www.kctv5.com/2026/07/27/two-kansas-city-councilmembers-oppose-proposed-downtown-kansas-city-data-center/",
+        "date": "2026-07-27"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Kansas City downtown data center would replace Western Newspaper Union building in Quality Hill",
+        "outlet": "KCUR",
+        "url": "https://www.kcur.org/politics-elections-and-government/2026-07-22/kansas-city-downtown-data-center-western-newspaper-union-quality-hill-20-story",
+        "date": "2026-07-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Kansas City residents question whether a 20-story data center is a developer's Trojan Horse",
+        "outlet": "KCUR",
+        "url": "https://www.kcur.org/housing-development-section/2026-07-29/kansas-city-downtown-data-center-revitalization-unlimited-historic-building",
+        "date": "2026-07-29",
+        "tone": "bad"
+      },
+      {
+        "title": "Data center tower may not replace historic downtown building",
+        "outlet": "Axios Kansas City",
+        "url": "https://www.axios.com/local/kansas-city/2026/07/22/data-center-tower-downtown-kansas-city-10th-central",
+        "date": "2026-07-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Kansas City planning commission rejects proposal for 20-story data center",
+        "outlet": "FOX4",
+        "url": "https://fox4kc.com/news/kansas-city-planning-commission-rejects-proposal-for-20-story-data-center/amp/",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "20-story, ~384 ft, 141,000 sq ft tower designed by SOM on a 0.23-acre site at 10th and Central (Quality Hill), replacing the historic Western Newspaper Union building; only two floors would hold servers per KCUR. Miami-based Revitalization Unlimited (CEO Steve Austin). City Plan Commission denied it 6-0 on Aug 5, 2026; no City Council vote found as of 2026-10-28, so stage blocked (could be revived by council override). Promoted from lead mo-jackson-revitalization-unlimited-kc-tower."
   }
 ]

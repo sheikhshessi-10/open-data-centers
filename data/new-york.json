@@ -1009,5 +1009,75 @@
       "metrics": "2026-10-15"
     },
     "notes": "375 Pearl St, the former Verizon Building, over a million sq ft; 222,000 sq ft data center footprint, 18 MW capacity, 23 carriers (https://sabeydatacenters.com/locations/new-york-data-center). Included as about 20 MW and over 100,000 sq ft."
+  },
+  {
+    "operator": "DataBank",
+    "tier": "large",
+    "lat": 41.039992,
+    "lng": -73.989651,
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 30,
+        "unit": "MW critical IT load (LGA3 20 + LGA4 10)",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/",
+        "date": "2026-10-28"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Existing utility-owned substation, 30 MW expandable to 45 MW; room for a second 45 MW DataBank substation",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/",
+        "date": "2026-10-28"
+      },
+      "acres": {
+        "value": 34,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/",
+        "date": "2026-10-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "34-acre campus, 165,000 IT sq ft: LGA3 (110,000 IT sq ft, 20 MW) and LGA4 (2000 Corporate Drive, 55,000 IT sq ft, 10 MW), both listing onsite carriers (company page checked 2026-10-28). Town of Orangetown, Rockland County (OSM).",
+    "id": "ny-rockland-databank-orangeburg",
+    "name": "DataBank Orangeburg Campus (LGA3, LGA4)",
+    "owner": "DataBank",
+    "state": "NY",
+    "county": "Rockland County",
+    "town": "Orangeburg",
+    "stage": "running",
+    "pin_source": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/",
+    "pin_address": "2000 Corporate Drive, Orangeburg, NY 10962",
+    "pin_geocoder": "osm"
   }
 ]

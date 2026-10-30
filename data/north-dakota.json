@@ -470,5 +470,218 @@
       "metrics": "2026-10-15"
     },
     "notes": "Leased site, historically bitcoin mining/hosting. Exact address and opening year not sourced. Core Scientific is converting facilities toward high-density colocation (CoreWeave); whether Grand Forks has been converted is not stated."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "The North Dakota Property on 81st Street, Nekoma, Cavalier County holds the Stanley R. Mickelson Safeguard Complex, renamed the Nekoma Pyramid, a non-operational data center; total capacity approximately 200MW-300MW, 2.5MW active.",
+        "source": "https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-80.htm",
+        "date": "2026-02-02"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Burgum: Bitzero to turn Nekoma pyramid into secure data center",
+        "outlet": "KFYR",
+        "url": "https://www.kfyrtv.com/2022/07/26/burgum-bitzero-turn-nekoma-pyramid-into-secure-data-center/",
+        "date": "2022-07-26",
+        "tone": "good"
+      }
+    ],
+    "contacts": [],
+    "id": "nd-cavalier-bitzero-nekoma",
+    "name": "Nekoma Pyramid (Stanley R. Mickelsen Safeguard Complex)",
+    "owner": "Bitzero Holdings (Bitzero ND I, LLC)",
+    "state": "ND",
+    "county": "Cavalier County",
+    "town": "Nekoma",
+    "stage": "announced",
+    "announced": "2022-07-18",
+    "confidence": "high",
+    "checked": {
+      "metrics": "2026-10-28"
+    },
+    "notes": "Bitzero (bitcoin miner; its mining runs in Norway) bought the former Cold War missile defense site from the Cavalier County Job Development Authority on 2022-07-18; the authority holds a right of first refusal to buy it back until 2027-10-31. Phase 0 site prep done 2022; Phase 1 confirmed power Aug 23, 2024; Phase 2 (design, developing inactive capacity) has no date. Cushman & Wakefield had an exclusive agreement to sell or lease it (expired 2025-01-31). Sources: Bitzero Annual Information Form FY2025 and related SEC 40-F exhibits (https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-80.htm, https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-44.htm). Earlier news cited a 200 MW, $400-500M plan. Promoted from lead nd-cavalier-bitzero-nekoma.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 200,
+        "unit": "MW: total capacity stated as approximately 200-300 MW (low end shown); only 2.5 MW active, unused",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-80.htm",
+        "date": "2026-02-02"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Wind, natural gas and grid; 80,000-gallon diesel tank for backup",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-80.htm",
+        "date": "2026-02-02"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 184,
+        "unit": "acres (over 184)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/0002100457/000175392626000899/g085467_ex99-80.htm",
+        "date": "2026-02-02"
+      }
+    }
+  },
+  {
+    "id": "nd-cass-geronimo-harmony-energy-park",
+    "name": "Harmony Energy Park",
+    "owner": "Geronimo Power",
+    "operator": null,
+    "tier": "large",
+    "state": "ND",
+    "county": "Cass County",
+    "town": "Harmony Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-09-15",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 540,
+        "unit": "MW peak demand",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      },
+      "water_use": {
+        "value": 20000,
+        "unit": "gallons per day peak (closed loop)",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      },
+      "power_source": {
+        "value": "New generation: 200 MW solar and 200 MW battery storage on site; company says renewables, batteries and possibly natural gas",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      },
+      "cooling_type": {
+        "value": "closed-loop",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": {
+        "value": "Geronimo pitch: $140M+ (about $100M property tax, $20M resident payments, $20M community fund) and a 150% property value guarantee",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/10/13/geronimo-power-pushes-back-against-proposed-harmony-township-moratorium-with-140m-incentive-pitch/",
+        "date": "2026-10-13"
+      },
+      "utility": {
+        "value": "Otter Tail Power",
+        "unit": "utility",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      },
+      "acres": {
+        "value": 640,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Harmony Township board weighing a 24-month data center moratorium (vote scheduled late Oct 2026); residents question use of prime farmland",
+        "source": "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/?outputType=amp",
+        "date": "2026-10-22"
+      },
+      {
+        "what": "Casselton-area residents question the data center location on prime farmland",
+        "source": "https://www.valleynewslive.com/2026/10/05/casselton-area-residents-question-data-center-location-prime-farmland/",
+        "date": "2026-10-05"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "Former township board chairman Tom Roden held a conditional purchase agreement with Geronimo for the site; zoning standards were eased months before the application",
+        "source": "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/?outputType=amp",
+        "date": "2026-10-22"
+      }
+    ],
+    "news": [
+      {
+        "title": "2nd Fargo-area data center would use double the power of Harwood site",
+        "outlet": "North Dakota Monitor via KFGO",
+        "url": "https://kfgo.com/2026/09/30/2nd-fargo-area-data-center-would-use-double-the-power-of-harwood-site/",
+        "date": "2026-09-30",
+        "tone": "neutral"
+      },
+      {
+        "title": "Geronimo Power eyes possible data center project in Cass County",
+        "outlet": "Valley News Live",
+        "url": "https://www.valleynewslive.com/2026/09/10/geronimo-power-eyes-possible-data-center-project-cass-county/",
+        "date": "2026-09-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Geronimo Power pushes back ahead of vote on Harmony Township development moratorium",
+        "outlet": "Valley News Live",
+        "url": "https://www.valleynewslive.com/2026/10/22/geronimo-power-pushes-back-ahead-vote-harmony-township-development-moratorium/?outputType=amp",
+        "date": "2026-10-22",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "640 acres near the Bison Substation north of Mapleton, west of Fargo (lead: Section 15 near Wheatland). Conditional use permit application filed with Harmony Township Sept 15, 2026 (reported by several outlets; filing itself not read). CEO Blake Nixon said it cannot be built without the township permit and did not rule out litigation. Construction 2-4 years. Moratorium vote outcome not found as of 2026-10-28. Separate from nd-cass-applied-digital-polaris-forge-2 (Harwood). Promoted from lead nd-cass-geronimo-harmony-township."
   }
 ]

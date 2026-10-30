@@ -1063,5 +1063,108 @@
       "metrics": "2026-10-15"
     },
     "notes": "Microsoft local page (Construction update September 2026): 'Early construction activities have started at the Silver Springs site.' Microsoft bought about 274 acres off Highway 50 in Silver Springs (DCD); Lyon County approved CUPs for Microsoft-affiliated Nighthawk and RNO18 substations on 2026-03-05 (Carson Now). Promoted from lead nv-lyon-microsoft-silver-springs."
+  },
+  {
+    "id": "nv-washoe-ellis-webb-reno",
+    "name": "Webb Data Center (North Valleys)",
+    "owner": "Ellis Partners",
+    "operator": null,
+    "tier": "large",
+    "state": "NV",
+    "county": "Washoe County",
+    "town": "Reno",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 28.5,
+        "unit": "MW (planned power use, per Reno Gazette Journal as cited in a state Sagebrush Ecosystem Council document)",
+        "kind": "estimate",
+        "source": "https://sagebrusheco.nv.gov/uploadedFiles/sagebrusheconvgov/content/Meetings/2025/Agenda Item 6 Data Centers.pdf",
+        "date": "2025"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "NV Energy (new substation; will-serve letter)",
+        "unit": "utility",
+        "kind": "real",
+        "source": "https://thisisreno.com/2025/01/city-council-denies-north-valleys-data-center-appeal-after-multiple-messy-meetings/",
+        "date": "2025-01"
+      },
+      "acres": {
+        "value": 6,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://datacenterdynamics.com/en/news/sierra-club-appeals-against-82000-sq-ft-data-center-in-reno-nevada",
+        "date": "2025"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Sierra Club Toiyabe Chapter appealed the Planning Commission's 4-2 approval (Dec 18, 2024); Reno City Council denied the appeal and approved the ordinance on second reading Jan 8, 2025",
+        "source": "https://thisisreno.com/2025/01/sierra-club-appeals-reno-planning-commission-data-center-approval/",
+        "date": "2025-01"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "Ethics questions because former Reno city manager Doug Thornley later represented Ellis Partners",
+        "source": "https://thisisreno.com/2025/01/city-council-denies-north-valleys-data-center-appeal-after-multiple-messy-meetings/",
+        "date": "2025-01"
+      }
+    ],
+    "news": [
+      {
+        "title": "City Council denies North Valleys data center appeal after multiple messy meetings",
+        "outlet": "This Is Reno",
+        "url": "https://thisisreno.com/2025/01/city-council-denies-north-valleys-data-center-appeal-after-multiple-messy-meetings/",
+        "date": "2025-01",
+        "tone": "neutral"
+      },
+      {
+        "title": "Effort to block Reno data center offers glimpse of increasingly thorny issue in Nevada",
+        "outlet": "Nevada Current",
+        "url": "https://nevadacurrent.com/?p=211895",
+        "date": "2025-01",
+        "tone": "neutral"
+      },
+      {
+        "title": "Sierra Club appeals against 82,000 sq ft data center in Reno, Nevada",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/sierra-club-appeals-against-82000-sq-ft-data-center-in-reno-nevada",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-28",
+      "news": "2026-10-28",
+      "opposition": "2026-10-28"
+    },
+    "notes": "82,000 sq ft data center on a ~6-acre lot in Reno's North Valleys by Ellis Partners. Planning Commission approved 4-2 on Dec 18, 2024; council denied the Sierra Club appeal and adopted the ordinance Jan 8, 2025. 28.5 MW is from the Reno Gazette Journal (not readable), cited in a Nevada Sagebrush Ecosystem Council agenda document; no company figure. Construction status not found (a tracker says operational 2029). Read via search summaries 2026-10-28. Promoted from lead nv-washoe-webb-reno."
   }
 ]

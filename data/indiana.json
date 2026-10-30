@@ -1449,7 +1449,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Phase 1 is two buildings, operations targeted 2027. Trackers list 2.1 GW here and a separate 430 MW Coatue/Fluidstack 'Next Frontier' campus at New Lebanon (Sullivan County, DCD); possibly the same project. Check before adding a second record. Pass 3 (2026-10-15): Lead in-sullivan-aboutbit-merom checked: a separate 2022 bitcoin mine at the Merom Generating Station, not this campus."
+    "notes": "Phase 1 is two buildings, operations targeted 2027. Trackers list 2.1 GW here and a separate 430 MW Coatue/Fluidstack 'Next Frontier' campus at New Lebanon (Sullivan County, DCD); possibly the same project. Check before adding a second record. Pass 3 (2026-10-15): Lead in-sullivan-aboutbit-merom checked: a separate 2022 bitcoin mine at the Merom Generating Station, not this campus. Wave 4 (2026-10-28): AboutBit duplicate check repeated: separate (2022 crypto mine at the Merom Generating Station vs 2026 AI campus). AboutBit stays a lead."
   },
   {
     "id": "in-lake-digital-crossroad-hammond",
@@ -1496,7 +1496,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "The Development Agreement for the proposed data center project at 301 Digital Crossroads has expired following two previously approved extensions. No additional extensions of the current agreement will be offered.",
+        "source": "https://www.gohammond.com/?p=8210",
+        "date": "2026-07-01"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
     "news": [],
@@ -1504,7 +1510,7 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Built on the site of a former coal power plant (company site https://www.digitalcrossroad.com/). A CoreWeave expansion was reported but expired June 30, 2026 undelivered (tracker). Near the 20 MW bar."
+    "notes": "Built on the site of a former coal power plant (company site https://www.digitalcrossroad.com/). A CoreWeave expansion (new ~450,000 sq ft building, reported 180 MW, at 301 Digital Crossroads Drive; Decennial Group to own the shell, CoreWeave to lease 20+ years; approved 8-0 by Hammond council June 9, 2025 with a 10-year abatement, contingent on a NIPSCO power deal) did not happen: the City of Hammond announced on 2026-07-01 that the development agreement expired after two extensions because milestones due June 30, 2026 were not met, and no more extensions will be offered (https://www.gohammond.com/?p=8210). Near the 20 MW bar."
   },
   {
     "id": "in-marion-sabey-decatur",
