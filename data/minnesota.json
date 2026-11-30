@@ -938,5 +938,177 @@
       "news": "2026-10-15"
     },
     "notes": "Geronimo's powered data park paired with Plum Creek 1 and 2 and Lime Creek wind projects; to be sold to a data center operator. Trackers cite $4B, 400 MW-1 GW, 959 acres; county agenda and DCD not read directly. UNCONFIRMED STAGE: blocked rests on DCD headline plus tracker; Geronimo page (read) still lists the project."
+  },
+  {
+    "id": "mn-dakota-oppidan-apple-valley",
+    "name": "Apple Valley Technology Park",
+    "owner": "Oppidan",
+    "operator": null,
+    "tier": "large",
+    "state": "MN",
+    "county": "Dakota County",
+    "town": "Apple Valley",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": null,
+    "confidence": "medium",
+    "opposition": [
+      {
+        "what": "Apple Valley City Council unanimously denied the Rockport LLC comprehensive plan amendment the campus depended on (January 2026)",
+        "source": "https://hometownsource.com/sun_thisweek/community/apple_valley/apple-valley-city-council-denies-land-use-change/article_d4a951aa-8087-4c8f-8df6-09f6b2db2432.html",
+        "date": "2026-01-26"
+      },
+      {
+        "what": "Apple Valley City Council denied the site plan, preliminary plat and conditional use permit on March 26, 2026, following the planning commission recommendation",
+        "source": "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/",
+        "date": "2026-03-30"
+      }
+    ],
+    "news": [
+      {
+        "title": "Apple Valley City Council denies land use change",
+        "outlet": "Sun Thisweek / Dakota County Tribune",
+        "url": "https://hometownsource.com/sun_thisweek/community/apple_valley/apple-valley-city-council-denies-land-use-change/article_d4a951aa-8087-4c8f-8df6-09f6b2db2432.html",
+        "date": "2026-01-26",
+        "tone": "bad"
+      },
+      {
+        "title": "Oppidan data center outside Minneapolis rejected",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/",
+        "date": "2026-03-30",
+        "tone": "bad"
+      }
+    ],
+    "notes": "Five buildings, about 1.05M sq ft (city figure ~1,022,000 sq ft plus ~66,000 sq ft support) on the eastern part of Rockport LLC land between Flagstaff Ave, 150th St (County Road 42) and Pilot Knob Rd. Proposed February 2025 (month only). Oppidan withdrew its rezoning application in March 2026 before the final denial. Earlier lead text cited ~$735M from Finance & Commerce (not re-read). Promotes lead mn-dakota-oppidan-apple-valley.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 275,
+        "unit": "MW (DCD reports 250-300 MW; midpoint)",
+        "kind": "estimate",
+        "source": "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/",
+        "date": "2026-03-30"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 134,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/",
+        "date": "2026-03-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "scrutiny": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    }
+  },
+  {
+    "id": "mn-wright-scannell-monticello",
+    "name": "Scannell Technology Park",
+    "owner": "Scannell Properties",
+    "operator": null,
+    "tier": "large",
+    "state": "MN",
+    "county": "Wright County",
+    "town": "Monticello",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-03-04",
+    "confidence": "medium",
+    "official_statements": [
+      {
+        "text": "City of Monticello: Scannell Properties LLC has proposed a 1.3 million square foot technology park (data center development) on about 106 acres between Otter Creek Crossing Industrial Park, 90th Street NW and Bertram Chain of Lakes Regional Park. Concept stage only; no formal land use application received. On May 26, 2026 the council reguided about 68 western acres to residential uses; about 38 acres remain Light Industrial Park.",
+        "source": "https://www.monticellomn.gov/754/Scannell-Technology-Park",
+        "date": "2026-10-30"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Monticello City Council voted May 26, 2026 to reguide about 68 acres of the proposed site to residential uses",
+        "source": "https://www.monticellomn.gov/754/Scannell-Technology-Park",
+        "date": "2026-10-30"
+      }
+    ],
+    "news": [
+      {
+        "title": "Two data center proposals on the table in Monticello",
+        "outlet": "Monticello Times",
+        "url": "https://hometownsource.com/monticello_times/two-data-center-proposals-on-the-table-in-monticello/article_502daa86-6ea3-4728-a1f5-88ac70cbc7f7.html",
+        "date": "2025-09-11",
+        "tone": "neutral"
+      },
+      {
+        "title": "Land near Bertram could be reguided as council weighs data center",
+        "outlet": "Monticello Times",
+        "url": "https://hometownsource.com/monticello_times/land-near-bertram-could-be-reguided-as-council-weighs-data-center/article_250d3e14-daea-4c72-9eca-c7128a74c867.html",
+        "date": "2026-01-22",
+        "tone": "neutral"
+      }
+    ],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "In Monticello Township inside the Monticello Orderly Annexation Area. Concept plan reviewed March 4, 2025; council approved a comprehensive plan amendment to Light Industrial on May 27, 2025, then partly reversed it May 26, 2026. Only ~38 acres still allow data centers, so the project may shrink or die. MW not published (trackers: 150 MW). City page undated; date = day read. Separate from Monticello Tech (Frattalone), already on record. Promotes lead mn-wright-scannell-monticello.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 106,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.monticellomn.gov/754/Scannell-Technology-Park",
+        "date": "2026-10-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "scrutiny": [],
+    "contacts": []
   }
 ]

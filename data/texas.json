@@ -9721,5 +9721,115 @@
     "stage": "announced",
     "announced": null,
     "confidence": "high"
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "lat": null,
+    "lng": null,
+    "confidence": "high",
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "id": "tx-pecos-amazon-fort-stockton",
+    "name": "AWS Fort Stockton campus (Pecos County Data Center)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "county": "Pecos County",
+    "town": "Fort Stockton",
+    "stage": "announced",
+    "announced": "2026-08-04",
+    "metrics": {
+      "investment_usd": {
+        "value": 900000000,
+        "unit": "USD (sum of three TDLR building registrations, $300M each; construction cost estimate only)",
+        "kind": "real",
+        "source": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954",
+        "date": "2026-08-04"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Texas TDLR (TABS) registrations TABS2026026954, TABS2026026955 and TABS2026026959, filed 2026-08-04: 'PECOS COUNTY DATA CENTER' Buildings A, B and C at 6000 TX-18, Fort Stockton, TX 79735, Pecos County; owner Amazon Data Services, Inc.; each a 189,060 sq ft new data center building, $300M, start 8/1/2026, completion 12/1/2026; design firm Gensler; status 'Project Registered' (read 2026-10-30). Stage 'announced': a TDLR accessibility registration is not a building permit and no construction has been confirmed. Also reported by DCD (article not read, 403). Separate from tx-pecos-poolside-horizon (Poolside/CoreWeave, Longfellow Ranch): different owner, and no source ties the two. Promotes lead tx-pecos-amazon-fort-stockton."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "lat": null,
+    "lng": null,
+    "confidence": "high",
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "id": "tx-floyd-amazon-horizon-junction",
+    "name": "AWS Floydada campus (Horizon Junction)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "county": "Floyd County",
+    "town": "Floydada",
+    "stage": "announced",
+    "announced": "2026-07-20",
+    "metrics": {
+      "investment_usd": {
+        "value": 1234000000,
+        "unit": "USD (sum of seven TDLR registrations: four data center buildings A-D at $300M each, Buildings L and N at $16M each, water Building M at $2M; construction cost estimates)",
+        "kind": "real",
+        "source": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026027103",
+        "date": "2026-08-18"
+      },
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Texas TDLR (TABS) registrations, all owner Amazon Data Services, Inc., on County Road 241, Floydada, TX 79235, Floyd County (read 2026-10-30): TABS2026025594 'CONFIDENTIAL DATA CENTER' Building A, 1752 CR 241, filed 2026-07-20; 'Horizon Junction' Buildings B (1762 CR 241), C and D (1782 CR 241), filed 2026-08-05, each a 189,060 sq ft data center building, $300M, start 8/1/2026, completion 4/1/2027 (TABS2026027103/27104/27105); Building M water building 4,067 sq ft $2M (TABS2026027106); Buildings L (31,739 sq ft, TABS2026028130) and N (1,575 sq ft, TABS2026028129), $16M each, filed 2026-08-18. Design firm Gensler; status 'Project Registered'. Stage 'announced': a TDLR registration is not a building permit and no construction confirmed. Also reported by DCD (article not read, 403). Promotes lead tx-floyd-amazon-horizon-junction."
   }
 ]

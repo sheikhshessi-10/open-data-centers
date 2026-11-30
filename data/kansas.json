@@ -365,5 +365,189 @@
     "notes": "Conditional use permit application CU-26-203 for a data center on SW 85th St in the Wakarusa area southwest of Topeka (unincorporated). Received 2026-07-24, deemed incomplete 08-04, amended 08-28, deemed complete 2026-09-09; under review with an independent engineering firm, no hearing scheduled (county page). Size not in sources read (search summaries mention ~600 acres, 10 single-story buildings along SW 77th St; unconfirmed). Not to be confused with Compass's other campuses.",
     "pin_source": "https://cdn.snco.gov/ludev/document/Data%20Centers/CU-26-203%20Compass%20Datacenters%20SW%2085th%20St/Application/CUP%20Application.pdf",
     "pin_address": "3501 SW 77TH ST, WAKARUSA, KS, 66546"
+  },
+  {
+    "id": "ks-wyandotte-powertransitions-quindaro",
+    "name": "Quindaro Data Center Campus (Project Yardbird)",
+    "owner": "PowerTransitions",
+    "operator": null,
+    "tier": "large",
+    "state": "KS",
+    "county": "Wyandotte County",
+    "town": "Kansas City",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-07-17",
+    "confidence": "high",
+    "official_statements": [
+      {
+        "text": "PowerTransitions entered an Option Purchase Agreement with the Unified Government on May 9, 2025 to buy, demolish, abate and redevelop the Quindaro Power Station into a $2.4 billion, ~200 MW (critical IT) data center campus on 66 acres, about 1,524,000 sq ft at full build.",
+        "source": "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+        "date": "2025-07-17"
+      }
+    ],
+    "news": [
+      {
+        "title": "Developers may buy defunct Kansas City, Kansas, power plant as region builds more data centers",
+        "outlet": "KCUR / The Beacon",
+        "url": "https://www.kcur.org/housing-development-section/2025-07-06/data-center-boom-kansas-city-power-plant",
+        "date": "2025-07-06",
+        "tone": "neutral"
+      },
+      {
+        "title": "Proposed Wyandotte data centers require a lot of power: Will that increase your bill?",
+        "outlet": "The Beacon",
+        "url": "https://thebeaconnews.org/stories/2026/01/28/data-center-utility-bill-bpu/",
+        "date": "2026-01-28",
+        "tone": "neutral"
+      }
+    ],
+    "notes": "Former BPU Quindaro Power Station (shut 2019). Option price reported as $13.6M (KCUR, 2025-07-06); the Beacon (2026-01-28) says the developer is still in due diligence under the option. BPU calls it Project Yardbird. Promotes lead ks-wyandotte-powertransitions-yardbird.",
+    "metrics": {
+      "investment_usd": {
+        "value": 2400000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+        "date": "2025-07-17"
+      },
+      "power_mw": {
+        "value": 200,
+        "unit": "MW critical IT (100 MW phase 1 by mid-2027, ~100 MW phase 2 by mid-2029)",
+        "kind": "real",
+        "source": "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+        "date": "2025-07-17"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Kansas City Board of Public Utilities (BPU); existing 161 kV switchyard on site",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+        "date": "2025-07-17"
+      },
+      "acres": {
+        "value": 66,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+        "date": "2025-07-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "opposition": [],
+    "scrutiny": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    }
+  },
+  {
+    "id": "ks-labette-hyperdatagrid-parsons",
+    "name": "HyperDataGrid Parsons data center (Tolen Creek Industrial Park)",
+    "owner": "HyperDataGrid",
+    "operator": null,
+    "tier": "large",
+    "state": "KS",
+    "county": "Labette County",
+    "town": "Parsons",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-06-26",
+    "confidence": "medium",
+    "news": [
+      {
+        "title": "Parsons City Commission to Consider Land Purchase Option for Planned Micro-Data Center",
+        "outlet": "Parsons Chamber of Commerce (city notice)",
+        "url": "https://www.parsonschamber.org/quick_posts/30993/",
+        "date": "2026-06-26",
+        "tone": "neutral"
+      },
+      {
+        "title": "20MW data center eyed in Parsons, Kansas",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/20mw-data-center-eyed-in-parsons-kansas/",
+        "date": "2026-07-09",
+        "tone": "neutral"
+      }
+    ],
+    "notes": "Parsons City Commission approved a six-month (extendable) purchase option agreement with Texas-based HyperDataGrid in early July 2026 for 20-plus acres in Tolen Creek Industrial Park; construction needs separate approval. Right at the 20 MW bar. KOAM also covered it. Promotes lead ks-labette-hyperdatagrid-parsons.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 20,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/20mw-data-center-eyed-in-parsons-kansas/",
+        "date": "2026-07-09"
+      },
+      "water_use": {
+        "value": "Up to 50,000 gallons a day as the project grows (one of two options presented)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.parsonschamber.org/quick_posts/30993/",
+        "date": "2026-06-26"
+      },
+      "power_source": null,
+      "cooling_type": {
+        "value": "Closed-loop, direct-to-chip liquid cooling (company description)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/20mw-data-center-eyed-in-parsons-kansas/",
+        "date": "2026-07-09"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 20,
+        "unit": "acres (20-plus, purchase option)",
+        "kind": "real",
+        "source": "https://www.parsonschamber.org/quick_posts/30993/",
+        "date": "2026-06-26"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    }
   }
 ]

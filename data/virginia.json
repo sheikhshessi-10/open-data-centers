@@ -8475,5 +8475,833 @@
       "metrics": "2026-10-28"
     },
     "notes": "Rezoning of 325 acres on the east side of Evergreen Mills Road (south of Watson Road), Ashburn District, from TR-10 to Industrial Park for 12 data center buildings in two land bays (5 + 7), up to 3.25 million sq ft, three campus substations and a utility-scale energy storage facility (Blue Ridge Leader 2026-07-29; Loudoun Now: https://www.loudounnow.com/news/loudoun-planning-commission-rejects-3m-square-foot-data-center-campus/article_35f01dc9-af58-4afb-a364-e93b96b50e43.html ; DCD also covered it, page not readable). Applicant represented by DLA Piper. Board of Supervisors vote not found as of 2026-10-28. A tracker's 'Ryan Road Hyperscale Site' (780 MW, cancelled) may or may not be the same. Promoted from lead va-loudoun-active-infrastructure-spring-valley."
+  },
+  {
+    "id": "va-hanover-westdulles-iron-horse",
+    "name": "Iron Horse data center campus",
+    "owner": "WestDulles Properties",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Hanover County",
+    "town": "Ashland",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-05",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 180,
+        "unit": "acres (whole campus across the Town of Ashland / Hanover County line; 78 acres on the county side)",
+        "kind": "real",
+        "source": "https://richmondbizsense.com/2026/05/14/latest-iron-horse-data-center-proposal-teed-up-for-hanover-planning-commission-review/",
+        "date": "2026-05-14"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Public opposition at the Hanover Planning Commission hearing; commissioners Iverson and Abbott voted no (5-2 recommendation)",
+        "source": "https://www.12onyourside.com/2026/08/21/iron-horse-data-center-proposal-gets-planning-commissions-backing-despite-public-opposition/",
+        "date": "2026-08-21"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Latest Iron Horse data center proposal teed up for Hanover Planning Commission review",
+        "outlet": "Richmond BizSense",
+        "url": "https://richmondbizsense.com/2026/05/14/latest-iron-horse-data-center-proposal-teed-up-for-hanover-planning-commission-review/",
+        "date": "2026-05-14",
+        "tone": "neutral"
+      },
+      {
+        "title": "Iron Horse data center proposal gets planning commission's backing despite public opposition",
+        "outlet": "WWBT 12 On Your Side",
+        "url": "https://www.12onyourside.com/2026/08/21/iron-horse-data-center-proposal-gets-planning-commissions-backing-despite-public-opposition/",
+        "date": "2026-08-21",
+        "tone": "neutral"
+      },
+      {
+        "title": "Data center project on Hanover-Ashland line gets town approval, awaits county consideration",
+        "outlet": "Richmond BizSense",
+        "url": "https://richmondbizsense.com/2024/10/22/data-center-project-on-hanover-ashland-line-gets-town-approval-awaits-county-consideration/",
+        "date": "2024-10-22",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "10171 E. Patrick Henry Road (State Route 54), east of I-95 on the Ashland town line. Up to nine 2-story buildings, up to 2.2 million sq ft across the campus (BizSense 2026-05-14); CEO Eric Wells earlier spoke of 2.5-3 million sq ft. Town of Ashland approved zoning for its part in late 2024; Hanover supervisors rejected an earlier county-side version in Dec 2024; the revised county-side rezoning got a 5-2 Planning Commission recommendation on 2026-08-20; no Board of Supervisors vote found as of 2026-10-30. No MW or dollar figure published; counted as large on floor area. Promoted from lead va-hanover-iron-horse."
+  },
+  {
+    "id": "va-chesterfield-westdulles-tradeport-95",
+    "name": "WestDulles data center campus (Tradeport 95, James River Industrial Center)",
+    "owner": "WestDulles Properties",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Chesterfield County",
+    "town": "Chester",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 170,
+        "unit": "acres (project site in 2025 mass-grading plans; plus a 260-acre future phase, in a 550-acre assemblage)",
+        "kind": "real",
+        "source": "https://richmondbizsense.com/2026/10/13/data-center-developers-conditional-use-permit-appeal-denied-by-chesterfield-bza/",
+        "date": "2026-10-13"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center developer's conditional use permit appeal denied by Chesterfield BZA",
+        "outlet": "Richmond BizSense",
+        "url": "https://richmondbizsense.com/2026/10/13/data-center-developers-conditional-use-permit-appeal-denied-by-chesterfield-bza/",
+        "date": "2026-10-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Code-named 'Project Gale' would add 2.4M-square-foot warehouse development near Chester",
+        "outlet": "Richmond BizSense",
+        "url": "https://richmondbizsense.com/2024/02/08/code-named-project-gale-would-add-2-4m-square-foot-warehouse-development-near-chester/",
+        "date": "2024-02-08",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Chesterfield County's data center status table (as of July 2026, https://www.chesterfield.gov/datacenters) lists 'Tradeport 95, 1250 Battery Brooke Parkway: Not approved; conditional use approval required' (official). TradePort 95 is WestDulles's project name for its Battery Brooke Parkway land (BizSense 2024-02-08). BizSense (2026-10-13) reports the WestDulles data center assemblage at 1500 and 1120 Battery Brooke Parkway; the Board of Zoning Appeals voted 4-0 to uphold the staff ruling that a CUP is needed; WestDulles is weighing a court appeal. No building count, floor area, MW or dollar figure published; counted as large on a 170-acre site plus 260-acre future phase. Merges leads va-chesterfield-tradeport-95 and va-chesterfield-westdulles-battery-brooke."
+  },
+  {
+    "id": "va-king-george-oasis-dahlgren-west",
+    "name": "Dahlgren West campus",
+    "owner": "Oasis Digital Properties",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "King George County",
+    "town": "Dahlgren",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2024-04-17",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 1200,
+        "unit": "MW IT capacity planned (DCD headline: 1.2GW)",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/oasis-digital-properties-gets-greenlight-for-12gw-data-center-in-king-george-county-virginia/",
+        "date": "2025-08-25"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 485,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://virginiabusiness.com/stretching-out/",
+        "date": "2026-08-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Stretching out",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/stretching-out/",
+        "date": "2026-08-30",
+        "tone": "neutral"
+      },
+      {
+        "title": "Oasis Digital Properties gets greenlight for 1.2GW data center in King George County, Virginia",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/oasis-digital-properties-gets-greenlight-for-12gw-data-center-in-king-george-county-virginia/",
+        "date": "2025-08-25",
+        "tone": "neutral"
+      },
+      {
+        "title": "Open house Wednesday to discuss new King George data center project",
+        "outlet": "Fredericksburg Free Press",
+        "url": "https://www.fredericksburgfreepress.com/2024/04/17/open-house-wednesday-to-discuss-new-king-george-data-center-project/",
+        "date": "2024-04-17",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Off U.S. 301 (James Madison Parkway) just west of NSF Dahlgren. First proposed in 2024 by Potomac Development Group (about 500 acres, 10-15 buildings, about 9M sq ft); Oasis partner Nick Over was a PDG principal. Virginia Business (2026-08-30): 485 acres, 10 buildings, approved, construction not begun. Board of Supervisors approved it unanimously in Aug 2025 (per DCD and Northern Virginia Magazine, not opened directly). Power figure is from the DCD headline only. Promoted from lead va-king-george-dahlgren-west."
+  },
+  {
+    "id": "va-charles-city-diode-roxbury",
+    "name": "Roxbury Technology Park",
+    "owner": "Diode Ventures (Black & Veatch)",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Charles City County",
+    "town": "Roxbury",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 515,
+        "unit": "acres (five contiguous parcels)",
+        "kind": "real",
+        "source": "https://richmondbizsense.com/2025/08/22/developer-nixes-plans-for-500-acre-data-center-project-in-charles-city-county/",
+        "date": "2025-08-22"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Months of resident opposition (lack of transparency, noise, environment) before the withdrawal",
+        "source": "https://richmondbizsense.com/2025/08/22/developer-nixes-plans-for-500-acre-data-center-project-in-charles-city-county/",
+        "date": "2025-08-22"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Developer nixes plans for 500-acre data center project in Charles City County",
+        "outlet": "Richmond BizSense",
+        "url": "https://richmondbizsense.com/2025/08/22/developer-nixes-plans-for-500-acre-data-center-project-in-charles-city-county/",
+        "date": "2025-08-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Diode Ventures withdraws Charles City data center proposal",
+        "outlet": "WTVR CBS 6",
+        "url": "https://www.wtvr.com/news/local-news/diode-ventures-data-center-aug-22-2025",
+        "date": "2025-08-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer pulls out of massive Charles City County data center",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/developer-pulls-out-of-massive-charles-city-county-data-center/",
+        "date": "2025-08",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "About 20 miles east of Richmond, southwest of Roxbury. Planning Commission recommended approval in May 2025; supervisors delayed the vote in June after opposition; Diode withdrew the rezoning and special use permits on 2025-08-18 and said it has no plans to refile in the county. MW and investment not given in the sources opened; counted as large on a 515-acre campus. Promoted from lead va-charles-city-diode-roxbury."
+  },
+  {
+    "id": "va-surry-gep-green-energy-center",
+    "name": "Surry Green Energy Center data center park",
+    "owner": "Green Energy Partners and IP3 (joint venture)",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Surry County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2023-04",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "Dominion grid at first; plan for 4 to 6 on-site small modular reactors",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.world-nuclear-news.org/Articles/IP3,-GEP-team-up-for-Surry-Green-Energy-Center",
+        "date": "2023-08-15"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 641,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.world-nuclear-news.org/Articles/IP3,-GEP-team-up-for-Surry-Green-Energy-Center",
+        "date": "2023-08-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "IP3, GEP team up for Surry Green Energy Center",
+        "outlet": "World Nuclear News",
+        "url": "https://www.world-nuclear-news.org/Articles/IP3,-GEP-team-up-for-Surry-Green-Energy-Center",
+        "date": "2023-08-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Data center park headed for Surry County",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/data-center-park-headed-for-surry-county/",
+        "date": "2023-04",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "641 acres next to Dominion's Surry Nuclear Power Station; would host 20 to 30 data centers plus a hydrogen hub (WNN). Other 2023 coverage cites about 1 GW of data centers (not opened, not entered). No later status (zoning, permits, construction) found as of 2026-10-30, so stage 'announced' may be stale. Promoted from lead va-surry-gep-energy-park."
+  },
+  {
+    "id": "va-henrico-wagner-darbytown",
+    "name": "Darbytown Road data center campus (Varina)",
+    "owner": "Wagner Urban Logistics (Centra Logistics)",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Henrico County",
+    "town": "Varina",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2025-09",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 195,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://virginiabusiness.com/developer-proposes-henrico-industrial-park-after-resistance-to-data-centers/",
+        "date": "2026-01"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Developer withdraws controversial data center proposal for Darbytown Road site in Varina",
+        "outlet": "Henrico Citizen",
+        "url": "https://www.henricocitizen.com/developer-withdraws-controversial-data-center-proposal-for-darbytown-road-site-in-varina/",
+        "date": "2025-10-14",
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer proposes Henrico industrial park after resistance to data centers",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/developer-proposes-henrico-industrial-park-after-resistance-to-data-centers/",
+        "date": "2026-01",
+        "tone": "neutral"
+      },
+      {
+        "title": "Henrico BZA denies data center vested-rights appeal",
+        "outlet": "WTVR CBS 6",
+        "url": "https://www.wtvr.com/news/local-news/data-center-site-denied-feb-27-2026",
+        "date": "2026-02-27",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "2248 Darbytown Road. Proposal for eight data centers of about 231,603 sq ft each (Virginia Business); Henrico Citizen calls it about 1 million sq ft. First case under Henrico's new data center permit rules; Planning Commission recommended denial (Sept 2025); PUP withdrawn 2025-10-13; vested-rights claim denied by the planning director (Dec 2025) and the Board of Zoning Appeals (2026-02-26). Site now has administrative approval for up to seven industrial buildings. MW/investment not published. Promoted from lead va-henrico-wagner-darbytown."
+  },
+  {
+    "id": "va-wise-oasis-wise-innovation-hub",
+    "name": "Wise Innovation Hub (Lonesome Pine)",
+    "owner": "Wise Innovation Hub LLC (Oasis Digital Properties partners)",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Wise County",
+    "town": "Wise",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-12",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 600,
+        "unit": "MW on-site gas generation at full build (first about 100 MW, scaling to 500-600 MW; about 50 MW per building)",
+        "kind": "real",
+        "source": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+        "date": "2026-02-25"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "On-site natural gas plant by Red Post Energy (letter of intent Dec 2025); 20-30% of output back to the grid",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+        "date": "2026-02-25"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 300,
+        "unit": "acres available in the park (full build-out would use it)",
+        "kind": "real",
+        "source": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+        "date": "2026-02-25"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center complex with gas power plant planned for Wise County",
+        "outlet": "Cardinal News",
+        "url": "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/",
+        "date": "2026-02-25",
+        "tone": "neutral"
+      },
+      {
+        "title": "Cardinal Conversation: proposed data center in Wise County aims to minimize water consumption",
+        "outlet": "WVTF",
+        "url": "https://www.wvtf.org/news/2026-03-09/cardinal-conversation-proposed-data-center-in-wise-county-aims-to-minimize-water-consumption",
+        "date": "2026-03-09",
+        "tone": "neutral"
+      },
+      {
+        "title": "Wise data center developers explore hydrogen power",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/",
+        "date": "2025",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Lonesome Pine Regional Business and Technology Park (next to the existing Mineral Gap data center and Lonesome Pine Airport). About 2 million sq ft in nine buildings of about 240,000 sq ft, built in phases over about 10 years. Site already zoned industrial; still needs permits and environmental reviews. Development partner Ross Litkenhous co-founded Oasis Digital Properties. Promoted from lead va-wise-innovation-hub-lonesome-pine."
+  },
+  {
+    "id": "va-roanoke-county-google-wood-haven",
+    "name": "Google Wood Haven Technology Park data center",
+    "owner": "Google (Clearview Dynamics)",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Roanoke County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-09-11",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": {
+        "value": "Water source: Roanoke County Spring Hollow Reservoir (amount not given)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://cardinalnews.org/2026/10/16/google-confirmed-as-parent-company-for-a-data-center-project-in-roanoke-county/",
+        "date": "2026-10-16"
+      },
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 94,
+        "unit": "acres under purchase agreement (of the 111-acre park)",
+        "kind": "real",
+        "source": "https://cardinalnews.org/2026/10/16/google-confirmed-as-parent-company-for-a-data-center-project-in-roanoke-county/",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "A Google spokesperson confirmed Clearview Dynamics is a Google subsidiary and declined other questions.",
+        "source": "https://cardinalnews.org/2026/10/16/google-confirmed-as-parent-company-for-a-data-center-project-in-roanoke-county/",
+        "date": "2026-10-16"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Google confirmed as parent company for a data center project in Roanoke County",
+        "outlet": "Cardinal News",
+        "url": "https://cardinalnews.org/2026/10/16/google-confirmed-as-parent-company-for-a-data-center-project-in-roanoke-county/",
+        "date": "2026-10-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "Google confirmed as company behind proposed Roanoke County data center",
+        "outlet": "WDBJ7",
+        "url": "https://www.wdbj7.com/2026/10/16/google-confirmed-company-behind-proposed-roanoke-county-data-center/",
+        "date": "2026-10-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer considering data center has agreement to buy Roanoke County site",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/developer-considering-data-center-has-agreement-to-buy-roanoke-county-site/",
+        "date": "2026-09",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Wood Haven Technology Park near the I-81/I-581 junction, owned by Roanoke, Roanoke County and Salem through the Western Virginia Regional Industrial Facility Authority. The authority voted 2026-09-11 to start a purchase agreement with Clearview Dynamics; on 2026-10-16 it confirmed Google as the parent, and a Google spokesperson confirmed Clearview is a Google subsidiary. Due diligence through March 2027; entitlements due by Sept 2027. Existing zoning allows data centers. Size, buildings and IT capacity not released. Promoted from lead va-roanoke-county-clearview-wood-haven."
+  },
+  {
+    "id": "va-shenandoah-takanock-tallmadge",
+    "name": "Project Tallmadge",
+    "owner": "Takanock",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Shenandoah County",
+    "town": "Strasburg",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-04",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 87,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.wmra.org/2026-06-16/strasburg-residents-question-large-scale-data-center-plans",
+        "date": "2026-06-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Strasburg residents question large-scale data center plans",
+        "outlet": "WMRA",
+        "url": "https://www.wmra.org/2026-06-16/strasburg-residents-question-large-scale-data-center-plans",
+        "date": "2026-06-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "Strasburg residents raise concerns over proposed data center spanning 80-acre parcel",
+        "outlet": "WHSV",
+        "url": "https://www.whsv.com/2026/05/28/strasburg-residents-raise-concerns-over-proposed-data-center-spanning-80-acre-parcel/",
+        "date": "2026-05-28",
+        "tone": "neutral"
+      },
+      {
+        "title": "Valley communities prepare for data centers",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/valley-communities-prepare-for-data-centers/",
+        "date": "2026",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "About 2 million sq ft complex on 87 acres in the Strasburg industrial park (North Shenandoah Industrial & Business Park) next to I-81; information sheet lists construction starting Q3 2027 (WMRA). Under Town of Strasburg site plan review. Local and trade reports cite a $4.5 billion cost and 180 MW (NV Daily, DCD; not opened, not entered). Promoted from lead va-shenandoah-takanock-strasburg."
+  },
+  {
+    "id": "va-virginia-beach-globalinx-cls",
+    "name": "Globalinx Virginia Beach cable landing station and data center campus",
+    "owner": "Globalinx Data Centers",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Virginia Beach city",
+    "town": "Virginia Beach",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": "2018-01",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 65000000,
+        "unit": "USD (phase 3 only; phase 2 was $34.5M)",
+        "kind": "real",
+        "source": "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
+        "date": "2026-08"
+      },
+      "power_mw": {
+        "value": 25,
+        "unit": "MW power capacity for phase 3 alone (city economic development coordinator)",
+        "kind": "real",
+        "source": "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
+        "date": "2026-08"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 40,
+        "unit": "full-time jobs (phase 3)",
+        "kind": "real",
+        "source": "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
+        "date": "2026-08"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Globalinx to purchase Virginia Beach land for colocation data center",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
+        "date": "2026-08",
+        "tone": "neutral"
+      },
+      {
+        "title": "Globalinx buys land in Virginia Beach to expand CLS campus",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/globalinx-buys-land-in-virginia-beach-to-expand-cls-campus/",
+        "date": "2026-08",
+        "tone": "neutral"
+      },
+      {
+        "title": "Virginia Beach digital port expansion",
+        "outlet": "Virginia Business",
+        "url": "https://virginiabusiness.com/virginia-beach-digital-port-expansion/",
+        "date": "2026",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Corporate Landing Business Park. Subsea cable landing station and colocation running since 2018 on an about 11-acre site; the Development Authority agreed (Aug 2026) to sell 9 more acres for $1.8M for phase 3 (about 85,000 sq ft, ready second half of 2027). Campus counted as large on phase 3's 25 MW. One record for the whole campus. Promoted from lead va-virginia-beach-globalinx."
   }
 ]

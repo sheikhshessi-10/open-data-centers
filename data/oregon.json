@@ -226,7 +226,7 @@
   },
   {
     "id": "or-morrow-amazon-boardman",
-    "name": "AWS Boardman / Port of Morrow data centers",
+    "name": "AWS Port of Morrow campuses (Lewis & Clark Drive / Gar Swanson Road, Boardman)",
     "owner": "Amazon (Amazon Data Services)",
     "operator": "Amazon Web Services",
     "tier": "large",
@@ -332,10 +332,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15",
+      "metrics": "2026-10-30",
       "news": "2026-10-15"
     },
-    "notes": "Cluster record for AWS campuses in and around Boardman (incl. PDX90, which uses Boardman city water). AWS began building in Morrow County roughly 15 years ago (East Oregonian 2025). May later be split into named campuses. The 1,300-acre 'exascale' site is separate (or-morrow-amazon-exascale)."
+    "notes": "Cluster record for AWS's Port of Morrow industrial park campuses north of I-84 and east of Boardman (incl. PDX90, which uses Boardman city water). AWS began building in Morrow County roughly 15 years ago (East Oregonian 2025). Since 2026-10-30 this record covers only these taxlots (county assessor layer, https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N25E010000102%27+OR+MAPTAXLOT%3D%2704N26E060000106%27+OR+MAPTAXLOT%3D%2704N26E070000103%27+OR+MAPTAXLOT%3D%2704N26E060000105%27+OR+MAPTAXLOT%3D%2704N25E010000200%27+OR+MAPTAXLOT%3D%2704N26E060000109%27+OR+MAPTAXLOT%3D%2704N26E060000114%27+OR+MAPTAXLOT%3D%2704N25E120000103%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json): Amazon Data Services owns 04N25E010000102 (73575-73579 Lewis & Clark Dr, 54.93 ac, about $509M improvements), 04N26E070000103 (75284-75300 Lewis & Clark Dr, 98.44 ac, about $493M, built 2018), 04N26E060000106 (75026 Gar Swanson Rd, 94.87 ac, about $881M), 04N26E060000105 (75240-75246 Gar Swanson Rd, 92.12 ac, about $708M), plus vacant lots 04N25E010000200 (75723 Gar Swanson, 31.06 ac), 04N26E060000109 (75721 Gar Swanson, 45.38 ac) and 04N26E060000114 (61.6 ac, bought 2025); the Port of Morrow itself owns 73704 Lewis & Clark (04N25E120000103, 163.89 ac, about $41M improvements, built 2011), probably an early leased AWS building (not confirmed). These lots line up with about six of the red outlines in the north-east corner of the county planning director's slide map (https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf), so this one record probably holds several approved campuses; split it further if PDX numbers turn up. Split out on 2026-10-30 as their own records: or-morrow-amazon-olson-road, or-morrow-amazon-rippee-road, or-morrow-amazon-bombing-range-road, or-morrow-amazon-airport-west, or-morrow-amazon-pdx154. The 1,300-acre 'exascale' site is separate (or-morrow-amazon-exascale). The 2023 SIP, the $19M property tax figure and the nitrate lawsuit cover Amazon's whole Morrow County presence (the SIP document does not name a parcel), so they stay on this record only."
   },
   {
     "id": "or-morrow-amazon-exascale",
@@ -350,7 +350,7 @@
     "lng": null,
     "stage": "announced",
     "announced": "2026-03",
-    "confidence": "medium",
+    "confidence": "high",
     "metrics": {
       "investment_usd": null,
       "power_mw": {
@@ -361,11 +361,11 @@
         "date": "2026-08-20"
       },
       "acres": {
-        "value": 1300,
-        "unit": "acres (land bought near Boardman)",
+        "value": 1295.6,
+        "unit": "acres (five Amazon Data Services taxlots: 205.72 + 638.04 + 18.27 + 324.55 + 109.03, zoned MG, sold 2026)",
         "kind": "real",
-        "source": "https://www.opb.org/article/2026/08/20/think-out-loud-new-data-centers-eastern-oregon-concerns/",
-        "date": "2026-08-20"
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N23E000000111%27+OR+MAPTAXLOT%3D%2704N24E000000139%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
       },
       "jobs_promised_perm": null,
       "jobs_promised_build": null,
@@ -415,10 +415,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15",
+      "metrics": "2026-10-30",
       "news": "2026-10-15"
     },
-    "notes": "AWS says development plans are not final. Land rezoned for data center use. The Oregonian (March 2026) reported it as possibly Oregon's first exascale data center. Two sources: OPB and DCD."
+    "notes": "AWS says development plans are not final. Land rezoned for data center use. The Oregonian (March 2026) reported it as possibly Oregon's first exascale data center. Two sources: OPB and DCD. County assessor record (2026-10-16 roll) confirms Amazon Data Services, Inc. owns taxlots 04N23E000000111 and 04N24E000000139, about 1,296 acres zoned MG, bought 2026, no buildings yet, west of the Boardman Airport (https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N23E000000111%27+OR+MAPTAXLOT%3D%2704N24E000000139%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json). The county planning director's slide (2026-04-24, https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf) shows it as the 'Exascale Data Center Overlay'. Amazon's separate 107-acre lot next to it is or-morrow-amazon-airport-west."
   },
   {
     "id": "or-umatilla-amazon-umatilla",
@@ -608,9 +608,9 @@
     "news": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-30"
     },
-    "notes": "Rowan page: rezoning secured 2023, land closed 2024, phased buildout to 2030; quotes the City of Boardman but does not name the county. County (Morrow) and town (Boardman) inferred from that; confirm. Stage 'permitted' = rezoned, no construction reported."
+    "notes": "Rowan page: rezoning secured 2023, land closed 2024, phased buildout to 2030. County confirmed (2026-10-30): the Morrow County assessor lists ROWAN PERCHERON LLC as owner of taxlot 03N24E000000123, 274.09 acres, bought 2024, no buildings on the 2026 roll (https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2703N24E000000123%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json). Morrow County Board of Commissioners findings describe the 274-acre Tower Road site north of Carty Reservoir and the Carty Generating Station, about 11 miles southwest of Boardman, rezoned from farm to industrial in 2023 (http://www.morrowcountyor.gov/sites/default/files/fileattachments/planning_commission/page/16700/exhibit_23_-_rowan_percheron_draft_findings_-_morrow_county_staff_report.pdf). It may be the '300-acre data center overlay (not shown)' on the county planning director's 2026-04-24 slide rather than one of the 10 approved campuses. Stage 'permitted' = rezoned, no construction reported."
   },
   {
     "id": "or-washington-qts-hillsboro",
@@ -1222,5 +1222,289 @@
     "stage": "cancelled",
     "announced": null,
     "confidence": "medium"
+  },
+  {
+    "id": "or-morrow-amazon-bombing-range-road",
+    "name": "AWS Bombing Range Road campus (77850 Bombing Range Rd, Boardman)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": "Amazon Web Services",
+    "tier": "large",
+    "state": "OR",
+    "county": "Morrow County",
+    "town": "Boardman",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 114.24,
+        "unit": "acres (taxlots owned by Amazon Data Services, Inc.)",
+        "kind": "real",
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N25E240000100%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Taxlot 04N25E240000100, 77850 Bombing Range Road, south of I-84 east of Boardman: 114.24 acres, zoned MG, sold to Amazon Data Services in 2021; two improvement accounts on the lot total about $904M real market value (2026 roll), so buildings stand. Matches the southernmost red outline on the county slide map. Split out of the old bundle or-morrow-amazon-boardman on 2026-10-30. Campus name (PDX number) not found. Each approved campus is drawn as a red outline on the Morrow County planning director's slide map (Governor's Data Center Advisory Committee, 2026-04-24: 10 campuses approved, about 4-5 buildings each, 1 application under review; https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf). Owner, acres and assessed value come from the county assessor taxlot layer (Morrow County assessor taxlot layer (2026-10-16 assessment merge, county ArcGIS)). Assessed improvement value is the assessor's real market value of buildings, not investment; it is used here only as the reason for the stage."
+  },
+  {
+    "id": "or-morrow-amazon-olson-road",
+    "name": "AWS Olson Road campus (79386-79392 Olson Rd, Boardman)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": "Amazon Web Services",
+    "tier": "large",
+    "state": "OR",
+    "county": "Morrow County",
+    "town": "Boardman",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 69.75,
+        "unit": "acres (taxlots owned by Amazon Data Services, Inc.)",
+        "kind": "real",
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N25E090000411%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Taxlot 04N25E090000411, 79386 and 79392 Olson Road on the east edge of Boardman, zoned BI: 38 + 31.75 acres, bought by Amazon Data Services in 2020 and 2022; four improvement accounts total about $538M real market value (2026 roll), so buildings stand. Matches the red outline next to Boardman on the county slide map. Split out of the old bundle or-morrow-amazon-boardman on 2026-10-30. Campus name (PDX number) not found. Each approved campus is drawn as a red outline on the Morrow County planning director's slide map (Governor's Data Center Advisory Committee, 2026-04-24: 10 campuses approved, about 4-5 buildings each, 1 application under review; https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf). Owner, acres and assessed value come from the county assessor taxlot layer (Morrow County assessor taxlot layer (2026-10-16 assessment merge, county ArcGIS)). Assessed improvement value is the assessor's real market value of buildings, not investment; it is used here only as the reason for the stage."
+  },
+  {
+    "id": "or-morrow-amazon-rippee-road",
+    "name": "AWS Rippee Road campus (79536-79539 Rippee Rd, Boardman)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": "Amazon Web Services",
+    "tier": "large",
+    "state": "OR",
+    "county": "Morrow County",
+    "town": "Boardman",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 63.53,
+        "unit": "acres (taxlots owned by Amazon Data Services, Inc.)",
+        "kind": "real",
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N25E110000800%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Taxlot 04N25E110000800, 79536 and 79539 Rippee Road just north of I-84 east of Boardman, zoned PI: 63.53 acres bought by Amazon Data Services in 2020; two improvement accounts total about $510M real market value (2026 roll), so buildings stand. Matches the red outline beside I-84 on the county slide map. Next door, taxlot 04N25E110000202 (79588 Rippee Road) has about $43M of improvements owned by Columbia River Technologies, LLC; its use is unknown and it is not counted here (see lead or-morrow-columbia-river-technologies-rippee). Split out of the old bundle or-morrow-amazon-boardman on 2026-10-30. Campus name (PDX number) not found. Each approved campus is drawn as a red outline on the Morrow County planning director's slide map (Governor's Data Center Advisory Committee, 2026-04-24: 10 campuses approved, about 4-5 buildings each, 1 application under review; https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf). Owner, acres and assessed value come from the county assessor taxlot layer (Morrow County assessor taxlot layer (2026-10-16 assessment merge, county ArcGIS)). Assessed improvement value is the assessor's real market value of buildings, not investment; it is used here only as the reason for the stage."
+  },
+  {
+    "id": "or-morrow-amazon-airport-west",
+    "name": "AWS Boardman Airport west campus (80639 Boardman Airport Ln)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": "Amazon Web Services",
+    "tier": "large",
+    "state": "OR",
+    "county": "Morrow County",
+    "town": "Boardman",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 106.89,
+        "unit": "acres (taxlots owned by Amazon Data Services, Inc.)",
+        "kind": "real",
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N24E000000138%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30"
+    },
+    "notes": "Taxlot 04N24E000000138, 80639 Boardman Airport Lane, west of the Boardman Airport runway and next to the 1,300-acre exascale overlay (or-morrow-amazon-exascale), zoned ALI (airport light industrial): 106.89 acres bought by Amazon Data Services in 2022. The 2026 roll shows a new improvement account of about $80M real market value with no year built, so construction has started; stage 'building' rests on that assessor value only. Matches the red outline west of the airport on the county slide map. Not the PDX 154 site, which is east of the airport (or-morrow-amazon-pdx154). Each approved campus is drawn as a red outline on the Morrow County planning director's slide map (Governor's Data Center Advisory Committee, 2026-04-24: 10 campuses approved, about 4-5 buildings each, 1 application under review; https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf). Owner, acres and assessed value come from the county assessor taxlot layer (Morrow County assessor taxlot layer (2026-10-16 assessment merge, county ArcGIS)). Assessed improvement value is the assessor's real market value of buildings, not investment; it is used here only as the reason for the stage."
+  },
+  {
+    "id": "or-morrow-amazon-pdx154",
+    "name": "AWS PDX 154 campus (east of Boardman Airport)",
+    "owner": "Amazon (Amazon Data Services, Inc.)",
+    "operator": "Amazon Web Services",
+    "tier": "large",
+    "state": "OR",
+    "county": "Morrow County",
+    "town": "Boardman",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2026-03-31",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 196.02,
+        "unit": "acres (taxlots owned by Amazon Data Services, Inc.)",
+        "kind": "real",
+        "source": "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N24E000000136%27+OR+MAPTAXLOT%3D%2704N24E000000137%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json",
+        "date": "2026-10-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Amazon plans another data center southwest of Tri-Cities",
+        "outlet": "Tri-Cities Area Journal of Business",
+        "url": "https://www.tricitiesbusinessnews.com/articles/amazon-plans-another-data-center-southwest-of-tri-cities",
+        "date": "2026-04-14",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "PDX 154: four data center buildings of about 190,000-218,000 sq ft each (816,000 sq ft total) plus a 7,260 sq ft industrial water building, an 8-acre stormwater evaporation pond, two 2-acre wastewater evaporation ponds and a 1.4-acre septic drain field, just east of the Boardman Airport. Morrow County Planning Commission approved the land use application at its March 31, 2026 meeting, with conditions on stormwater, wastewater and runway lighting, over residents' objections about water, air pollution and birds near the runway (Tri-Cities Area Journal of Business, 2026-04-14: https://www.tricitiesbusinessnews.com/articles/amazon-plans-another-data-center-southwest-of-tri-cities). Parcel match: Amazon Data Services owns taxlots 04N24E000000136 (60222 Bristow Lane) and 04N24E000000137, 98.01 acres each, zoned ALI, bought 2022, no buildings on the 2026 roll; they are the only Amazon land east of the airport and match the red outline there on the county slide map. Acreage is the two taxlots; the article gives no campus acreage. Each approved campus is drawn as a red outline on the Morrow County planning director's slide map (Governor's Data Center Advisory Committee, 2026-04-24: 10 campuses approved, about 4-5 buildings each, 1 application under review; https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf). Owner, acres and assessed value come from the county assessor taxlot layer (Morrow County assessor taxlot layer (2026-10-16 assessment merge, county ArcGIS)). Assessed improvement value is the assessor's real market value of buildings, not investment; it is used here only as the reason for the stage."
   }
 ]

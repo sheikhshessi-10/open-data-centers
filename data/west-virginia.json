@@ -569,5 +569,96 @@
       "news": "2026-10-15"
     },
     "notes": "Part of TransGas's Adams Fork Energy project (also a permitted ammonia plant). A twin gas plant and data center at Harless Industrial Park (Holden) is tracked as a lead. 'announced' approximate: DEP air permit applications were public by Aug 2025."
+  },
+  {
+    "id": "wv-mingo-transgas-harless",
+    "name": "TransGas Adams Fork Harless Data Center Energy Campus",
+    "owner": "TransGas Development Systems",
+    "operator": null,
+    "tier": "large",
+    "state": "WV",
+    "county": "Mingo County",
+    "town": "Holden",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2025-03-26",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 2400,
+        "unit": "MW generation capacity of the onsite gas plant (117 gas engines; more than 2,400 MW per air permit application); not IT load",
+        "kind": "real",
+        "source": "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/",
+        "date": "2025-09-02"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Off-grid natural gas engine plant on site (WVDEP air permit R13-3714)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.wvhighlands.org/?p=13563",
+        "date": "2025-10-11"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Mingo County residents filed a federal lawsuit against TransGas over the power plants and data center",
+        "source": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/",
+        "date": "2025-12-05"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Enough devastation: Mingo, Logan residents worry about proposed power plants, data centers in WV",
+        "outlet": "West Virginia Watch",
+        "url": "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/",
+        "date": "2025-09-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Mingo County residents file federal lawsuit against company building power plants, data center in WV",
+        "outlet": "West Virginia Watch",
+        "url": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/",
+        "date": "2025-12-05",
+        "tone": "neutral"
+      },
+      {
+        "title": "Mingo public meeting to look at data center permits",
+        "outlet": "West Virginia Public Broadcasting",
+        "url": "https://wvpublic.org/story/energy-environment/mingo-public-meeting-to-look-at-data-center-permits/",
+        "date": "2025-09",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "Harless Industrial Park off 22 Mine Road near Holden, by the Mingo-Logan county line. TransGas applied to WVDEP on 2025-03-26 for two identical off-grid gas plant permits (R13-3714 Harless, R13-3715 Twisted Gun), described as two locations in Mingo County; county set to Mingo on that basis (Holden mailing addresses are Logan County; confirm with a parcel record). WV Highlands Conservancy reports DAQ issued both permits 2025-10-02; stage 'permitted' rests on that. Twin of wv-mingo-transgas-twisted-gun (whose stage may also need moving to permitted). Data center size not stated. Promoted from lead wv-logan-transgas-harless."
   }
 ]

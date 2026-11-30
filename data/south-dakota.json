@@ -145,5 +145,88 @@
       "news": "2026-10-15"
     },
     "notes": "Developer Bill Connors (former MDU Resources executive). One-story 120 x 400 ft building at 116th Street and 358th Avenue, about four miles west of Leola. McPherson County Board of Adjustment postponed its Aug 11, 2026 conditional use permit decision pending legal agreements on developer contributions; construction could start fall 2026 if approved. PUC docket EL24-028 is MDU's request for a new data center rate for this project. Owner field is the project LLC."
+  },
+  {
+    "id": "sd-minnehaha-gemini-sioux-falls",
+    "name": "Gemini hyperscale data center site (Veterans Pkwy and Rice St)",
+    "owner": "Gemini Capital (Gemini Data Center SD, LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "SD",
+    "county": "Minnehaha County",
+    "town": "Sioux Falls",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": null,
+    "confidence": "medium",
+    "opposition": [
+      {
+        "what": "Let Sioux Falls Vote petition to refer the Jan. 6, 2026 rezoning to a citywide vote; about 200 people opposed at the council meeting",
+        "source": "https://www.siouxfallslive.com/news/sioux-falls/sioux-falls-group-wants-citywide-vote-on-data-center-rezone",
+        "date": "2026-01-09"
+      },
+      {
+        "what": "Nearly 200 people raised data center concerns, centred on the Gemini site, at a joint Sioux Falls / Lincoln County meeting",
+        "source": "https://thedakotascout.com/p/data-center-concerns-cloud-sioux-falls-lincoln-county-meeting",
+        "date": "2026-10-28"
+      }
+    ],
+    "news": [
+      {
+        "title": "Sioux Falls group wants citywide vote on data center rezone",
+        "outlet": "Sioux Falls Live",
+        "url": "https://www.siouxfallslive.com/news/sioux-falls/sioux-falls-group-wants-citywide-vote-on-data-center-rezone",
+        "date": "2026-01-09",
+        "tone": "bad"
+      },
+      {
+        "title": "Data center concerns cloud Sioux Falls, Lincoln County meeting",
+        "outlet": "The Dakota Scout",
+        "url": "https://thedakotascout.com/p/data-center-concerns-cloud-sioux-falls-lincoln-county-meeting",
+        "date": "2026-10-28",
+        "tone": "bad"
+      }
+    ],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "City Council unanimously rezoned 164 acres near Veterans Parkway and Rice Street (northeast Sioux Falls, toward Brandon) from agricultural to light industrial on Jan. 6, 2026, and approved a site plan, for a hyperscale data center. Gemini bought the land from Xcel Energy and will develop it for an as yet unnamed end user. Search summaries (KELOLAND, page blocked) say the referral petition fell short (5,012 valid of 6,704 needed); not read directly. Stage permitted = rezoned only; more approvals needed. Promotes lead sd-minnehaha-sioux-falls-brandon-rezoning.",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 164,
+        "unit": "acres (rezoned; a later report says 140 acres)",
+        "kind": "real",
+        "source": "https://www.siouxfallslive.com/news/sioux-falls/sioux-falls-group-wants-citywide-vote-on-data-center-rezone",
+        "date": "2026-01-09"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "scrutiny": [],
+    "contacts": []
   }
 ]

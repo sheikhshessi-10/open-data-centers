@@ -3518,5 +3518,188 @@
       "metrics": "2026-10-28"
     },
     "notes": "16-building campus and substation on the 569-acre former Powder Mill Works explosives site off Route 551, half in North Beaver and half in Mahoning Township (DCD). WKBN (undated, about mid-2026: https://www.wkbn.com/news/local-news/zoning-hearing-addresses-data-center-application-in-lawrence-county/amp/) reports North Beaver's zoning hearing board reviewing the rejection of Stonebridge's application (escrow fee not paid; decision due within 45 days) and a parallel Mahoning hearing; Stonebridge is suing both townships over two zoning restrictions (WFMJ). Trackers cite $15B+; not confirmed. One tracker calls it cancelled; not confirmed. Promoted from lead pa-lawrence-stonebridge-powdermills."
+  },
+  {
+    "id": "pa-perry-mrp-watts",
+    "name": "MRP Industrial Watts Township data center campus (former Susquehanna Crossings site)",
+    "owner": "MRP Industrial (MRPI Amity Hall, LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Perry County",
+    "town": "Watts Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-04",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 288,
+        "unit": "acres (parcel)",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/developer-may-build-data-center-instead-of-warehouse-in-perry-county-pennsylvania/",
+        "date": "2026-05-06"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Watts Township Board of Supervisors appealed (filed April 8, 2026) the zoning officer's ruling that data centers are allowed in the industrial district as warehouse-type use; Zoning Hearing Board hearing June 30, 2026",
+        "source": "https://wattstownship.org/?p=611",
+        "date": "2026-06-11"
+      },
+      {
+        "what": "125+ residents packed the April 1, 2026 supervisors meeting on the data center ordinance; supervisors delayed the hearing",
+        "source": "https://www.witf.org/2026/04/02/perry-co-residents-get-delay-in-watts-township-data-center-ordinance/",
+        "date": "2026-04-02"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Perry Co. residents get delay in Watts Township data center ordinance",
+        "outlet": "WITF",
+        "url": "https://www.witf.org/2026/04/02/perry-co-residents-get-delay-in-watts-township-data-center-ordinance/",
+        "date": "2026-04-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer may build data center instead of warehouse in Perry County, Pennsylvania",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/developer-may-build-data-center-instead-of-warehouse-in-perry-county-pennsylvania/",
+        "date": "2026-05-06",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Site plan submitted to Watts Township shows ten 138,000 sq ft data center buildings (about 1.38M sq ft) between Amity Road, the Susquehanna Trail and US 322/22 (DCD, 2026-05-06). Land was planned as the Susquehanna Crossings logistics hub, dropped late 2025. Official source: township Zoning Hearing Board notice naming applicant MRPI Amity Hall, LLC/Susquehanna Crossing. Outcome of the June 30 hearing not found. MW not published."
+  },
+  {
+    "id": "pa-allegheny-hendricks-elizabeth",
+    "name": "Elizabeth Township data center campus and gas plant (Fiore Property, Henderson Road)",
+    "owner": "Hendricks Group Developers, LLC (Tim Hendricks)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Allegheny County",
+    "town": "Elizabeth Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-10",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "on-site natural gas combined cycle plant (campus described as 1 GW)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+        "date": "2026-10-13"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 225,
+        "unit": "jobs (developer email, 12-building plan)",
+        "kind": "real",
+        "source": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+        "date": "2026-10-13"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 549,
+        "unit": "acres (parcel under option)",
+        "kind": "real",
+        "source": "https://www.publicsource.org/data-center-elizabeth-town-hall/",
+        "date": "2026-10-13"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Protect Elizabeth Township (residents' group, led by Scott Taylor) opposes the plan; State Rep. Andrew Kuzma leaning against",
+        "source": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+        "date": "2026-10-13"
+      },
+      {
+        "what": "200+ residents, many hostile, at the Oct. 13, 2026 town hall",
+        "source": "https://www.publicsource.org/data-center-elizabeth-town-hall/",
+        "date": "2026-10-13"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center proves a tough sell at Elizabeth Township town hall",
+        "outlet": "PublicSource",
+        "url": "https://www.publicsource.org/data-center-elizabeth-town-hall/",
+        "date": "2026-10-13",
+        "tone": "bad"
+      },
+      {
+        "title": "Elizabeth Township neighbors learn more about possible data center during town hall meeting",
+        "outlet": "WPXI",
+        "url": "https://www.wpxi.com/news/local/elizabeth-township-neighbors-learn-more-about-possible-data-center-during-town-hall-meeting/2VNF6WZKYVGOLE67NLIVS55K2E/",
+        "date": "2026-10-14",
+        "tone": "neutral"
+      },
+      {
+        "title": "Records reveal sprawling data center and power plant plans for Elizabeth Township",
+        "outlet": "PublicSource",
+        "url": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Hendricks signed an option to buy the 549-acre former Fiore landfill property on Henderson Road (Youghiogheny River) on June 19, 2026 (Allegheny County property records per PublicSource). Plans range from 11 to 28 two-story buildings; at the town hall he described about 20 buildings of about 150,000 sq ft (about 3M sq ft) plus a gas plant. No plans or permits filed as of Oct. 2026. Hendricks also has an agreement to buy 705 acres in Penn Forest for another data center (PublicSource). Date of the PublicSource records article not shown on page."
   }
 ]

@@ -2203,5 +2203,330 @@
       "news": "2026-10-15"
     },
     "notes": "Former Jefferson Proving Ground (privately owned) near Madison. A 7.1 million sq ft hyperscale campus on more than 550 acres; county commissioners approved industrial use earlier in 2026 and the county council set up an Economic Revitalization Area for the site (IPM). Zoning Administrator ruled Feb 25, 2026 that a data center is similar to permitted uses in the I-2 Heavy Industrial district; resident Debra Jones appealed (filed March 27, 2026); the Board of Zoning Appeals unanimously affirmed the ruling on May 20, 2026. JPG Redevelopment LLC is the property-side party in the appeal (BZA minutes: https://www.jeffersoncounty.in.gov/AgendaCenter/ViewFile/Minutes/_05202026-827). End user / operator not disclosed. Trackers list 200 MW (not confirmed). Former lead in-jefferson-proving-ground."
+  },
+  {
+    "id": "in-porter-agincourt-valparaiso",
+    "name": "Agincourt Valparaiso Data Center Proposal (former sports complex land)",
+    "owner": "Agincourt Investments, LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "IN",
+    "county": "Porter County",
+    "town": "Valparaiso",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2025-01",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 180,
+        "unit": "acres under option (of a 238-acre city-owned parcel)",
+        "kind": "real",
+        "source": "https://www.govtech.com/products/valparaiso-ind-mayor-says-data-center-dead-after-outcry",
+        "date": "2025-03-11"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Heavy public opposition at the March 10, 2025 city council meeting; the next day Mayor Jon Costas ended the effort and Agincourt released its option",
+        "source": "https://www.lakeshorepublicmedia.org/local-news/2025-03-11/valpo-pulls-plug-on-data-center-proposal-following-public-opposition",
+        "date": "2025-03-11"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Valpo pulls plug on data center proposal following public opposition",
+        "outlet": "Lakeshore Public Media",
+        "url": "https://www.lakeshorepublicmedia.org/local-news/2025-03-11/valpo-pulls-plug-on-data-center-proposal-following-public-opposition",
+        "date": "2025-03-11",
+        "tone": "neutral"
+      },
+      {
+        "title": "Valparaiso, Ind., mayor says data center dead after outcry",
+        "outlet": "GovTech",
+        "url": "https://www.govtech.com/products/valparaiso-ind-mayor-says-data-center-dead-after-outcry",
+        "date": "2025-03-11",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Valparaiso Redevelopment Commission unanimously approved an option agreement on Jan. 9, 2025 for Agincourt to buy 180 acres of city land near St. Mary Medical Center off Indiana 49, with a preliminary four-building campus layout; option was just over $9M for the land (GovTech). DCD reported four two-story 157,000 sq ft buildings (search summary, not read directly). Withdrawn 2025-03-11. No MW or dollar figure published; kept as large on the four-building, 180-acre scale."
+  },
+  {
+    "id": "in-decatur-jumping-bison-greensburg",
+    "name": "Jumping Bison Greensburg Data Center Campus",
+    "owner": "Jumping Bison LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "IN",
+    "county": "Decatur County",
+    "town": "Greensburg",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-12",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": {
+        "value": "Greensburg City Council approved a tax abatement application on the 340 acres in late 2024 (DCD: 10-year, 60% real property abatement)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.greensburgdailynews.com/news/local_news/data-center-discussed-at-greensburg-city-council-meeting/article_61b5240d-22cb-4d0b-b177-80664b852fd2.html",
+        "date": "2026-01-15"
+      },
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 340,
+        "unit": "acres annexed by Greensburg as an economic development area",
+        "kind": "real",
+        "source": "https://www.greensburgdailynews.com/news/local_news/data-center-discussed-at-greensburg-city-council-meeting/article_61b5240d-22cb-4d0b-b177-80664b852fd2.html",
+        "date": "2026-01-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Local residents launched a petition opposing the campus",
+        "source": "https://www.datacenterdynamics.com/en/news/locals-launch-petition-opposing-proposed-550-acre-data-center-campus-in-decatur-county-indiana/",
+        "date": "2026"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center discussed at Greensburg City Council meeting",
+        "outlet": "Greensburg Daily News",
+        "url": "https://www.greensburgdailynews.com/news/local_news/data-center-discussed-at-greensburg-city-council-meeting/article_61b5240d-22cb-4d0b-b177-80664b852fd2.html",
+        "date": "2026-01-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Locals launch petition opposing proposed 550-acre data center campus in Decatur County, Indiana",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/locals-launch-petition-opposing-proposed-550-acre-data-center-campus-in-decatur-county-indiana/",
+        "date": "2026",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Indianapolis-based Jumping Bison LLC plans a multi-building data center on 340 acres annexed by Greensburg in 2024; no groundbreaking as of Jan 2026 (Greensburg Daily News 2026-01-15). DCD (page not readable directly; via search) reports a 550-acre site in the Business Enterprise Park along I-74, $800M in two $400M phases, and that the end developer is unclear. Acreage conflict 340 vs 550 unresolved; investment left out of metrics until read from a primary page."
+  },
+  {
+    "id": "in-laporte-la-porte-one-thomas-rose",
+    "name": "Thomas Rose Industrial Park Data Center (La Porte One LLC)",
+    "owner": "La Porte One LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "IN",
+    "county": "LaPorte County",
+    "town": "La Porte",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2026-01",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 110,
+        "unit": "acres in Thomas Rose Industrial Park covered by the height variance",
+        "kind": "real",
+        "source": "https://www.abc57.com/news/height-variance-approved-for-planned-la-porte-data-center",
+        "date": "2026-01-16"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Height variance approved for planned La Porte data center",
+        "outlet": "ABC57",
+        "url": "https://www.abc57.com/news/height-variance-approved-for-planned-la-porte-data-center",
+        "date": "2026-01-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "New data center planned for La Porte",
+        "outlet": "La Porte Herald-Dispatch",
+        "url": "https://www.lpheralddispatch.com/news/local/new-data-center-planned-for-la-porte/article_93723e8b-01e0-5df5-af3f-8c4c8ed9b0f1.html",
+        "date": "2026-01-15",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "La Porte Board of Zoning Appeals unanimously approved a height variance (to 65 ft) for five new industrial buildings for a data center on 110 acres already zoned industrial in Thomas Rose Industrial Park (ABC57 2026-01-16; Herald-Dispatch 2026-01-15). Petitioner says it already has at least one data center in Northwest Indiana. Separate from Microsoft's La Porte campus in Radius Industrial Park (in-laporte-microsoft-la-porte). Stage 'permitted' reflects only the variance; no MW, dollar or end user published."
+  },
+  {
+    "id": "in-white-blue-ladder-wolcott",
+    "name": "Wolcott Data Center (Blue Ladder Development, Mid-America Commerce Park)",
+    "owner": "Blue Ladder Development",
+    "operator": null,
+    "tier": "large",
+    "state": "IN",
+    "county": "White County",
+    "town": "Wolcott",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-08",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Wabash Valley Power Alliance committed to supply any project at the MAC site",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.insideindianabusiness.com/?p=189990",
+        "date": "2025-08-13"
+      },
+      "acres": {
+        "value": 287,
+        "unit": "acres proposed for rezoning at Mid-America Commerce Park (DCD later reported a 322-acre campus)",
+        "kind": "real",
+        "source": "https://www.insideindianabusiness.com/?p=189990",
+        "date": "2025-08-13"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Lawsuit by Wolcott residents Bart and Amy Snyder against the county commissioners, the White County Redevelopment Commission and property owners to overturn the rezoning of about 184 acres near US 24 and CR 1100 West",
+        "source": "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/",
+        "date": "2026-06-26"
+      },
+      {
+        "what": "Facebook group 'White County Indiana Against Data Centers'; packed plan commission meetings",
+        "source": "https://www.insideindianabusiness.com/?p=189990",
+        "date": "2025-08-13"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "NDAs and three closed-door meetings on development negotiations since mid-June 2025 criticized by county councilor Joanne Mosher",
+        "source": "https://www.insideindianabusiness.com/?p=189990",
+        "date": "2025-08-13"
+      }
+    ],
+    "news": [
+      {
+        "title": "Tensions rise as White County rezones for possible data center",
+        "outlet": "Inside INdiana Business / IBJ",
+        "url": "https://www.insideindianabusiness.com/?p=189990",
+        "date": "2025-08-13",
+        "tone": "bad"
+      },
+      {
+        "title": "White County data center plans move forward with community open house",
+        "outlet": "InkFreeNews / Lafayette Journal & Courier",
+        "url": "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/",
+        "date": "2026-06-26",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Plan commission narrowly recommended rezoning 2025-08-11; commissioners' final vote was scheduled for 2025-08-18 (IIB). White County EDO confirmed Blue Ladder Development (rep Joshua Levine) and the commissioners hosted a June 29, 2026 open house. As of early July 2026 Blue Ladder had not bought the land or named an end user (DCD via search). Summary-judgment hearing in the Snyder suit set for July 27 (InkFreeNews)."
   }
 ]

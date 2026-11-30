@@ -798,5 +798,94 @@
     "contacts": [],
     "checked": {},
     "notes": "EPA ECHO lists 'AMAZON DATA SERVICES INC LTW062' at Sandy Farm Road, Severn, MD (facility 110071941725, NAICS 518210 data hosting, Clean Air Act facility record; https://echo.epa.gov/detailed-facility-report?fid=110071941725), with an inspection on 2025-03-06, retrieved 2026-10-28; stage 'running' rests on that record. Size not published (a sales listing, not used as a source, describes an about 109,450 sq ft Amazon-leased building on 49.6 acres at 7659-7667 Sandy Farm Rd). Confidence medium because the 20 MW+ size test is not confirmed; it is kept as an AWS hyperscale building."
+  },
+  {
+    "id": "md-harford-vasilakopoulos-mountain-branch",
+    "name": "Mountain Branch Golf Course data center proposal",
+    "owner": "Bill Vasilakopoulos (golf course owner)",
+    "operator": null,
+    "tier": "large",
+    "state": "MD",
+    "county": "Harford County",
+    "town": "Joppa",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": "2026-04",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 672,
+        "unit": "MW (preliminary site plans obtained by The Banner)",
+        "kind": "real",
+        "source": "https://thebanner.com/community/local-news/harford-county-data-center-ban-EXHKIBRN35AO3IHMMVITZLI7KI",
+        "date": "2026-09-15"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 275,
+        "unit": "acres (whole golf course; campus footprint not stated)",
+        "kind": "real",
+        "source": "https://thebanner.com/community/local-news/harford-county-data-center-ban-EXHKIBRN35AO3IHMMVITZLI7KI",
+        "date": "2026-09-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Harford County Council unanimously passed a permanent countywide data center ban (June 2026) after the proposal surfaced",
+        "source": "https://thebanner.com/community/local-news/harford-county-data-center-ban-EXHKIBRN35AO3IHMMVITZLI7KI",
+        "date": "2026-09-15"
+      },
+      {
+        "what": "Residents' group Our Harford (about 1,300 members) and a petition 'Stop Data Centers in Harford County, MD' (900+ signatures)",
+        "source": "https://foxbaltimore.com/news/local/gallery/harford-county-data-center-mountain-branch-golf-course-owner-proposed-ai-project?photo=2",
+        "date": "2026"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Harford County data center ban",
+        "outlet": "The Baltimore Banner",
+        "url": "https://thebanner.com/community/local-news/harford-county-data-center-ban-EXHKIBRN35AO3IHMMVITZLI7KI",
+        "date": "2026-09-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Mountain Branch Golf Course owner proposed AI data center project",
+        "outlet": "FOX45 Baltimore",
+        "url": "https://foxbaltimore.com/news/local/gallery/harford-county-data-center-mountain-branch-golf-course-owner-proposed-ai-project?photo=2",
+        "date": "2026",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30",
+      "opposition": "2026-10-30"
+    },
+    "notes": "Seven-building, 672 MW AI campus pitched for Mountain Branch Golf Course; the preliminary plan was never formally submitted to the county. The proposal prompted County Executive Bob Cassilly's ban, passed unanimously by the County Council in June 2026, making Harford the first Maryland county to ban data centers in all zones. Stage 'blocked' = banned before filing. Promoted from lead md-harford-golf-course."
   }
 ]

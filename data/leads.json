@@ -192,37 +192,6 @@
     "status": "open"
   },
   {
-    "id": "de-newcastle-whiteclay-newark",
-    "state": "DE",
-    "county": "New Castle County",
-    "place": "New Castle County",
-    "what": "Three-building data center redevelopment of White Clay Center Drive industrial park east of Newark (676,000 to 847,450 sq ft; county application App. 2025-0716-S, switchyard included); zoning already allows data centers, outside the Coastal Zone. Delmarva lists an undetermined-size early-stage request possibly matching.",
-    "sources": [
-      "https://spotlightdelaware.org/2025/12/16/two-new-castle-county-industrial-projects-may-become-data-centers/",
-      "https://spotlightdelaware.org/2026/03/19/new-data-center-regulations-go-into-effect-but-not-for-del-city-proposal/",
-      "https://www.newcastlede.gov/410/Active-Plans"
-    ],
-    "why_unconfirmed": "Developer unnamed (Verdantas for a client); only one outlet (Spotlight Delaware) opened; county filing not opened.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "de-newcastle-parkwaygravel-stgeorges",
-    "state": "DE",
-    "county": "New Castle County",
-    "place": "New Castle County",
-    "what": "St. Georges Business Park and Lighthouse Farms (Frightland site) near the St. Georges Bridge: 3.2M sq ft industrial plan by Parkway Gravel Inc. that council members say is likely a data center; a 300 MW New Castle request in Delmarva's queue may match.",
-    "sources": [
-      "https://spotlightdelaware.org/2025/12/16/two-new-castle-county-industrial-projects-may-become-data-centers/",
-      "https://technical.ly/civics/delaware-data-center-foia-reveals-hidden-energy-demands/"
-    ],
-    "why_unconfirmed": "Use not confirmed as data center in filings; Coastal Zone Act may block.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "fl-nassau-nextnrg-microgrid",
     "state": "FL",
     "county": "Nassau County",
@@ -426,272 +395,6 @@
     "status": "open"
   },
   {
-    "id": "il-tazewell-delavan-caterpillar",
-    "state": "IL",
-    "county": "Tazewell County",
-    "place": "Tazewell County",
-    "what": "Proposed data center at the former Caterpillar site in Delavan.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/delavan-data-center-proposed-former-caterpillar-site-il--83f0d56a-f4dc-44af-bdb1-4966618ece5a"
-    ],
-    "why_unconfirmed": "Tracker only; developer and size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-cook-robbins-resource-recovery",
-    "state": "IL",
-    "county": "Cook County",
-    "place": "Cook County",
-    "what": "Data center proposed at the former Robbins Resource Recovery Center incinerator site, Robbins.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/robbins-resource-recovery-center-former-incinerator-site-il--5979e02f-05b5-45ad-bffa-851360fc7924"
-    ],
-    "why_unconfirmed": "Tracker only; developer and size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-cook-1547-midway",
-    "state": "IL",
-    "county": "Cook County",
-    "place": "Cook County",
-    "what": "1547 Chicago Midway Technology Center, listed as under construction.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/1547-chicago-midway-technology-center-il--7b8aeda7-7d18-4bcb-b812-ff299b13a7dc"
-    ],
-    "why_unconfirmed": "Tracker only; size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-cook-300-west-adams",
-    "state": "IL",
-    "county": "Cook County",
-    "place": "Cook County",
-    "what": "Conversion of part of 300 W Adams St (Loop office landmark) to a data center; City Council committee approval reported.",
-    "sources": [
-      "https://blockclubchicago.org/2026/08/12/data-centers-are-popping-up-everywhere-in-chicago-heres-where-and-why-theyre-controversial/"
-    ],
-    "why_unconfirmed": "Size unknown, possibly below the 20 MW bar; one source.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-cook-illinois-medical-district",
-    "state": "IL",
-    "county": "Cook County",
-    "place": "Cook County",
-    "what": "City-backed data center to serve hospitals and research institutions in the Illinois Medical District (Near West Side).",
-    "sources": [
-      "https://abc7chicago.com/post/mayor-brandon-johnson-sign-executive-order-regulating-data-centers-chicago/19662414/"
-    ],
-    "why_unconfirmed": "No developer, site or filing named.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-will-lockport-star-district",
-    "state": "IL",
-    "county": "Will County",
-    "place": "Will County",
-    "what": "Lockport officials studying city-owned land at the former Chevron site (Star Innovation District) for a data center.",
-    "sources": [
-      "https://www.shawlocal.com/news/2026/06/06/illinois-data-center-fight-escalates-as-state-regulation-fails-and-communities-push-back/"
-    ],
-    "why_unconfirmed": "City workshop only; no developer or application.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-jackson-grand-tower-plant",
-    "state": "IL",
-    "county": "Jackson County",
-    "place": "Jackson County",
-    "what": "Owners of the former Grand Tower power plant site (about 300 acres) want to market it for industrial use possibly including data centers.",
-    "sources": [
-      "https://www.kfvs12.com/2026/05/19/community-discusses-potential-data-center-coming-grand-tower-power-plant-site/"
-    ],
-    "why_unconfirmed": "Speculative; nothing filed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "il-putnam-sangha-hennepin",
-    "state": "IL",
-    "county": "Putnam County",
-    "place": "Putnam County",
-    "what": "Sangha Systems crypto mining/data center at 82 River North, Hennepin, about 82 MW per tracker.",
-    "sources": [
-      "https://pantagraph.com/business/from-bitcoins-to-atms-illinois-is-positioning-itself-as-a-center-for-the-cryptocurrency-industry/article_3415fc2f-2e64-578e-b660-d07b9fa45269.html"
-    ],
-    "why_unconfirmed": "One news source via tracker; status and size not confirmed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-warrick-project-zora",
-    "state": "IN",
-    "county": "Warrick County",
-    "place": "Warrick County",
-    "what": "Project Zora: unnamed developer studying about 1,200 acres of reclaimed mine land in northern Warrick County; county weighed a 180-day deferral ordinance.",
-    "sources": [
-      "https://www.14news.com/2026/08/11/warrick-county-residents-push-back-potential-data-center-area-planning-meeting/"
-    ],
-    "why_unconfirmed": "No application filed; developer unnamed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-elkhart-takanock-goshen",
-    "state": "IN",
-    "county": "Elkhart County",
-    "place": "Elkhart County",
-    "what": "Takanock data center near Goshen listed at 1,500 MW by a tracker.",
-    "sources": [
-      "https://dcmap.us/states/indiana/"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-gibson-600mw",
-    "state": "IN",
-    "county": "Gibson County",
-    "place": "Gibson County",
-    "what": "600 MW data center proposal in the Gibson/Posey County area per tracker.",
-    "sources": [
-      "https://dcmap.us/states/indiana/"
-    ],
-    "why_unconfirmed": "Tracker only; may overlap the Amazon Posey lead.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-porter-agincourt-valparaiso",
-    "state": "IN",
-    "county": "Porter County",
-    "place": "Porter County",
-    "what": "Agincourt Investments data center campus in Valparaiso, reported cancelled.",
-    "sources": [
-      "https://datacenterdata.com/indiana/"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-vanderburgh-sitco-evansville",
-    "state": "IN",
-    "county": "Vanderburgh County",
-    "place": "Vanderburgh County",
-    "what": "Sitco data center (Watch Communications) in Evansville, 37.5 MW per tracker.",
-    "sources": [
-      "https://dcmap.us/states/indiana/"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-howard-kokomo-industrial-park",
-    "state": "IN",
-    "county": "Howard County",
-    "place": "Howard County",
-    "what": "746-acre Kokomo industrial annexation speculated as an AI data center site.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/kokomo-industrial-park-746-acre-annexation-speculated-ai-data-center-site-in--491d731f-4f62-464e-9a89-4a8411b07653"
-    ],
-    "why_unconfirmed": "Speculation only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-clay-blue-power-brazil",
-    "state": "IN",
-    "county": "Clay County",
-    "place": "Clay County",
-    "what": "Blue Power LLC data center proposed near Brazil.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/blue-power-data-center-blue-power-llc-brazil-in--7302780e-01c9-42b3-9611-c5a9a8bcf2d2"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-decatur-jumping-bison-greensburg",
-    "state": "IN",
-    "county": "Decatur County",
-    "place": "Decatur County",
-    "what": "Jumping Bison data center proposed at Greensburg.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/jumping-bison-data-center-greensburg-in--470f31c9-e243-45b4-8e5d-a27acf44a809"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-porter-aws-portage",
-    "state": "IN",
-    "county": "Porter County",
-    "place": "Porter County",
-    "what": "AWS data center at AmeriPlex at the Port, Portage, listed as operating.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/aws-portage-data-center-ameriplex-at-the-port-in--a5fdd429-ed8b-4a91-8e5e-efd6e4fbbfa1"
-    ],
-    "why_unconfirmed": "Tracker only.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-starke-hyperscale",
-    "state": "IN",
-    "county": "Starke County",
-    "place": "Starke County",
-    "what": "Starke County adopted a 12-month moratorium on hyperscale data centers, implying a pending proposal.",
-    "sources": [
-      "https://isadatacentercoming.com/projects?state=IN"
-    ],
-    "why_unconfirmed": "No project identified.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "ks-wyandotte-powertransitions-yardbird",
-    "state": "KS",
-    "county": "Wyandotte County",
-    "place": "Wyandotte County",
-    "what": "Project Yardbird: PowerTransitions (Houston) holds a May 2025 option ($13.6M) on the decommissioned Quindaro Power Station for a ~200 MW data center; in due diligence.",
-    "sources": [
-      "https://thebeaconnews.org/stories/2026/01/28/data-center-utility-bill-bpu/"
-    ],
-    "why_unconfirmed": "One news source; no approvals.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "ks-wyandotte-unknown-linda",
     "state": "KS",
     "county": "Wyandotte County",
@@ -734,21 +437,6 @@
     "status": "open"
   },
   {
-    "id": "mn-dakota-oppidan-apple-valley",
-    "state": "MN",
-    "county": "Dakota County",
-    "place": "Dakota County",
-    "what": "Oppidan Apple Valley Technology Park, 134 acres at 15255 Johnny Cake Ridge Rd, ~1.05M sq ft, ~$735M; reported rejected.",
-    "sources": [
-      "https://finance-commerce.com/2025/02/apple-valley-data-center-tech-park/",
-      "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/"
-    ],
-    "why_unconfirmed": "Both sources blocked during this sweep; likely a cancelled/blocked site once confirmed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "mn-sherburne-google-becker",
     "state": "MN",
     "county": "Sherburne County",
@@ -772,20 +460,6 @@
       "https://www.mprnews.org/story/2024/02/21/xcel-energy-sells-land-in-becker-to-microsoft-for-data-center"
     ],
     "why_unconfirmed": "One passing mention; may be the same parcel later bought by Amazon (350 acres).",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "mn-wright-scannell-monticello",
-    "state": "MN",
-    "county": "Wright County",
-    "place": "Wright County",
-    "what": "Scannell Technology Park, Monticello: concept-stage data center park between Otter Creek Crossing and 90th St NW (tracker: 150 MW).",
-    "sources": [
-      "https://www.monticellomn.gov/728/Data-Centers"
-    ],
-    "why_unconfirmed": "City lists it only as a concept; size and end user unknown.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -1404,104 +1078,6 @@
     "status": "open"
   },
   {
-    "id": "pa-perry-mrp-watts",
-    "state": "PA",
-    "county": "Perry County",
-    "place": "Perry County",
-    "what": "MRP Industrial data center proposal in Watts Township; trackers cite a 288-acre former Susquehanna Crossings warehouse site with ten 138,000 sq ft buildings. Residents (125+) packed a township meeting April 1, 2026.",
-    "sources": [
-      "https://www.witf.org/2026/04/02/perry-co-residents-get-delay-in-watts-township-data-center-ordinance/"
-    ],
-    "why_unconfirmed": "One news source (WITF) that lacks size; WGAL could not be fetched.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-hanover-iron-horse",
-    "state": "VA",
-    "place": "Hanover County",
-    "county": "Hanover County",
-    "what": "Iron Horse data center campus on about 78 acres, East Patrick Henry Road; planning commission recommended approval 5-2 in Aug 2026 despite opposition.",
-    "sources": [
-      "https://www.12onyourside.com/2026/08/21/iron-horse-data-center-proposal-gets-planning-commissions-backing-despite-public-opposition/"
-    ],
-    "why_unconfirmed": "One news source; developer and size not confirmed; board vote not found.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-petersburg-menlo-jamestown",
-    "state": "VA",
-    "place": "Petersburg city",
-    "county": "Petersburg city",
-    "what": "Menlo Digital four-building, 74-acre campus at 2255 Jamestown Drive, conceptual 300 MW substation; rezoned 2023, site plan not approved.",
-    "sources": [
-      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
-    ],
-    "why_unconfirmed": "One news source.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-petersburg-wagner-road",
-    "state": "VA",
-    "place": "Petersburg city",
-    "county": "Petersburg city",
-    "what": "Wagner Properties three-building data center project on 73 acres at 1161 Wagner Road; site plan approved April 2026.",
-    "sources": [
-      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
-    ],
-    "why_unconfirmed": "One news source; size (MW/$) unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-petersburg-twg-halifax-road",
-    "state": "VA",
-    "place": "Petersburg city",
-    "county": "Petersburg city",
-    "what": "Warrenton Group (TWG Data) six-building campus on 175 acres at former CSX Collier Yard, 2233 Halifax Road; zoning approved 2025, enlarged Feb 2026.",
-    "sources": [
-      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
-    ],
-    "why_unconfirmed": "One news source; city council records not checked.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-chesterfield-old-bermuda",
-    "state": "VA",
-    "place": "Chesterfield County",
-    "county": "Chesterfield County",
-    "what": "Old Bermuda Data Center, 1931 Old Bermuda Hundred Road, 3 buildings proposed, needs CUP (not approved).",
-    "sources": [
-      "https://www.chesterfield.gov/datacenters"
-    ],
-    "why_unconfirmed": "Official listing but developer and size unknown; may not meet size bar.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-chesterfield-tradeport-95",
-    "state": "VA",
-    "place": "Chesterfield County",
-    "county": "Chesterfield County",
-    "what": "Tradeport 95 data center, 1250 Battery Brooke Parkway, needs CUP (not approved).",
-    "sources": [
-      "https://www.chesterfield.gov/datacenters"
-    ],
-    "why_unconfirmed": "Official listing but developer and size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "va-orange-wilderness-crossing",
     "state": "VA",
     "place": "Orange County",
@@ -1512,164 +1088,6 @@
       "https://www.pecva.org/region/orange/piedmont-environmental-council-applauds-court-victory-in-lawsuit-to-protect-wilderness-battlefield/"
     ],
     "why_unconfirmed": "Only sources are the plaintiffs (advocacy groups); no named data center owner or end user; needs court records or news coverage.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-king-george-dahlgren-west",
-    "state": "VA",
-    "place": "King George County",
-    "county": "King George County",
-    "what": "Dahlgren West: Potomac Development Group plan for about 9M sq ft in 10-15 air-cooled buildings on about 500 acres off U.S. 301 west of NSF Dahlgren (Veazey land); rezoning to be filed spring 2024. Virginia Business (Aug 2026) separately reports an approved, not-yet-built 485-acre, 10-building King George project by Oasis Digital Properties - possibly the same project.",
-    "sources": [
-      "https://www.fredericksburgfreepress.com/2024/04/17/open-house-wednesday-to-discuss-new-king-george-data-center-project/",
-      "https://virginiabusiness.com/stretching-out/"
-    ],
-    "why_unconfirmed": "Nothing ties the Oasis project to Dahlgren West; rezoning/approval not confirmed for Dahlgren West itself.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-charles-city-diode-roxbury",
-    "state": "VA",
-    "place": "Charles City County",
-    "county": "Charles City County",
-    "what": "Diode Ventures (Black & Veatch) data center campus at Roxbury Technology Park, about 515 acres; applications withdrawn Aug 18, 2025.",
-    "sources": [
-      "https://virginiabusiness.com/data-center-campus-planned-for-charles-city-county/",
-      "https://virginiabusiness.com/developer-pulls-out-of-massive-charles-city-county-data-center/"
-    ],
-    "why_unconfirmed": "Only one outlet (Virginia Business); size (MW/$) not stated. Already withdrawn - would be a cancelled site if a second source confirms.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-chesapeake-emerald-lakes",
-    "state": "VA",
-    "place": "Chesapeake city",
-    "county": "Chesapeake city",
-    "what": "Proposed 350,000 sq ft data center on 22.6 acres off Centerville Turnpike (Great Bridge), developer Doug Fuller / Emerald Lakes Estates; City Council denied rezoning June 2025 after petitions and hundreds of resident objections.",
-    "sources": [
-      "https://virginiabusiness.com/chesapeake-city-council-rejects-massive-data-center/",
-      "https://virginiabusiness.com/chesapeake-data-center-vote/"
-    ],
-    "why_unconfirmed": "Only one outlet; MW and investment unknown, may be below the size bar.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-surry-gep-energy-park",
-    "state": "VA",
-    "place": "Surry County",
-    "county": "Surry County",
-    "what": "Green Energy Partners data center park and hydrogen/SMR 'Surry Green Energy Center' on 641 acres next to Surry Nuclear Power Station, announced April 2023.",
-    "sources": [
-      "https://virginiabusiness.com/data-center-park-headed-for-surry-county/"
-    ],
-    "why_unconfirmed": "One source from 2023; no later status found; size not stated.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-henrico-wagner-darbytown",
-    "state": "VA",
-    "place": "Henrico County",
-    "county": "Henrico County",
-    "what": "Wagner Urban Logistics (Centra) proposal for eight data centers of about 231,603 sq ft each on 195 acres at 2248 Darbytown Road; PUP withdrawn after planning commission recommended denial, vested-rights claim denied Dec 2025; site now planned as an industrial park.",
-    "sources": [
-      "https://virginiabusiness.com/developer-proposes-henrico-industrial-park-after-resistance-to-data-centers/"
-    ],
-    "why_unconfirmed": "One outlet; would be a cancelled site with a second source.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-wise-delta-lab-data-center-ridge",
-    "state": "VA",
-    "place": "Wise County",
-    "county": "Wise County",
-    "what": "Energy DELTA Lab 'Data Center Ridge' 1 GW multi-tenant campus on about 400 acres of former mine land at the Bullitt site (Wise/Lee line), planned 2024.",
-    "sources": [
-      "https://virginiabusiness.com/land-ho/"
-    ],
-    "why_unconfirmed": "One source from 2024; no later status or tenant found.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-wise-innovation-hub-lonesome-pine",
-    "state": "VA",
-    "place": "Wise County",
-    "county": "Wise County",
-    "what": "Wise Innovation Hub Venture (tied to Oasis Digital Properties) 600 MW goal campus on 300 acres next to Lonesome Pine Airport with Red Post Energy hydrogen/gas power; feasibility study under way.",
-    "sources": [
-      "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/"
-    ],
-    "why_unconfirmed": "One source; still at option/feasibility stage.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-pulaski-new-river-valley-commerce-park",
-    "state": "VA",
-    "place": "Pulaski County",
-    "county": "Pulaski County",
-    "what": "$750M data center deal at New River Valley Commerce Park, Dublin (475 acres, New River Valley LLC / CastleRock Partners) fell through when developers missed the Oct 2026 closing; no end user.",
-    "sources": [
-      "https://virginiabusiness.com/750m-data-center-falls-through-in-western-virginia/"
-    ],
-    "why_unconfirmed": "One outlet fetched (Cardinal News reported first, URL not found); would be a cancelled site.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-roanoke-county-clearview-wood-haven",
-    "state": "VA",
-    "place": "Roanoke County",
-    "county": "Roanoke County",
-    "what": "Clearview Dynamics agreement (Sept 14, 2026) to buy 94 acres at Wood Haven Technology Park for a potential data center; due diligence through March 2027.",
-    "sources": [
-      "https://virginiabusiness.com/developer-considering-data-center-has-agreement-to-buy-roanoke-county-site/"
-    ],
-    "why_unconfirmed": "One source; still evaluating; size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-shenandoah-takanock-strasburg",
-    "state": "VA",
-    "place": "Shenandoah County",
-    "county": "Shenandoah County",
-    "what": "Takanock data center proposal on 80+ acres at North Shenandoah Industrial & Business Park, Strasburg, under town review.",
-    "sources": [
-      "https://virginiabusiness.com/valley-communities-prepare-for-data-centers/"
-    ],
-    "why_unconfirmed": "One source; size unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-virginia-beach-globalinx",
-    "state": "VA",
-    "place": "Virginia Beach city",
-    "county": "Virginia Beach city",
-    "what": "Globalinx subsea cable landing and colocation campus, Corporate Landing Business Park: existing station (since 2018), $34.5M phase 2, and a 9-acre phase 3 ($65M, 25 MW, 85,000 sq ft) approved for sale Aug 2026.",
-    "sources": [
-      "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
-      "https://virginiabusiness.com/virginia-beach-digital-port-expansion/"
-    ],
-    "why_unconfirmed": "One outlet; company site unreachable; campus total may be near the 20 MW bar.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -1964,21 +1382,6 @@
     "status": "open"
   },
   {
-    "id": "de-kent-harrington-100mw",
-    "state": "DE",
-    "county": "Kent County",
-    "place": "Kent County",
-    "what": "100 MW large-load request in Kent County in Delmarva's queue, tied by reporters to a Harrington-area data center discussion.",
-    "sources": [
-      "https://technical.ly/civics/delaware-data-center-foia-reveals-hidden-energy-demands/",
-      "https://technical.ly/civics/harrington-rejects-data-center-while-mystery-delaware-project-lingers"
-    ],
-    "why_unconfirmed": "Technical.ly (Aug 20, 2026): Delmarva Power records still list an unnamed 100 MW data center somewhere in Kent County; developer and location unknown. Not the same as the 24 MW Harrington proposal.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "ks-lyon-flint-hills-digital-campus",
     "state": "KS",
     "county": "Lyon County",
@@ -2005,20 +1408,6 @@
       "https://morethanjustparks.com/data-center-tracker/monarch-energies-colwich-andale-data-center-ks--dbc4047a-f0ae-45d5-b524-a13f2467c618"
     ],
     "why_unconfirmed": "Land purchases only; no application (county is not accepting any); size and end user unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "ks-labette-hyperdatagrid-parsons",
-    "state": "KS",
-    "county": "Labette County",
-    "place": "Labette County",
-    "what": "HyperDataGrid 20 MW data center: City of Parsons approved a purchase option for about 20 acres in Tolen Creek Industrial Park.",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/state/kansas"
-    ],
-    "why_unconfirmed": "Tracker only; need city record or news. At the 20 MW bar.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -2616,20 +2005,6 @@
     "status": "open"
   },
   {
-    "id": "pa-lackawanna-scrantonmaterials-ransom",
-    "state": "PA",
-    "county": "Lackawanna County",
-    "place": "Lackawanna County",
-    "what": "Scranton Materials LLC six-building data center campus (each about 214 x 732 ft, 120 ft tall) at a quarry at 819 Newton Road, Ransom Township; supervisors denied zoning overlay January 2026, appealed to Common Pleas court.",
-    "sources": [
-      "https://www.wvia.org/news/local/2026-04-10/proposed-newton-data-center-campus-is-10th-planned-for-lackawanna-county"
-    ],
-    "why_unconfirmed": "One good news source (WVIA, Apr 10, 2026): supervisors denied the overlay rezoning in Jan 2026; appeal filed in Lackawanna County Court of Common Pleas in March 2026. Need court docket or second outlet.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "pa-luzerne-sugarloaf-township-data-center",
     "state": "PA",
     "county": "Luzerne County",
@@ -2669,20 +2044,6 @@
       "https://trackdatacenters.com/usa/pennsylvania/data-centers/fezzik-aliquippa"
     ],
     "why_unconfirmed": "State Fast Track project record (checked 2026-10-15) still says description 'TBD' with coordinates 40.6312, -80.2361; no size or confirmed data center use.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "pa-lackawanna-mudiita-ransom",
-    "state": "PA",
-    "county": "Lackawanna County",
-    "place": "Lackawanna County",
-    "what": "Mudiita Infra (Mudiita Land Venture) bought 530 acres south of Ransom Road and west of S. Keyser Avenue, Ransom Township (deed July 20, 2026); company website describes a 930-acre, 750 MW phased campus with battery storage and solar.",
-    "sources": [
-      "https://www.datacenterdynamics.com/en/news/developer-eyes-930-acre-data-center-in-ransom-township-pennsylvania/"
-    ],
-    "why_unconfirmed": "One trade source (DCD, July 24, 2026); company site blocked to us; no township application confirmed.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -3587,20 +2948,6 @@
     "status": "promoted"
   },
   {
-    "id": "il-kankakee-constellation-essex",
-    "state": "IL",
-    "county": "Kankakee County",
-    "place": "Kankakee County",
-    "what": "Constellation Energy data center proposal near Essex (near Braidwood nuclear plant area).",
-    "sources": [
-      "https://www.fox32chicago.com/news/essex-data-centers-illinois"
-    ],
-    "why_unconfirmed": "Fox 32 (2026-07-13): Constellation bought 700+ acres around Essex and asked to annex; Constellation says no customer or project is final. Still no filed data center project.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "il-kane-white-rose-project-kilo",
     "state": "IL",
     "county": "Kane County",
@@ -3628,20 +2975,6 @@
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "dropped"
-  },
-  {
-    "id": "il-kendall-savion-plano",
-    "state": "IL",
-    "county": "Kendall County",
-    "place": "Kendall County",
-    "what": "Savion (developer of 250 MW Plano Skies solar) proposed a seven-building data center campus off Rock Creek Road north of Plano; no filing yet.",
-    "sources": [
-      "https://www.datacenterdynamics.com/en/news/savion-proposes-data-center-campus-in-plano-illinois/"
-    ],
-    "why_unconfirmed": "DCD (fetched 2026-10-15): seven buildings off Rock Creek Road north of Plano, plans revised after city pushback, not yet before the Plano Commission. Still one trade source and nothing filed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
   },
   {
     "id": "il-cook-nexstar-wgn-elk-grove",
@@ -3814,20 +3147,6 @@
     "status": "open"
   },
   {
-    "id": "in-laporte-thomas-rose-park",
-    "state": "IN",
-    "county": "LaPorte County",
-    "place": "LaPorte County",
-    "what": "Data center at Thomas Rose Industrial Park (Laporte 1 LLC).",
-    "sources": [
-      "https://morethanjustparks.com/data-center-tracker/thomas-rose-industrial-park-data-center-laporte-1-llc-in--14234fb4-c4b4-4714-a0d4-42b0fcec07ba"
-    ],
-    "why_unconfirmed": "Tracker page (checked 2026-10-15) cites ABC57 and says the details were not read back; may be part of Microsoft La Porte (in-laporte-microsoft-la-porte).",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "in-hendricks-radius-plainfield",
     "state": "IN",
     "county": "Hendricks County",
@@ -3838,20 +3157,6 @@
       "https://www.wrtv.com/news/local-news/plainfield-could-be-home-to-the-next-data-center"
     ],
     "why_unconfirmed": "WRTV (2026-01-06): RadiusDC wants two 100,000 sq ft edge data centers (AllPoints 18 and 19); no MW or dollar figure, so it may be under the bar.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "in-white-blue-ladder-wolcott",
-    "state": "IN",
-    "county": "White County",
-    "place": "White County",
-    "what": "Blue Ladder Development data center on 184 acres at Mid-America Commerce Park, Wolcott; rezoning challenged in court by residents Bart and Amy Snyder.",
-    "sources": [
-      "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/"
-    ],
-    "why_unconfirmed": "InkFreeNews (2026-06-26): Blue Ladder Development held an open house with county commissioners; residents Bart and Amy Snyder sued to overturn the rezoning of about 184 acres near US 24 and CR 1100 West. End user and size still unknown; one outlet.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -4054,34 +3359,6 @@
     "last_checked": "2026-10-15",
     "status": "promoted",
     "place": "Montgomery County"
-  },
-  {
-    "id": "md-harford-golf-course",
-    "state": "MD",
-    "county": "Harford County",
-    "what": "Rumored data center campus on a golf course in Harford County (April 2026); county later banned data centers.",
-    "sources": [
-      "https://marylandmatters.org/2026/08/10/counties-scramble-to-respond-to-data-centers-setting-moratoriums-a-ban/"
-    ],
-    "why_unconfirmed": "Rumor only; no developer, site or application named.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open",
-    "place": "Harford County"
-  },
-  {
-    "id": "md-baltimorecity-mag-partners",
-    "state": "MD",
-    "county": "Baltimore city",
-    "place": "Baltimore",
-    "what": "MAG Partners said (Aug 2025) it wants to develop data centers on 235 acres in Baltimore.",
-    "sources": [
-      "https://www.datacenterdynamics.com/en/news/150mw-data-center-proposed-for-baltimore-county-maryland/"
-    ],
-    "why_unconfirmed": "Seen only as a side mention in one trade article (via search summary; page blocked automated reads). Site, size and status unknown.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
   },
   {
     "id": "me-androscoggin-lewiston-ai",
@@ -5160,20 +4437,6 @@
     "status": "open"
   },
   {
-    "id": "sd-minnehaha-sioux-falls-brandon-rezoning",
-    "state": "SD",
-    "county": "Minnehaha County",
-    "place": "Minnehaha County",
-    "what": "Sioux Falls rezoned land for a data center near Brandon; petition to refer the rezoning to a public vote failed for lack of signatures.",
-    "sources": [
-      "https://www.keloland.com/keloland-com-original/how-is-south-dakota-regulating-data-centers/"
-    ],
-    "why_unconfirmed": "Seen only in a search summary; developer, size and source article not confirmed. Rechecked 2026-10-15 (KELOLAND page 403); nothing new.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "tx-milam-sbenergy-stargate",
     "state": "TX",
     "county": "Milam County",
@@ -5719,49 +4982,6 @@
     "status": "promoted"
   },
   {
-    "id": "va-culpeper-stack-rabbit-run-swift",
-    "state": "VA",
-    "county": "Culpeper County",
-    "place": "Culpeper Technology Zone",
-    "what": "Culpeper's economic development page lists STACK's Rabbit Run Technology Park (14433 Germanna Hwy) and a Swift data center in the Culpeper Tech Zone.",
-    "sources": [
-      "https://chooseculpeper.com/target/digital-infrastructure/"
-    ],
-    "why_unconfirmed": "Names only; no size or stage. Rabbit Run may be the same land as the existing va-culpeper-stack-copper-ridge record - check before adding.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-spotsylvania-hunters-ridge-south",
-    "state": "VA",
-    "county": "Spotsylvania County",
-    "place": "southern end of Cosner Drive",
-    "what": "Hunters Ridge South: rezoning for up to 2.2 million sq ft of data centers approved 5-2 by Spotsylvania supervisors (Aug 2025); new road from Massaponax Church Road to Cosner Drive proffered. An earlier Hunters Ridge project was also approved.",
-    "sources": [
-      "https://www.fredericksburgfreepress.com/?p=147729"
-    ],
-    "why_unconfirmed": "One news source; applicant/end user not named (AWS took part in the follow-up joint session). Could be part of an Amazon campus - check county case file.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-spotsylvania-other-cases",
-    "state": "VA",
-    "county": "Spotsylvania County",
-    "place": "Spotsylvania County",
-    "what": "County data center FAQ lists more cases: Powerhouse 95 (bridging water from 2028-2029), Pairmont Data Center Campus (R25-0014), Massaponax Tech Campus (R25-0004), Summit Technology Park (R25-0003). County totals (Aug 2026): 1,597 acres and about 15.5 million sq ft of approved data center land and floor area. Amazon's Orrock Tech Campus (1,078 acres, 4.5M sq ft) lies mostly in Caroline County with part in Spotsylvania.",
-    "sources": [
-      "https://www.spotsylvania.va.us/3241/Data-Center-FAQs",
-      "https://www.datacenterfrontier.com/cloud/article/33006046/amazon-plans-major-data-center-expansion-in-virginias-spotsylvania-county"
-    ],
-    "why_unconfirmed": "Official listing gives names and case numbers only; owners, sizes and stages need the case files. Orrock belongs with Caroline County's sweep.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "va-warren-rushmark-rockland-road",
     "state": "VA",
     "county": "Warren County",
@@ -5773,48 +4993,6 @@
       "https://royalexaminer.com/rushmark-properties-withdraws-data-center-zoning-text-amendment-and-conditional-use-permit-applications/"
     ],
     "why_unconfirmed": "Well sourced (three outlets) but no MW or investment figure was ever given, so we can't show it meets the 20 MW / $100M bar. Would be a cancelled site if a size turns up. Over 100 speakers, nearly all opposed, at the July hearing.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-fauquier-remington-digital-campus",
-    "state": "VA",
-    "county": "Fauquier County",
-    "place": "Fauquier County",
-    "what": "Remington Digital Campus (formerly Gigaland), revived data center application near Remington, about half of the original 2.2 million sq ft; developer says Dominion committed power.",
-    "sources": [
-      "https://pecva.org/region/fauquier/fauquier-updates-developments-to-watch-summer-2026/"
-    ],
-    "why_unconfirmed": "Rechecked 2026-10-15: PEC (July 9, 2026) says the revived plan is half the original 2.2M sq ft and was expected at the Planning Commission in July 2026; developer not named. Still needs a county record or two news sources.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-fauquier-catlett-data-center",
-    "state": "VA",
-    "county": "Fauquier County",
-    "place": "Fauquier County",
-    "what": "Proposed Catlett data center; local group Protect Catlett formed to defeat it.",
-    "sources": [
-      "https://pecva.org/region/fauquier/fauquier-updates-developments-to-watch-summer-2026/"
-    ],
-    "why_unconfirmed": "Rechecked 2026-10-15: PEC (July 2026) still lists a proposed Catlett data center opposed by Protect Catlett; a search summary of PEC's 2025 update says an earlier 60-acre, 1.4M sq ft Catlett rezoning was withdrawn. Developer, size and county case not found.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-fauquier-convergent-samx-remington",
-    "state": "VA",
-    "county": "Fauquier County",
-    "place": "Fauquier County",
-    "what": "Convergent Technology Park and SAMX data center proposals near Remington (with Gigaland, about 4 million sq ft combined per PEC 2025).",
-    "sources": [
-      "https://www.pecva.org/region/fauquier/fauquier-county-2025-updates/"
-    ],
-    "why_unconfirmed": "Rechecked 2026-10-15: no 2026 county record or news found for Convergent or SAMX; PEC summer 2026 update does not mention them.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -5954,20 +5132,6 @@
     "status": "open"
   },
   {
-    "id": "wi-kenosha-microsoft-paris",
-    "state": "WI",
-    "county": "Kenosha County",
-    "place": "Kenosha County",
-    "what": "Microsoft bought 240 acres in the town of Paris, annexed by the City of Kenosha in Dec 2024, under a May 2024 NDA; Wisconsin Watch lists a pending Kenosha data center proposal.",
-    "sources": [
-      "https://wisconsinwatch.org/2026/01/wisconsin-data-center-secrecy-deals-nda-nondisclosure-agreement/"
-    ],
-    "why_unconfirmed": "No project, size or dollar figure announced; only one outlet seen. Re-checked 2026-10-15 (pass 2): no new source found; web search was unavailable, only known pages fetched (Microsoft's Wisconsin page names only Racine County / Mount Pleasant).",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "wi-grant-cassville-unnamed",
     "state": "WI",
     "county": "Grant County",
@@ -5980,34 +5144,6 @@
       "https://wisconsinwatch.org/2026/04/wisconsin-data-center-rural-town-cassville-rejects-plan-driftless-area-zoning/"
     ],
     "why_unconfirmed": "Still open 2026-10-15 (kept so it can become a cancelled site if named): Wisconsin Watch (June 22, 2026) calls the deal 'all but dead'; the developer stopped responding after April 2026, was never named, and no parcel was disclosed. Town of Cassville banned data centers for up to two years (electors 44-0, Apr 16, 2026). Reported size: about 500 acres, $1-2B, 400-500 MW, ~50 jobs. Developer and parcel still unnamed.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "wi-rock-cambrin-town-of-beloit",
-    "state": "WI",
-    "county": "Rock County",
-    "place": "Rock County",
-    "what": "Cambrin LLC predevelopment agreement (July 2025) for a data center in the Town of Beloit; Meta reported as possible operator.",
-    "sources": [
-      "https://wisconsinwatch.org/2026/04/latest-wisconsin-data-center-news-you-might-have-missed/"
-    ],
-    "why_unconfirmed": "Described as very preliminary; no size disclosed. Re-checked 2026-10-15 (pass 2): no new source found; web search was unavailable, only known pages fetched (Microsoft's Wisconsin page names only Racine County / Mount Pleasant).",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "wi-racine-unnamed-caledonia",
-    "state": "WI",
-    "county": "Racine County",
-    "place": "Racine County",
-    "what": "Tentative land purchases for a data center in Caledonia.",
-    "sources": [
-      "https://wisconsinwatch.org/2026/04/latest-wisconsin-data-center-news-you-might-have-missed/"
-    ],
-    "why_unconfirmed": "Developer and size not named in sources seen; web search budget ran out before confirming. Re-checked 2026-10-15 (pass 2): no new source found; web search was unavailable, only known pages fetched (Microsoft's Wisconsin page names only Racine County / Mount Pleasant).",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -6052,64 +5188,6 @@
       "https://wisconsinwatch.org/2026/08/wisconsin-ai-data-center-land-big-tech-wrightstown-voters-opposition-opinion/"
     ],
     "why_unconfirmed": "One source (a guest opinion in Wisconsin Watch); no size, site or application.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "wv-logan-transgas-harless",
-    "state": "WV",
-    "county": "Logan County",
-    "what": "Second TransGas Adams Fork data center with its own gas engine plant (117 engines, more than 2,400 MW per air permit application) at Harless Industrial Park, Holden, near the Mingo-Logan county line.",
-    "sources": [
-      "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/",
-      "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
-    ],
-    "why_unconfirmed": "Only one outlet (West Virginia Watch) describes this second site; DEP air permit application not located online. County (Logan vs Mingo) to confirm.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open",
-    "place": "Logan County"
-  },
-  {
-    "id": "wv-monongalia-blockchain-power-blacksville",
-    "state": "WV",
-    "county": "Monongalia County",
-    "place": "Blacksville (former Blacksville No. 2 mine); company also runs sites at Hazelton, Tunnelton (Preston County), Ben's Run (Tyler County) and Miracle Run",
-    "what": "Blockchain Power Corp. bitcoin mining data centers at five former coal mine sites; 107 MW combined, 44 employees; Blacksville site is hydro-cooled (about 200,000 gallons of water). Monongalia County Commission approved a tax exoneration on the Blacksville No. 2 property.",
-    "sources": [
-      "https://digital-release.wboy.com/?p=2555431",
-      "https://www.yahoo.com/news/articles/data-centers-west-virginia-strip-140013860.html"
-    ],
-    "why_unconfirmed": "Crypto campuses count at any size, but: only one news report (WBOY/Nexstar via its digital-release site, Dec 2025) gives details, and the Salon piece just repeats it, so there are not two independent sources; no source maps each of the five sites to a county or gives per-site MW; company website did not resolve. Should become up to five crypto records (one per site) once a second source or county records (Monongalia tax exoneration) are read.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "wv-boone-blockware-sunpark",
-    "state": "WV",
-    "county": "Boone County",
-    "place": "SunPark (former Hobet mine), Boone and Lincoln counties",
-    "what": "Blockware Solutions planned a 150 MW bitcoin mining campus at SEVA WV's SunPark; first phase 60 MW on 20 acres, $10M initial investment, start expected Q4 2022.",
-    "sources": [
-      "https://wvpress.org/?p=395034"
-    ],
-    "why_unconfirmed": "Only the 2022 announcement (company release republished by WV Press Association); no evidence it was built or is running.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "wv-jefferson-ryan-stuart-summit-point",
-    "state": "WV",
-    "county": "Jefferson County",
-    "place": "Northwest of Summit Point (235 acres)",
-    "what": "Ryan Stuart Development (Reston, VA) bought 235 acres on 2026-04-09 for a data center project and briefed the Charles Town Utility Board (2026-04-29) on needing 100,000-130,000 gallons of water a day; no end user yet.",
-    "sources": [
-      "https://observerwv.com/data-center-project-planned-for-summit-point/"
-    ],
-    "why_unconfirmed": "One news outlet; no MW or investment figure; no county filing found.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -6578,34 +5656,6 @@
     "status": "open"
   },
   {
-    "id": "pa-allegheny-hendricks-elizabeth-township",
-    "state": "PA",
-    "county": "Allegheny County",
-    "place": "Elizabeth Township, Henderson Road ('Fiore Property', 549-acre former landfill on the Youghiogheny)",
-    "what": "Tim Hendricks (Hendricks Group Developers) plan: about 20 buildings of 150,000 sq ft (about 3M sq ft) with a gas power plant; option to buy signed June 19; no plans filed. Opposition: Protect Elizabeth Township (350 signatures), State Rep. Andrew Kuzma.",
-    "sources": [
-      "https://www.publicsource.org/data-center-elizabeth-town-hall/"
-    ],
-    "why_unconfirmed": "No filing; one source; MW not stated (tracker says 1 GW, unverified).",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "pa-carbon-dta-alliance-bowmanstown",
-    "state": "PA",
-    "county": "Carbon County",
-    "place": "Bowmanstown (55 acres near Ore and Ridge Streets) and Lower Towamensing Township (about 700 acres incl. Blue Shamrock Golf Course)",
-    "what": "DTA Alliance LLC / Murphy's Meadow LLC (DT Allen Contracting): one 375,000 sq ft building in Bowmanstown and 14 buildings (4.5M sq ft) in Lower Towamensing; about $4B total; 100 MW mentioned; curative amendments filed (Lower Towamensing Sept 1, hearing postponed).",
-    "sources": [
-      "https://www.tnonline.com/20261010/dta-plans-center-in-bowmanstown375000-square-foot-building-to-be-used-for-cooling-equipment/"
-    ],
-    "why_unconfirmed": "One source; zoning challenges pending; tracker lists two DTA entries, likely one campus split over two municipalities.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
     "id": "tx-liberty-barupon-lamp-raywood",
     "state": "TX",
     "county": "Liberty County",
@@ -6643,34 +5693,6 @@
       "https://www.kbtx.com/2025/09/12/college-station-city-council-unanimously-rejects-land-sale-ai-data-center/"
     ],
     "why_unconfirmed": "Land sale rejected, so project did not go ahead here; one source; a tracker cites 600 MW (unverified). Kept as a record of a stopped proposal.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-stafford-unnamed-kings-corridor",
-    "state": "VA",
-    "county": "Stafford County",
-    "place": "Four sites along Route 3 (Kings Highway) near the Rappahannock: Simms Farm, Forest Lane, Sisson North, Sisson South (1,500+ acres)",
-    "what": "Kings Corridor Technology Campus (applicant not named; attorney Charles Payne): projected $245M a year in revenue at build-out, $80M+ water infrastructure; staff recommended denial; Planning Commission hearing moved to Nov 18, 2026. Same story: Board approved an Accokeek Creek data center (week before Oct 13, 2026).",
-    "sources": [
-      "https://wjla.com/news/local/stafford-county-data-center-accokeek-planning-commission-staff-denial-supervisors-residents-opposition-projects-locations-public-hearing-rappahannock-kings-corridor-technology-water"
-    ],
-    "why_unconfirmed": "Applicant unknown; pending; Accokeek Creek approval needs its own check.",
-    "added": "2026-10-15",
-    "last_checked": "2026-10-15",
-    "status": "open"
-  },
-  {
-    "id": "va-chesterfield-westdulles-battery-brooke",
-    "state": "VA",
-    "county": "Chesterfield County",
-    "place": "1500 Battery Brooke Parkway, James River Industrial Center (170-acre campus, 260-acre future phase)",
-    "what": "WestDulles Properties data center campus; Board of Zoning Appeals voted 4-0 (Oct 2026) to uphold staff ruling that a conditional use permit is needed; company weighing legal options. Possibly related to lead va-chesterfield-tradeport-95 (1250 Battery Brooke Pkwy).",
-    "sources": [
-      "https://richmondbizsense.com/2026/10/13/data-center-developers-conditional-use-permit-appeal-denied-by-chesterfield-bza/"
-    ],
-    "why_unconfirmed": "Not approved; MW not stated; may overlap the Tradeport 95 lead.",
     "added": "2026-10-15",
     "last_checked": "2026-10-15",
     "status": "open"
@@ -6965,34 +5987,6 @@
     ],
     "why_unconfirmed": "14 News (2026-09-25): an attorney for AWS said Amazon is in early evaluation and has moved to an industrial site near highways; no application or site named yet. Residents mostly opposed. Rechecked 2026-10-28: no newer report naming a site or application found.",
     "added": "2026-10-15",
-    "last_checked": "2026-10-28",
-    "status": "open"
-  },
-  {
-    "id": "tx-pecos-amazon-fort-stockton",
-    "state": "TX",
-    "county": "Pecos County",
-    "place": "outside Fort Stockton",
-    "what": "Amazon filed with TDLR for three data center buildings outside Fort Stockton, each 189,060 sq ft and $300M, construction Aug-Dec 2026 (first reported by My San Antonio, per DCD). Unclear whether it is tied to Poolside's Horizon site (tx-pecos-poolside-horizon).",
-    "sources": [
-      "https://www.datacenterdynamics.com/en/news/amazon-files-to-develop-two-new-data-center-campuses-in-texas/"
-    ],
-    "why_unconfirmed": "Only DCD (search snippet; article returned 403) seen; TDLR site was down on 2026-10-28. Needs the TDLR records or a second outlet.",
-    "added": "2026-10-28",
-    "last_checked": "2026-10-28",
-    "status": "open"
-  },
-  {
-    "id": "tx-floyd-amazon-horizon-junction",
-    "state": "TX",
-    "county": "Floyd County",
-    "place": "Floydada",
-    "what": "Amazon Data Services filed with TDLR for three facilities (B, C, D) at Floydada, together called 'Horizon Junction' (per DCD).",
-    "sources": [
-      "https://www.datacenterdynamics.com/en/news/amazon-files-to-develop-two-new-data-center-campuses-in-texas/"
-    ],
-    "why_unconfirmed": "Only DCD (search snippet; article returned 403) seen; TDLR site was down on 2026-10-28.",
-    "added": "2026-10-28",
     "last_checked": "2026-10-28",
     "status": "open"
   },
@@ -8619,17 +7613,1150 @@
     "status": "open"
   },
   {
+    "id": "il-cook-300-west-adams",
+    "state": "IL",
+    "county": "Cook County",
+    "place": "Cook County",
+    "what": "Conversion of part of 300 W Adams St (Loop office landmark) to a data center; City Council committee approval reported.",
+    "sources": [
+      "https://blockclubchicago.org/2026/08/12/data-centers-are-popping-up-everywhere-in-chicago-heres-where-and-why-theyre-controversial/",
+      "https://chicago.suntimes.com/real-estate/2026/08/13/loop-data-center-gabal-landmarked-office-building"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to il-cook-gabal-300-west-adams: Chicago Sun-Times (2026-08-13) and Block Club confirm; developer says up to 50 MW.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "in-porter-agincourt-valparaiso",
+    "state": "IN",
+    "county": "Porter County",
+    "place": "Porter County",
+    "what": "Agincourt Investments data center campus in Valparaiso, reported cancelled.",
+    "sources": [
+      "https://datacenterdata.com/indiana/",
+      "https://www.lakeshorepublicmedia.org/local-news/2025-03-11/valpo-pulls-plug-on-data-center-proposal-following-public-opposition",
+      "https://www.govtech.com/products/valparaiso-ind-mayor-says-data-center-dead-after-outcry"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to in-porter-agincourt-valparaiso as cancelled: Lakeshore Public Media and GovTech (2025-03-11) confirm the 180-acre option and withdrawal.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "in-decatur-jumping-bison-greensburg",
+    "state": "IN",
+    "county": "Decatur County",
+    "place": "Decatur County",
+    "what": "Jumping Bison data center proposed at Greensburg.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/jumping-bison-data-center-greensburg-in--470f31c9-e243-45b4-8e5d-a27acf44a809",
+      "https://www.greensburgdailynews.com/news/local_news/data-center-discussed-at-greensburg-city-council-meeting/article_61b5240d-22cb-4d0b-b177-80664b852fd2.html",
+      "https://www.datacenterdynamics.com/en/news/locals-launch-petition-opposing-proposed-550-acre-data-center-campus-in-decatur-county-indiana/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to in-decatur-jumping-bison-greensburg: Greensburg Daily News (2026-01-15) and DCD confirm council abatement on 340 acres.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "in-laporte-thomas-rose-park",
+    "state": "IN",
+    "county": "LaPorte County",
+    "place": "LaPorte County",
+    "what": "Data center at Thomas Rose Industrial Park (Laporte 1 LLC).",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/thomas-rose-industrial-park-data-center-laporte-1-llc-in--14234fb4-c4b4-4714-a0d4-42b0fcec07ba",
+      "https://www.abc57.com/news/height-variance-approved-for-planned-la-porte-data-center",
+      "https://www.lpheralddispatch.com/news/local/new-data-center-planned-for-la-porte/article_93723e8b-01e0-5df5-af3f-8c4c8ed9b0f1.html"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to in-laporte-la-porte-one-thomas-rose: ABC57 and Herald-Dispatch (Jan 2026) confirm BZA variance for five buildings on 110 acres; separate from Microsoft La Porte.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "in-white-blue-ladder-wolcott",
+    "state": "IN",
+    "county": "White County",
+    "place": "White County",
+    "what": "Blue Ladder Development data center on 184 acres at Mid-America Commerce Park, Wolcott; rezoning challenged in court by residents Bart and Amy Snyder.",
+    "sources": [
+      "https://www.inkfreenews.com/2026/06/26/white-county-data-center-plans-move-forward-with-community-open-house/",
+      "https://www.insideindianabusiness.com/?p=189990"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to in-white-blue-ladder-wolcott: Inside INdiana Business/IBJ (2025-08-13) and InkFreeNews/Journal & Courier (2026-06-26).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "wi-kenosha-microsoft-paris",
+    "state": "WI",
+    "county": "Kenosha County",
+    "place": "Kenosha County",
+    "what": "Microsoft bought 240 acres in the town of Paris, annexed by the City of Kenosha in Dec 2024, under a May 2024 NDA; Wisconsin Watch lists a pending Kenosha data center proposal.",
+    "sources": [
+      "https://wisconsinwatch.org/2026/01/wisconsin-data-center-secrecy-deals-nda-nondisclosure-agreement/",
+      "https://fox6now.com/news/microsoft-buys-240-acres-kenosha-expanding-wisconsin-footprint",
+      "https://www.wpr.org/news/kenosha-area-residents-data-center-moratorium-pause-microsoft-development"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to wi-kenosha-microsoft-kenosha: FOX6 (2025-01-27, state and city announcement) and WPR (2026-08-27, Microsoft says land bought for datacenter development).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "wi-rock-cambrin-town-of-beloit",
+    "state": "WI",
+    "county": "Rock County",
+    "place": "Rock County",
+    "what": "Cambrin LLC predevelopment agreement (July 2025) for a data center in the Town of Beloit; Meta reported as possible operator.",
+    "sources": [
+      "https://wisconsinwatch.org/2026/04/latest-wisconsin-data-center-news-you-might-have-missed/",
+      "https://www.wpr.org/news/town-of-beloit-pre-development-agreement-develop-data-center",
+      "https://datacenterdynamics.com/en/news/real-estate-developer-panattoni-takes-over-meta-backed-data-center-proposal-in-southern-wisconsin/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to wi-rock-panattoni-project-cornmaze: town's pre-development agreement (WPR 2026-03-05); Panattoni took over (DCD, May 2026).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "wi-racine-unnamed-caledonia",
+    "state": "WI",
+    "county": "Racine County",
+    "place": "Racine County",
+    "what": "Tentative land purchases for a data center in Caledonia.",
+    "sources": [
+      "https://wisconsinwatch.org/2026/04/latest-wisconsin-data-center-news-you-might-have-missed/",
+      "https://www.wpr.org/news/microsoft-proposes-data-center-development-in-caledonia",
+      "https://www.datacenterdynamics.com/en/news/microsoft-cancels-plans-for-data-center-caledonia-wisconsin/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to wi-racine-microsoft-caledonia (cancelled): the Caledonia land deal was Microsoft's Project Nova, 244 acres, withdrawn Oct 2025 (WPR 2025-09-24, DCD 2025-10-10).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "il-cook-illinois-medical-district",
+    "state": "IL",
+    "county": "Cook County",
+    "place": "Cook County",
+    "what": "City-backed data center to serve hospitals and research institutions in the Illinois Medical District (Near West Side).",
+    "sources": [
+      "https://abc7chicago.com/post/mayor-brandon-johnson-sign-executive-order-regulating-data-centers-chicago/19662414/",
+      "https://rejournals.com/metro-edge-reveals-team-for-257-million-data-center-at-imd/"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: duplicate. The Illinois Medical District data center is Metro Edge's IMD1 at 1951 W. Hastings St., already recorded as il-cook-h5-chicago (H5 Chicago at the same address). ABC7 names no other IMD project.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "il-will-lockport-star-district",
+    "state": "IL",
+    "county": "Will County",
+    "place": "Will County",
+    "what": "Lockport officials studying city-owned land at the former Chevron site (Star Innovation District) for a data center.",
+    "sources": [
+      "https://www.shawlocal.com/news/2026/06/06/illinois-data-center-fight-escalates-as-state-regulation-fails-and-communities-push-back/",
+      "https://www.shawlocal.com/the-herald-news/2026/05/28/lockport-cancels-future-data-center-discussions-in-light-of-resident-pushback/"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: Lockport cancelled all data center discussion for the Star Innovation District after resident pushback (Shaw Local / Herald-News, 2026-05-28). No developer or application ever existed.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "in-vanderburgh-sitco-evansville",
+    "state": "IN",
+    "county": "Vanderburgh County",
+    "place": "Vanderburgh County",
+    "what": "Sitco data center (Watch Communications) in Evansville, 37.5 MW per tracker.",
+    "sources": [
+      "https://dcmap.us/states/indiana/",
+      "https://www.businesswire.com/news/home/20200107005740/en/Watch-Communications-Acquires-Sit-CO-Indiana-Based-Internet-Service"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: small. Sitco is a regional ISP's colocation room at 4631 O'Hara Drive, bought by Watch Communications in 2020 (Business Wire). Only trackers give 37.5 MW; no sign it is a large facility.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "in-starke-hyperscale",
+    "state": "IN",
+    "county": "Starke County",
+    "place": "Starke County",
+    "what": "Starke County adopted a 12-month moratorium on hyperscale data centers, implying a pending proposal.",
+    "sources": [
+      "https://isadatacentercoming.com/projects?state=IN",
+      "https://www.wndu.com/2025/12/05/starke-county-planning-commission-approves-one-year-data-center-moratorium",
+      "https://starke.in.gov/dlp_document/ordinance-2025-37-hyperscale-data-center-moratorium/"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: no project. Starke County's 12-month hyperscale moratorium (Ordinance 2025-37, Dec 2025) was preemptive; WNDU and county documents name no developer or proposal. Moratorium belongs in state local_rules, not as a site.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "il-tazewell-delavan-caterpillar",
+    "state": "IL",
+    "county": "Tazewell County",
+    "place": "Tazewell County",
+    "what": "Proposed data center at the former Caterpillar site in Delavan.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/delavan-data-center-proposed-former-caterpillar-site-il--83f0d56a-f4dc-44af-bdb1-4966618ece5a",
+      "https://www.25newsnow.com/2026/05/10/another-tazewell-county-city-considers-data-center-boost-economic-development/"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: 25 News Now (2026-05-10) says Delavan is only considering annexing the ~100-acre former Caterpillar site (1980 Caterpillar Road) to market it; no developer has shown interest and aldermen are split.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-cook-robbins-resource-recovery",
+    "state": "IL",
+    "county": "Cook County",
+    "place": "Cook County",
+    "what": "Data center proposed at the former Robbins Resource Recovery Center incinerator site, Robbins.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/robbins-resource-recovery-center-former-incinerator-site-il--5979e02f-05b5-45ad-bffa-851360fc7924",
+      "https://www.datacenterdynamics.com/en/news/closed-incinerator-near-chicago-eyed-for-potential-data-center-development/",
+      "https://www.nbcchicago.com/news/local/mayor-of-suburban-robbins-keeps-an-open-mind-to-data-center/3952183/?amp=1"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: owner Paul Duggan is marketing the 16-acre former incinerator ($25-30M asking per listings) and reports at least five interested parties; Mayor Darren Bryant is open to it. No buyer, developer or filing named (DCD, NBC Chicago).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-cook-1547-midway",
+    "state": "IL",
+    "county": "Cook County",
+    "place": "Cook County",
+    "what": "1547 Chicago Midway Technology Center, listed as under construction.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/1547-chicago-midway-technology-center-il--7b8aeda7-7d18-4bcb-b812-ff299b13a7dc",
+      "https://1547realty.com/datacenters/chicago-il/",
+      "https://datacenterdynamics.com/en/news/25mw-warehouse-site-previously-earmarked-for-data-center-conversion-up-for-sale-in-chicago"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: tracker's 'under construction' looks wrong. 1547's own page lists the Midway Technology Center (40 E. Garfield Blvd., 230,000 sq ft, 24-26 MW ComEd commitment) as 'Sold' and still planned; DCD reports JLL marketing the vacant warehouse as a 25 MW opportunity. Never built; current owner and plans unknown. Could become a cancelled/paused site if a dated record of the sale turns up.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-jackson-grand-tower-plant",
+    "state": "IL",
+    "county": "Jackson County",
+    "place": "Jackson County",
+    "what": "Owners of the former Grand Tower power plant site (about 300 acres) want to market it for industrial use possibly including data centers.",
+    "sources": [
+      "https://www.kfvs12.com/2026/05/19/community-discusses-potential-data-center-coming-grand-tower-power-plant-site/"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: former Grand Tower plant (1820 Power Plant Road) reportedly bought March 2025 by Perdomo Worldwide to market for industrial use including data centers; KFVS (2026-05-19) covers only community discussion. No developer, end user or filing.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-putnam-sangha-hennepin",
+    "state": "IL",
+    "county": "Putnam County",
+    "place": "Putnam County",
+    "what": "Sangha Systems crypto mining/data center at 82 River North, Hennepin, about 82 MW per tracker.",
+    "sources": [
+      "https://pantagraph.com/business/from-bitcoins-to-atms-illinois-is-positioning-itself-as-a-center-for-the-cryptocurrency-industry/article_3415fc2f-2e64-578e-b660-d07b9fa45269.html",
+      "https://www.datacenterdynamics.com/en/news/sangha-starts-construction-on-199mw-bitcoin-site-in-texas/"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: Sangha Systems (now Sangha Renewables) planned an 82 MW crypto mine at 82 River North, Hennepin (Pantagraph; Renewable Energy World on a solar LOI). DCD now calls it 'a planned 82MW cryptocurrency mine' the company was linked to under its old name; GEM wiki says it ran from fall 2019. Whether it ever ran is unresolved; try Ameren/ComEd or Putnam County records.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-kankakee-constellation-essex",
+    "state": "IL",
+    "county": "Kankakee County",
+    "place": "Kankakee County",
+    "what": "Constellation Energy data center proposal near Essex (near Braidwood nuclear plant area).",
+    "sources": [
+      "https://www.fox32chicago.com/news/essex-data-centers-illinois",
+      "https://hoodline.com/2026/07/quiet-farm-town-freaks-out-as-constellation-snaps-up-half-of-essex/"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: Constellation filed an annexation petition with Essex in late Nov 2025 and has spent about $47.5M on 14 land deals (~700 acres) near Braidwood; the village set data center development standards, but Constellation still names no customer or project. No coverage after July 2026 found.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "il-kendall-savion-plano",
+    "state": "IL",
+    "county": "Kendall County",
+    "place": "Kendall County",
+    "what": "Savion (developer of 250 MW Plano Skies solar) proposed a seven-building data center campus off Rock Creek Road north of Plano; no filing yet.",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/savion-proposes-data-center-campus-in-plano-illinois/",
+      "https://www.wspynews.com/news/local/proposed-plano-solar-project-expands-to-six-building-data-center-aldermen-lacked-details-before-meeting/article_8a61856e-a89d-4331-8251-d42ded175ecc.html"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: a tracker (Baxtel) says Savion dropped the data center from the Plano Skies application in Feb 2026 and the city confirmed the application has no data center. Not confirmed from a city record or news; likely drop once confirmed.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-warrick-project-zora",
+    "state": "IN",
+    "county": "Warrick County",
+    "place": "Warrick County",
+    "what": "Project Zora: unnamed developer studying about 1,200 acres of reclaimed mine land in northern Warrick County; county weighed a 180-day deferral ordinance.",
+    "sources": [
+      "https://www.14news.com/2026/08/11/warrick-county-residents-push-back-potential-data-center-area-planning-meeting/",
+      "https://news.wnin.org/2026-08-12/warrick-county-commission-is-first-to-pause-data-centers-with-local-ordinance"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: county statement (WNIN 2026-08-12) says the unnamed Project Zora team controls ~1,200 acres of mostly reclaimed mine land, would develop ~300, claims an end user it will name by year end, and will not apply before Jan 2027. Countywide 180-day moratorium passed 2026-08-11. Developer, end user and size still unnamed.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-elkhart-takanock-goshen",
+    "state": "IN",
+    "county": "Elkhart County",
+    "place": "Elkhart County",
+    "what": "Takanock data center near Goshen listed at 1,500 MW by a tracker.",
+    "sources": [
+      "https://dcmap.us/states/indiana/"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: only trackers (Baxtel 'planning', interconnection.fyi 250+ MW, Cleanview 1,500 MW). Takanock is a Traverse City, MI site developer that sells sites to operators. No county plan commission item or news found tying it to a Goshen parcel.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-gibson-600mw",
+    "state": "IN",
+    "county": "Gibson County",
+    "place": "Gibson County",
+    "what": "600 MW data center proposal in the Gibson/Posey County area per tracker.",
+    "sources": [
+      "https://dcmap.us/states/indiana/",
+      "https://www.pdclarion.com/star_times/news/burns-no-talk-of-proposed-data-center-here/article_4b36b362-ec67-5156-91ee-2f77596113b4.html"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: only Cleanview lists a 600 MW Gibson County data center; no developer, parcel or filing found. A Princeton Daily Clarion piece said commissioners had heard of no proposal (date unclear).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-howard-kokomo-industrial-park",
+    "state": "IN",
+    "county": "Howard County",
+    "place": "Howard County",
+    "what": "746-acre Kokomo industrial annexation speculated as an AI data center site.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/kokomo-industrial-park-746-acre-annexation-speculated-ai-data-center-site-in--491d731f-4f62-464e-9a89-4a8411b07653",
+      "https://www.cnhinews.com/indiana/news/article_a15b7f63-df5b-576c-b10a-38ac87056d09.html"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: city officials said there was no data center plan for the 746-acre voluntary annexation (broker Paul Wyman). Separately, Digital Realty proposes a ~1 GW, 476-acre campus at Kokomo's Industrial Park North (DCD 2026-10-16; new lead in-howard-digital-realty-kokomo). No source says the two are the same land.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-clay-blue-power-brazil",
+    "state": "IN",
+    "county": "Clay County",
+    "place": "Clay County",
+    "what": "Blue Power LLC data center proposed near Brazil.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/blue-power-data-center-blue-power-llc-brazil-in--7302780e-01c9-42b3-9611-c5a9a8bcf2d2",
+      "https://www.wthitv.com/2026/06/19/clay-county-caught-off-guard-by-private-power-plant-construction/",
+      "https://library.claycountyin.gov/home/CommissionerAnnouncementPage.html"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: Blue Power LLC (formerly Claybridge Energy, CEO Terry O'Malley) holds a 2025 IDEM air permit for a power plant on 27.62 acres off E. CR 1350 North; the application says it would feed a nearby data center. County commissioners (2026-06-12) say no one has proposed a data center to them. Data center owner and size unknown.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-porter-aws-portage",
+    "state": "IN",
+    "county": "Porter County",
+    "place": "Porter County",
+    "what": "AWS data center at AmeriPlex at the Port, Portage, listed as operating.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/aws-portage-data-center-ameriplex-at-the-port-in--a5fdd429-ed8b-4a91-8e5e-efd6e4fbbfa1",
+      "https://www.insideindianabusiness.com/articles/amazon-building-87m-data-center-in-portage",
+      "https://datacenterdynamics.com/en/news/aws-granted-tax-abatement-for-data-centers-in-portage-indiana"
+    ],
+    "why_unconfirmed": "Re-checked 2026-10-30: Amazon's AmeriPlex at the Port building is an $87M project ($35M building + $52M equipment abatements by Portage council), below the $100M bar with no MW published, and build status unclear (sources conflict). Keep until a size or opening date is found; otherwise tag small.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "in-howard-digital-realty-kokomo",
+    "state": "IN",
+    "county": "Howard County",
+    "place": "Kokomo",
+    "what": "Digital Realty proposes three single-story data centers (~3M sq ft, ~1 GW IT) on 476 acres in Kokomo's Industrial Park North near US 31 and CR 400 North, build-out by 2033; city says closed-loop cooling and no tax abatements.",
+    "why_unconfirmed": "One trade source read (DCD 2026-10-16), which says the city announced it earlier in October 2026; the city announcement itself was not found on cityofkokomo.org. Needs the city release or a Kokomo Tribune story to promote.",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/digital-realty-eyes-gigawatt-scale-data-center-site-outside-indianapolis-indiana/"
+    ],
+    "added": "2026-10-30",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "pa-perry-mrp-watts",
+    "state": "PA",
+    "county": "Perry County",
+    "place": "Perry County",
+    "what": "MRP Industrial data center proposal in Watts Township; trackers cite a 288-acre former Susquehanna Crossings warehouse site with ten 138,000 sq ft buildings. Residents (125+) packed a township meeting April 1, 2026.",
+    "sources": [
+      "https://www.witf.org/2026/04/02/perry-co-residents-get-delay-in-watts-township-data-center-ordinance/",
+      "https://wattstownship.org/?p=611",
+      "https://www.datacenterdynamics.com/en/news/developer-may-build-data-center-instead-of-warehouse-in-perry-county-pennsylvania/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site pa-perry-mrp-watts: Watts Township Zoning Hearing Board notice (2026-06-11) names applicant MRPI Amity Hall, LLC/Susquehanna Crossing; DCD (2026-05-06) gives ten 138,000 sq ft buildings on 288 acres from the site plan.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "pa-allegheny-hendricks-elizabeth-township",
+    "state": "PA",
+    "county": "Allegheny County",
+    "place": "Elizabeth Township, Henderson Road ('Fiore Property', 549-acre former landfill on the Youghiogheny)",
+    "what": "Tim Hendricks (Hendricks Group Developers) plan: about 20 buildings of 150,000 sq ft (about 3M sq ft) with a gas power plant; option to buy signed June 19; no plans filed. Opposition: Protect Elizabeth Township (350 signatures), State Rep. Andrew Kuzma.",
+    "sources": [
+      "https://www.publicsource.org/data-center-elizabeth-town-hall/",
+      "https://www.wpxi.com/news/local/elizabeth-township-neighbors-learn-more-about-possible-data-center-during-town-hall-meeting/2VNF6WZKYVGOLE67NLIVS55K2E/",
+      "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site pa-allegheny-hendricks-elizabeth: two independent outlets (PublicSource 2026-10-13 and WPXI 2026-10-14) report the developer's town hall on the Henderson Road campus; PublicSource cites Hendricks' emails and county property records (option signed June 19, 2026).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "pa-lackawanna-mudiita-ransom",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "place": "Lackawanna County",
+    "what": "Mudiita Infra (Mudiita Land Venture) bought 530 acres south of Ransom Road and west of S. Keyser Avenue, Ransom Township (deed July 20, 2026); company website describes a 930-acre, 750 MW phased campus with battery storage and solar.",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/developer-eyes-930-acre-data-center-in-ransom-township-pennsylvania/",
+      "https://www.wvia.org/news/local/2026-07-27/future-of-ransom-twp-property-uncertain-as-carbon-county-developer-says-no-plans-for-data-center-campus"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: rumor never confirmed. WVIA (2026-07-27): Sinha Shatrughan, the White Haven developer on Mudiita Land Venture's incorporation papers, says there are no plans for the 500+ acres bought July 14, 2026 ('I didn't want to go ahead with any sort of data center there right now'); Mudiita websites shut down; no township application. Re-open if a filing appears (part of the land also falls in the Old Forge Pumped Storage FERC proposal).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "pa-lackawanna-scrantonmaterials-ransom",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "place": "Lackawanna County",
+    "what": "Scranton Materials LLC six-building data center campus (each about 214 x 732 ft, 120 ft tall) at a quarry at 819 Newton Road, Ransom Township; supervisors denied zoning overlay January 2026, appealed to Common Pleas court.",
+    "sources": [
+      "https://www.wvia.org/news/local/2026-04-10/proposed-newton-data-center-campus-is-10th-planned-for-lackawanna-county",
+      "https://www.wvia.org/news/local/2026-07-27/future-of-ransom-twp-property-uncertain-as-carbon-county-developer-says-no-plans-for-data-center-campus"
+    ],
+    "why_unconfirmed": "Still one outlet only (WVIA 2026-04-10 and 2026-07-27): Meshoppen-based Scranton Materials LLC applied Nov. 25, 2025 for a data center zoning overlay on its 251-acre quarry at 819 Newton Road; supervisors denied it after January 2026 hearings; appeal in Lackawanna County Common Pleas (Judge Margaret Bisignani Moyle ruled in June 2026 that resident Susan Magnotta has standing). Need the court docket, township minutes or a second outlet (Times-Tribune). If confirmed, record as stage 'blocked'.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "pa-carbon-dta-alliance-bowmanstown",
+    "state": "PA",
+    "county": "Carbon County",
+    "place": "Bowmanstown (55 acres near Ore and Ridge Streets) and Lower Towamensing Township (about 700 acres incl. Blue Shamrock Golf Course)",
+    "what": "DTA Alliance LLC / Murphy's Meadow LLC (DT Allen Contracting): one 375,000 sq ft building in Bowmanstown and 14 buildings (4.5M sq ft) in Lower Towamensing; about $4B total; 100 MW mentioned; curative amendments filed (Lower Towamensing Sept 1, hearing postponed).",
+    "sources": [
+      "https://www.tnonline.com/20261010/dta-plans-center-in-bowmanstown375000-square-foot-building-to-be-used-for-cooling-equipment/"
+    ],
+    "why_unconfirmed": "Only one outlet (Times News, tnonline.com, 2026-10-10 and earlier Sept. story) though it quotes the filings: DTA Alliance LLC / Murphy's Meadow LLC (DT Allen Contracting) curative amendments in Lower Towamensing (filed Sept. 1, 2026; 14 buildings, 4.5M sq ft on 700+ acres incl. Blue Shamrock Golf Course, 415 Golf Road; 100 MW; about $4B; build-out 2030) and Bowmanstown (55 acres, 375,000 sq ft). Lower Towamensing hearing moved from Oct. 27 to mid-December 2026 at applicant's request. Next: township hearing notice (legal ad) or a second outlet (Morning Call, WFMZ). One campus across two municipalities.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "mn-dakota-oppidan-apple-valley",
+    "state": "MN",
+    "county": "Dakota County",
+    "place": "Dakota County",
+    "what": "Oppidan Apple Valley Technology Park, 134 acres at 15255 Johnny Cake Ridge Rd, ~1.05M sq ft, ~$735M; reported rejected.",
+    "sources": [
+      "https://finance-commerce.com/2025/02/apple-valley-data-center-tech-park/",
+      "https://www.datacenterdynamics.com/en/news/oppidan-data-center-outside-minneapolis-rejected/",
+      "https://hometownsource.com/sun_thisweek/community/apple_valley/apple-valley-city-council-denies-land-use-change/article_d4a951aa-8087-4c8f-8df6-09f6b2db2432.html"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30: Sun Thisweek (2026-01-26) and DCD (2026-03-30) confirm the proposal and its denial.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "ks-wyandotte-powertransitions-yardbird",
+    "state": "KS",
+    "county": "Wyandotte County",
+    "place": "Wyandotte County",
+    "what": "Project Yardbird: PowerTransitions (Houston) holds a May 2025 option ($13.6M) on the decommissioned Quindaro Power Station for a ~200 MW data center; in due diligence.",
+    "sources": [
+      "https://thebeaconnews.org/stories/2026/01/28/data-center-utility-bill-bpu/",
+      "https://www.power-transitions.com/powertransitions-announces-plans-to-develop-2-4-billion-200-mw-data-center-campus-on-former-fossil-fuel-plant-site-in-kansas-city-kansas/",
+      "https://www.kcur.org/housing-development-section/2025-07-06/data-center-boom-kansas-city-power-plant"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30: PowerTransitions press release (2025-07-17) plus KCUR and Beacon coverage.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "sd-minnehaha-sioux-falls-brandon-rezoning",
+    "state": "SD",
+    "county": "Minnehaha County",
+    "place": "Minnehaha County",
+    "what": "Sioux Falls rezoned land for a data center near Brandon; petition to refer the rezoning to a public vote failed for lack of signatures.",
+    "sources": [
+      "https://www.keloland.com/keloland-com-original/how-is-south-dakota-regulating-data-centers/",
+      "https://www.siouxfallslive.com/news/sioux-falls/sioux-falls-group-wants-citywide-vote-on-data-center-rezone",
+      "https://thedakotascout.com/p/data-center-concerns-cloud-sioux-falls-lincoln-county-meeting",
+      "https://dakotafreepress.com/2026/01/10/sioux-falls-petitioners-seek-referendum-on-rezoning-for-data-center/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30: Sioux Falls Live (2026-01-09) and Dakota Scout (2026-10-28) confirm Gemini rezoning for a hyperscale data center.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "ks-labette-hyperdatagrid-parsons",
+    "state": "KS",
+    "county": "Labette County",
+    "place": "Labette County",
+    "what": "HyperDataGrid 20 MW data center: City of Parsons approved a purchase option for about 20 acres in Tolen Creek Industrial Park.",
+    "sources": [
+      "https://morethanjustparks.com/data-center-tracker/state/kansas",
+      "https://www.datacenterdynamics.com/en/news/20mw-data-center-eyed-in-parsons-kansas/",
+      "https://www.parsonschamber.org/quick_posts/30993/",
+      "https://www.koamnewsnow.com/news/technology/parsons-residents-urged-to-attend-meeting-on-proposed-micro-data-center/article_4fadc4cf-0ef0-48ed-a56f-f078e7f13123.html"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30: city notice via Parsons Chamber (2026-06-26), KOAM and DCD (2026-07-09) confirm the purchase option vote.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "mn-wright-scannell-monticello",
+    "state": "MN",
+    "county": "Wright County",
+    "place": "Wright County",
+    "what": "Scannell Technology Park, Monticello: concept-stage data center park between Otter Creek Crossing and 90th St NW (tracker: 150 MW).",
+    "sources": [
+      "https://www.monticellomn.gov/728/Data-Centers",
+      "https://www.monticellomn.gov/754/Scannell-Technology-Park",
+      "https://hometownsource.com/monticello_times/two-data-center-proposals-on-the-table-in-monticello/article_502daa86-6ea3-4728-a1f5-88ac70cbc7f7.html",
+      "https://hometownsource.com/monticello_times/land-near-bertram-could-be-reguided-as-council-weighs-data-center/article_250d3e14-daea-4c72-9eca-c7128a74c867.html"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30: City of Monticello project page plus two Monticello Times articles.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "tx-pecos-amazon-fort-stockton",
+    "state": "TX",
+    "county": "Pecos County",
+    "place": "outside Fort Stockton",
+    "what": "Amazon filed with TDLR for three data center buildings outside Fort Stockton, each 189,060 sq ft and $300M, construction Aug-Dec 2026 (first reported by My San Antonio, per DCD). Unclear whether it is tied to Poolside's Horizon site (tx-pecos-poolside-horizon).",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/amazon-files-to-develop-two-new-data-center-campuses-in-texas/",
+      "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site tx-pecos-amazon-fort-stockton: TDLR TABS registrations TABS2026026954/26955/26959 name owner Amazon Data Services, Inc. at 6000 TX-18, Fort Stockton, Pecos County.",
+    "added": "2026-10-28",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "tx-floyd-amazon-horizon-junction",
+    "state": "TX",
+    "county": "Floyd County",
+    "place": "Floydada",
+    "what": "Amazon Data Services filed with TDLR for three facilities (B, C, D) at Floydada, together called 'Horizon Junction' (per DCD).",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/amazon-files-to-develop-two-new-data-center-campuses-in-texas/",
+      "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026027103",
+      "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026025594"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site tx-floyd-amazon-horizon-junction: TDLR TABS registrations (Buildings A-D, L, M, N) name owner Amazon Data Services, Inc. on County Road 241, Floydada, Floyd County.",
+    "added": "2026-10-28",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-hanover-iron-horse",
+    "state": "VA",
+    "place": "Hanover County",
+    "county": "Hanover County",
+    "what": "Iron Horse data center campus on about 78 acres, East Patrick Henry Road; planning commission recommended approval 5-2 in Aug 2026 despite opposition.",
+    "sources": [
+      "https://www.12onyourside.com/2026/08/21/iron-horse-data-center-proposal-gets-planning-commissions-backing-despite-public-opposition/",
+      "https://richmondbizsense.com/2026/05/14/latest-iron-horse-data-center-proposal-teed-up-for-hanover-planning-commission-review/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-hanover-westdulles-iron-horse: developer is WestDulles Properties (BizSense 2026-05-14); also WWBT and BizSense coverage.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-chesterfield-tradeport-95",
+    "state": "VA",
+    "place": "Chesterfield County",
+    "county": "Chesterfield County",
+    "what": "Tradeport 95 data center, 1250 Battery Brooke Parkway, needs CUP (not approved).",
+    "sources": [
+      "https://www.chesterfield.gov/datacenters",
+      "https://richmondbizsense.com/2024/02/08/code-named-project-gale-would-add-2-4m-square-foot-warehouse-development-near-chester/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-chesterfield-westdulles-tradeport-95: TradePort 95 is WestDulles Properties' Battery Brooke Parkway project (BizSense 2024-02-08); merged with the WestDulles lead.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-chesterfield-westdulles-battery-brooke",
+    "state": "VA",
+    "county": "Chesterfield County",
+    "place": "1500 Battery Brooke Parkway, James River Industrial Center (170-acre campus, 260-acre future phase)",
+    "what": "WestDulles Properties data center campus; Board of Zoning Appeals voted 4-0 (Oct 2026) to uphold staff ruling that a conditional use permit is needed; company weighing legal options. Possibly related to lead va-chesterfield-tradeport-95 (1250 Battery Brooke Pkwy).",
+    "sources": [
+      "https://richmondbizsense.com/2026/10/13/data-center-developers-conditional-use-permit-appeal-denied-by-chesterfield-bza/",
+      "https://www.chesterfield.gov/datacenters"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-chesterfield-westdulles-tradeport-95: official county listing (Tradeport 95) plus BizSense; same campus as lead va-chesterfield-tradeport-95.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-king-george-dahlgren-west",
+    "state": "VA",
+    "place": "King George County",
+    "county": "King George County",
+    "what": "Dahlgren West: Potomac Development Group plan for about 9M sq ft in 10-15 air-cooled buildings on about 500 acres off U.S. 301 west of NSF Dahlgren (Veazey land); rezoning to be filed spring 2024. Virginia Business (Aug 2026) separately reports an approved, not-yet-built 485-acre, 10-building King George project by Oasis Digital Properties - possibly the same project.",
+    "sources": [
+      "https://www.fredericksburgfreepress.com/2024/04/17/open-house-wednesday-to-discuss-new-king-george-data-center-project/",
+      "https://virginiabusiness.com/stretching-out/",
+      "https://www.datacenterdynamics.com/en/news/oasis-digital-properties-gets-greenlight-for-12gw-data-center-in-king-george-county-virginia/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-king-george-oasis-dahlgren-west: Oasis Digital Properties' approved 485-acre Dahlgren West (Virginia Business 2026-08-30; DCD 2025-08-25) is the same Route 301 site first pitched by Potomac Development Group.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-charles-city-diode-roxbury",
+    "state": "VA",
+    "place": "Charles City County",
+    "county": "Charles City County",
+    "what": "Diode Ventures (Black & Veatch) data center campus at Roxbury Technology Park, about 515 acres; applications withdrawn Aug 18, 2025.",
+    "sources": [
+      "https://virginiabusiness.com/data-center-campus-planned-for-charles-city-county/",
+      "https://virginiabusiness.com/developer-pulls-out-of-massive-charles-city-county-data-center/",
+      "https://richmondbizsense.com/2025/08/22/developer-nixes-plans-for-500-acre-data-center-project-in-charles-city-county/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-charles-city-diode-roxbury: second and third outlets (Richmond BizSense, WTVR) confirm the Aug 2025 withdrawal; stage cancelled.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-surry-gep-energy-park",
+    "state": "VA",
+    "place": "Surry County",
+    "county": "Surry County",
+    "what": "Green Energy Partners data center park and hydrogen/SMR 'Surry Green Energy Center' on 641 acres next to Surry Nuclear Power Station, announced April 2023.",
+    "sources": [
+      "https://virginiabusiness.com/data-center-park-headed-for-surry-county/",
+      "https://www.world-nuclear-news.org/Articles/IP3,-GEP-team-up-for-Surry-Green-Energy-Center"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-surry-gep-green-energy-center: World Nuclear News (2023-08-15) is a second outlet; no later status found.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-henrico-wagner-darbytown",
+    "state": "VA",
+    "place": "Henrico County",
+    "county": "Henrico County",
+    "what": "Wagner Urban Logistics (Centra) proposal for eight data centers of about 231,603 sq ft each on 195 acres at 2248 Darbytown Road; PUP withdrawn after planning commission recommended denial, vested-rights claim denied Dec 2025; site now planned as an industrial park.",
+    "sources": [
+      "https://virginiabusiness.com/developer-proposes-henrico-industrial-park-after-resistance-to-data-centers/",
+      "https://www.henricocitizen.com/developer-withdraws-controversial-data-center-proposal-for-darbytown-road-site-in-varina/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-henrico-wagner-darbytown: Henrico Citizen and WTVR confirm; stage cancelled.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-wise-innovation-hub-lonesome-pine",
+    "state": "VA",
+    "place": "Wise County",
+    "county": "Wise County",
+    "what": "Wise Innovation Hub Venture (tied to Oasis Digital Properties) 600 MW goal campus on 300 acres next to Lonesome Pine Airport with Red Post Energy hydrogen/gas power; feasibility study under way.",
+    "sources": [
+      "https://virginiabusiness.com/wise-data-center-developers-explore-hydrogen-power/",
+      "https://cardinalnews.org/2026/02/25/data-center-complex-with-gas-power-plant-planned-for-wise-county/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-wise-oasis-wise-innovation-hub: Cardinal News (2026-02-25) and WVTF confirm.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-roanoke-county-clearview-wood-haven",
+    "state": "VA",
+    "place": "Roanoke County",
+    "county": "Roanoke County",
+    "what": "Clearview Dynamics agreement (Sept 14, 2026) to buy 94 acres at Wood Haven Technology Park for a potential data center; due diligence through March 2027.",
+    "sources": [
+      "https://virginiabusiness.com/developer-considering-data-center-has-agreement-to-buy-roanoke-county-site/",
+      "https://cardinalnews.org/2026/10/16/google-confirmed-as-parent-company-for-a-data-center-project-in-roanoke-county/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-roanoke-county-google-wood-haven: the regional industrial authority and a Google spokesperson confirmed Clearview Dynamics is Google (2026-10-16).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-shenandoah-takanock-strasburg",
+    "state": "VA",
+    "place": "Shenandoah County",
+    "county": "Shenandoah County",
+    "what": "Takanock data center proposal on 80+ acres at North Shenandoah Industrial & Business Park, Strasburg, under town review.",
+    "sources": [
+      "https://virginiabusiness.com/valley-communities-prepare-for-data-centers/",
+      "https://www.wmra.org/2026-06-16/strasburg-residents-question-large-scale-data-center-plans"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-shenandoah-takanock-tallmadge: WMRA and WHSV confirm Project Tallmadge (2M sq ft, 87 acres).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "va-virginia-beach-globalinx",
+    "state": "VA",
+    "place": "Virginia Beach city",
+    "county": "Virginia Beach city",
+    "what": "Globalinx subsea cable landing and colocation campus, Corporate Landing Business Park: existing station (since 2018), $34.5M phase 2, and a 9-acre phase 3 ($65M, 25 MW, 85,000 sq ft) approved for sale Aug 2026.",
+    "sources": [
+      "https://virginiabusiness.com/globalinx-to-purchase-virginia-beach-land-for-colocation-data-center/",
+      "https://virginiabusiness.com/virginia-beach-digital-port-expansion/",
+      "https://www.datacenterdynamics.com/en/news/globalinx-buys-land-in-virginia-beach-to-expand-cls-campus/"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site va-virginia-beach-globalinx-cls: Virginia Business and DCD confirm phase 3 (25 MW, $65M).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "md-harford-golf-course",
+    "state": "MD",
+    "county": "Harford County",
+    "what": "Rumored data center campus on a golf course in Harford County (April 2026); county later banned data centers.",
+    "sources": [
+      "https://marylandmatters.org/2026/08/10/counties-scramble-to-respond-to-data-centers-setting-moratoriums-a-ban/",
+      "https://thebanner.com/community/local-news/harford-county-data-center-ban-EXHKIBRN35AO3IHMMVITZLI7KI"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site md-harford-vasilakopoulos-mountain-branch: The Banner (2026-09-15) names Mountain Branch Golf Course, owner Bill Vasilakopoulos, 672 MW, 7 buildings; FOX45 also covered; stage blocked.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted",
+    "place": "Harford County"
+  },
+  {
+    "id": "de-newcastle-whiteclay-newark",
+    "state": "DE",
+    "county": "New Castle County",
+    "place": "New Castle County",
+    "what": "Three-building data center redevelopment of White Clay Center Drive industrial park east of Newark (676,000 to 847,450 sq ft; county application App. 2025-0716-S, switchyard included); zoning already allows data centers, outside the Coastal Zone. Delmarva lists an undetermined-size early-stage request possibly matching.",
+    "sources": [
+      "https://spotlightdelaware.org/2025/12/16/two-new-castle-county-industrial-projects-may-become-data-centers/",
+      "https://spotlightdelaware.org/2026/03/19/new-data-center-regulations-go-into-effect-but-not-for-del-city-proposal/",
+      "https://www.newcastlede.gov/410/Active-Plans",
+      "https://www.newarkpostonline.com/news/data-center-complex-proposed-near-newark/article_25f31b5b-71d7-4975-9ace-213c3dbf35ff.html",
+      "https://spotlightdelaware.org/?p=21258"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site de-newcastle-shelbourne-white-clay: Newark Post (2025-12-18) names owner Shelbourne; Spotlight Delaware (2026-07-02) says it is paused, not withdrawn.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "wv-logan-transgas-harless",
+    "state": "WV",
+    "county": "Logan County",
+    "what": "Second TransGas Adams Fork data center with its own gas engine plant (117 engines, more than 2,400 MW per air permit application) at Harless Industrial Park, Holden, near the Mingo-Logan county line.",
+    "sources": [
+      "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/",
+      "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/",
+      "https://www.wvhighlands.org/?p=13563"
+    ],
+    "why_unconfirmed": "Promoted 2026-10-30 to site wv-mingo-transgas-harless: WVDEP air permit R13-3714 (issued 2025-10-02 per WV Highlands Conservancy) and WV Watch/WVPB coverage; permit places it in Mingo County.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "promoted",
+    "place": "Logan County"
+  },
+  {
+    "id": "va-pulaski-new-river-valley-commerce-park",
+    "state": "VA",
+    "place": "Pulaski County",
+    "county": "Pulaski County",
+    "what": "$750M data center deal at New River Valley Commerce Park, Dublin (475 acres, New River Valley LLC / CastleRock Partners) fell through when developers missed the Oct 2026 closing; no end user.",
+    "sources": [
+      "https://virginiabusiness.com/750m-data-center-falls-through-in-western-virginia/",
+      "https://cardinalnews.org/?p=183263"
+    ],
+    "why_unconfirmed": "Dropped 2026-10-30: not a data center project that meets the bar. Cardinal News (2026-10-12) confirms the $750M, 10-year deal with New River Valley LLC expired after the company missed the Oct 5 closing, but the $750M covered general industrial development with only a \"potential\" data center, no end user and no data center size. Re-open if a sized data center plan returns.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "dropped"
+  },
+  {
+    "id": "de-newcastle-parkwaygravel-stgeorges",
+    "state": "DE",
+    "county": "New Castle County",
+    "place": "New Castle County",
+    "what": "St. Georges Business Park and Lighthouse Farms (Frightland site) near the St. Georges Bridge: 3.2M sq ft industrial plan by Parkway Gravel Inc. that council members say is likely a data center; a 300 MW New Castle request in Delmarva's queue may match.",
+    "sources": [
+      "https://spotlightdelaware.org/2025/12/16/two-new-castle-county-industrial-projects-may-become-data-centers/",
+      "https://technical.ly/civics/delaware-data-center-foia-reveals-hidden-energy-demands/",
+      "https://spotlightdelaware.org/?p=21258"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: Spotlight Delaware (2026-07-02) says county records describe three distribution centers (3.6M sq ft) plus 150 homes; only letters from engineer Verdantas suggest a data center campus. Newark Post (2025-12-18) also calls it a proposed data center but names no developer. Needs a county filing that lists data center use, or the developer saying so.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-petersburg-menlo-jamestown",
+    "state": "VA",
+    "place": "Petersburg city",
+    "county": "Petersburg city",
+    "what": "Menlo Digital four-building, 74-acre campus at 2255 Jamestown Drive, conceptual 300 MW substation; rezoned 2023, site plan not approved.",
+    "sources": [
+      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: still only Richmond BizSense (2026-07-21, from city documents: 104 MW at full build, 300 MW substation, site plan submitted not approved); DCD repeats the BizSense story, so not independent. Needs the Petersburg site plan record or a second outlet with its own reporting.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-petersburg-wagner-road",
+    "state": "VA",
+    "place": "Petersburg city",
+    "county": "Petersburg city",
+    "what": "Wagner Properties three-building data center project on 73 acres at 1161 Wagner Road; site plan approved April 2026.",
+    "sources": [
+      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: still only Richmond BizSense (2026-07-21): 27 buildable acres of 73, site plan approved; DCD repeats it. No MW or $ figure, so size bar not shown. Needs city site plan record with size.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-petersburg-twg-halifax-road",
+    "state": "VA",
+    "place": "Petersburg city",
+    "county": "Petersburg city",
+    "what": "Warrenton Group (TWG Data) six-building campus on 175 acres at former CSX Collier Yard, 2233 Halifax Road; zoning approved 2025, enlarged Feb 2026.",
+    "sources": [
+      "https://richmondbizsense.com/2026/07/21/documents-reveal-details-on-data-center-projects-in-petersburgs-pipeline/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: still only Richmond BizSense (2026-07-21; DCD repeats it): six buildings, 175 acres, zoning approved 2025. Needs Petersburg City Council rezoning record (2025, amended Feb 2026) or a second independent outlet.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-chesterfield-old-bermuda",
+    "state": "VA",
+    "place": "Chesterfield County",
+    "county": "Chesterfield County",
+    "what": "Old Bermuda Data Center, 1931 Old Bermuda Hundred Road, 3 buildings proposed, needs CUP (not approved).",
+    "sources": [
+      "https://www.chesterfield.gov/datacenters",
+      "https://richmondbizsense.com/2026/10/13/data-center-developers-conditional-use-permit-appeal-denied-by-chesterfield-bza/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: county table (July 2026) still lists it as not approved, CUP required for three buildings, water use not specified; BizSense (2026-10-13) says the BZA denied this unnamed developer's appeal in June 2026. Developer and size still unknown.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-chesapeake-emerald-lakes",
+    "state": "VA",
+    "place": "Chesapeake city",
+    "county": "Chesapeake city",
+    "what": "Proposed 350,000 sq ft data center on 22.6 acres off Centerville Turnpike (Great Bridge), developer Doug Fuller / Emerald Lakes Estates; City Council denied rezoning June 2025 after petitions and hundreds of resident objections.",
+    "sources": [
+      "https://virginiabusiness.com/chesapeake-city-council-rejects-massive-data-center/",
+      "https://virginiabusiness.com/chesapeake-data-center-vote/",
+      "https://whro.org/business-growth/2025-06-17/chesapeake-city-council-rejects-data-center-proposal"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: now two outlets (Virginia Business, WHRO 2025-06-17: council denied 7-0, 350,000 sq ft at Ethridge Manor and Centerville Turnpike, developer Doug Fuller), but no MW or $ figure anywhere, so the 20 MW / $100M bar is not shown. Would be a blocked site if a size turns up. City paused data center applications for up to 8 months on 2026-07-21.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-wise-delta-lab-data-center-ridge",
+    "state": "VA",
+    "place": "Wise County",
+    "county": "Wise County",
+    "what": "Energy DELTA Lab 'Data Center Ridge' 1 GW multi-tenant campus on about 400 acres of former mine land at the Bullitt site (Wise/Lee line), planned 2024.",
+    "sources": [
+      "https://virginiabusiness.com/land-ho/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: no 2025-2026 coverage of Energy DELTA Lab Data Center Ridge or the Bullitt site found; 2026 Wise County data center news is about the Lonesome Pine (Wise Innovation Hub) and Project Maverick proposals instead. Still one 2024 source; consider dropping next pass if nothing new.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-culpeper-stack-rabbit-run-swift",
+    "state": "VA",
+    "county": "Culpeper County",
+    "place": "Culpeper Technology Zone",
+    "what": "Culpeper's economic development page lists STACK's Rabbit Run Technology Park (14433 Germanna Hwy) and a Swift data center in the Culpeper Tech Zone.",
+    "sources": [
+      "https://chooseculpeper.com/target/digital-infrastructure/",
+      "https://greysteel.com/wp-content/uploads/2026/08/PR_Culpeper-Technology-Park_Greysteel.pdf"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: Rabbit Run is a different parcel from Copper Ridge (14433 Germanna Hwy, about 31.5 acres, two 2-story buildings, first about 130,000 sq ft, STACK affiliate SAC III Acquisition Co.), but those details come only from trackers; size bar not shown. Swift: nothing found. Separate find: Greysteel (Aug 2026) says STACK bought the 71-acre Culpeper Technology Park at 15140 Keyser Road for $66.4M; check whether that is the Peterson record va-culpeper-peterson-technology-campus (owner change).",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-spotsylvania-hunters-ridge-south",
+    "state": "VA",
+    "county": "Spotsylvania County",
+    "place": "southern end of Cosner Drive",
+    "what": "Hunters Ridge South: rezoning for up to 2.2 million sq ft of data centers approved 5-2 by Spotsylvania supervisors (Aug 2025); new road from Massaponax Church Road to Cosner Drive proffered. An earlier Hunters Ridge project was also approved.",
+    "sources": [
+      "https://www.fredericksburgfreepress.com/?p=147729",
+      "https://www.fredericksburgfreepress.com/?p=146189",
+      "https://datacenterdynamics.com/en/news/virginias-spotsylvania-county-approves-land-rezoning-for-data-center-development"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: only Fredericksburg Free Press (2025-08-11 Planning Commission 5-0; 2025-08-27 Board 5-2): about 73 acres at the south end of Cosner Drive, up to 2.2M sq ft in two phases, applicant unnamed (Hirschler Fleischer). Sits next to Amazon's Cosner Tech campus, so it may be an Amazon site; needs the county case file. Separate earlier Hunters Ridge Office Park (Hunter's Ridge LLC, 127 acres, 900k sq ft first phase, per DCD) is not on record either.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-spotsylvania-other-cases",
+    "state": "VA",
+    "county": "Spotsylvania County",
+    "place": "Spotsylvania County",
+    "what": "County data center FAQ lists more cases: Powerhouse 95 (bridging water from 2028-2029), Pairmont Data Center Campus (R25-0014), Massaponax Tech Campus (R25-0004), Summit Technology Park (R25-0003). County totals (Aug 2026): 1,597 acres and about 15.5 million sq ft of approved data center land and floor area. Amazon's Orrock Tech Campus (1,078 acres, 4.5M sq ft) lies mostly in Caroline County with part in Spotsylvania.",
+    "sources": [
+      "https://www.spotsylvania.va.us/3241/Data-Center-FAQs",
+      "https://www.datacenterfrontier.com/cloud/article/33006046/amazon-plans-major-data-center-expansion-in-virginias-spotsylvania-county"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: county FAQ case index still gives names and numbers only (R25-0003 Summit Technology Park, R25-0014 Pairmont Data Center Campus, R25-0004 Massaponax Tech Campus, SUP26-0003 Crossroads = Amazon, already on record); Powerhouse 95 appears only in the bridging-water list. Owners, sizes and stages need the case files.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-fauquier-remington-digital-campus",
+    "state": "VA",
+    "county": "Fauquier County",
+    "place": "Fauquier County",
+    "what": "Remington Digital Campus (formerly Gigaland), revived data center application near Remington, about half of the original 2.2 million sq ft; developer says Dominion committed power.",
+    "sources": [
+      "https://pecva.org/region/fauquier/fauquier-updates-developments-to-watch-summer-2026/",
+      "https://datacenterdynamics.com/en/news/plans-for-800mw-gigaland-data-center-campus-withdrawn-in-fauquier-county-virginia"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: no Planning Commission or board outcome found for the revived plan (PEC June/July 2026 said it was expected in July 2026). Original Gigaland (about 800 MW per DCD) got a 4-1 denial recommendation in June 2025 and was withdrawn. Developer of the revived plan not named. Needs a county case record or Fauquier Times story.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-fauquier-catlett-data-center",
+    "state": "VA",
+    "county": "Fauquier County",
+    "place": "Fauquier County",
+    "what": "Proposed Catlett data center; local group Protect Catlett formed to defeat it.",
+    "sources": [
+      "https://pecva.org/region/fauquier/fauquier-updates-developments-to-watch-summer-2026/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: still only PEC; no 2026 county case or news found. PEC 2025 says an earlier 60-acre, 1.4M sq ft Catlett rezoning was withdrawn. If the current proposal is that same withdrawn case, record it as cancelled once a news or county source confirms.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-fauquier-convergent-samx-remington",
+    "state": "VA",
+    "county": "Fauquier County",
+    "place": "Fauquier County",
+    "what": "Convergent Technology Park and SAMX data center proposals near Remington (with Gigaland, about 4 million sq ft combined per PEC 2025).",
+    "sources": [
+      "https://www.pecva.org/region/fauquier/fauquier-county-2025-updates/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: no 2026 county record or news for Convergent Technology Park or SAMX found; PEC summer 2026 update does not list them. Consider dropping next pass if still nothing.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-stafford-unnamed-kings-corridor",
+    "state": "VA",
+    "county": "Stafford County",
+    "place": "Four sites along Route 3 (Kings Highway) near the Rappahannock: Simms Farm, Forest Lane, Sisson North, Sisson South (1,500+ acres)",
+    "what": "Kings Corridor Technology Campus (applicant not named; attorney Charles Payne): projected $245M a year in revenue at build-out, $80M+ water infrastructure; staff recommended denial; Planning Commission hearing moved to Nov 18, 2026. Same story: Board approved an Accokeek Creek data center (week before Oct 13, 2026).",
+    "sources": [
+      "https://wjla.com/news/local/stafford-county-data-center-accokeek-planning-commission-staff-denial-supervisors-residents-opposition-projects-locations-public-hearing-rappahannock-kings-corridor-technology-water",
+      "https://www.datacenterdynamics.com/en/news/peterson-co-files-for-16-building-data-center-campus-in-stafford-county-virginia/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: trackers tie the Forest Lane application to Real Estate Pursuits 2 LC (Peterson Companies) and DCD reports a Peterson filing for 16 buildings / 3.8M sq ft near Kings Highway (Sisson), but neither opened nor confirmed against county case records. Staff recommended denial; Planning Commission hearing Nov 18, 2026. Still one fetched outlet (WJLA). Accokeek Creek approval still needs its own check.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "de-kent-harrington-100mw",
+    "state": "DE",
+    "county": "Kent County",
+    "place": "Kent County",
+    "what": "100 MW large-load request in Kent County in Delmarva's queue, tied by reporters to a Harrington-area data center discussion.",
+    "sources": [
+      "https://technical.ly/civics/delaware-data-center-foia-reveals-hidden-energy-demands/",
+      "https://technical.ly/civics/harrington-rejects-data-center-while-mystery-delaware-project-lingers",
+      "https://www.delmarvapublicmedia.org/local-news/2026-07-30/kent-county-puts-restrictions-on-potential-data-centers"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: Delmarva's PSC large-load case answer still lists an unnamed 100 MW Kent County project in cluster study; Technical.ly could not match it to a public project. Kent County adopted data center rules (July 2026). Developer and site unknown.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "md-baltimorecity-mag-partners",
+    "state": "MD",
+    "county": "Baltimore city",
+    "place": "Baltimore",
+    "what": "MAG Partners said (Aug 2025) it wants to develop data centers on 235 acres in Baltimore.",
+    "sources": [
+      "https://www.datacenterdynamics.com/en/news/150mw-data-center-proposed-for-baltimore-county-maryland/",
+      "https://www.bisnow.com/news/baltimore/mixed-use/developer-of-baltimores-235-acre-waterfront-megaproject-in-talks-with-data-center-companies-130438",
+      "https://www.datacenterdynamics.com/en/news/new-york-based-mag-partners-may-build-data-centers-on-235-acre-site-in-baltimore/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: Bisnow and DCD (Aug 2025) report MAG Partners is in talks with data center companies for part of the 235-acre Baltimore Peninsula (former Port Covington) site; MAG has not said how many acres; no operator, size or filing. Talks only, not a project yet.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "wv-monongalia-blockchain-power-blacksville",
+    "state": "WV",
+    "county": "Monongalia County",
+    "place": "Blacksville (former Blacksville No. 2 mine); company also runs sites at Hazelton, Tunnelton (Preston County), Ben's Run (Tyler County) and Miracle Run",
+    "what": "Blockchain Power Corp. bitcoin mining data centers at five former coal mine sites; 107 MW combined, 44 employees; Blacksville site is hydro-cooled (about 200,000 gallons of water). Monongalia County Commission approved a tax exoneration on the Blacksville No. 2 property.",
+    "sources": [
+      "https://digital-release.wboy.com/?p=2555431",
+      "https://www.yahoo.com/news/articles/data-centers-west-virginia-strip-140013860.html",
+      "https://www.prestoncountywv.gov/AgendaCenter/ViewFile/Minutes/_10082025-39"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: official Preston County Commission minutes (2025-10-08) list Blockchain Power Corp personal property exonerations for 2024 and 2025 (two accounts), confirming taxable property in Preston County; a Dominion Post story (seen only in search snippets) reports the Monongalia County Commission exoneration. Still no source mapping each of the five sites to an address or giving per-site MW. Next: open the Dominion Post article or Monongalia Commission minutes, then make one crypto record per site.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "wv-boone-blockware-sunpark",
+    "state": "WV",
+    "county": "Boone County",
+    "place": "SunPark (former Hobet mine), Boone and Lincoln counties",
+    "what": "Blockware Solutions planned a 150 MW bitcoin mining campus at SEVA WV's SunPark; first phase 60 MW on 20 acres, $10M initial investment, start expected Q4 2022.",
+    "sources": [
+      "https://wvpress.org/?p=395034"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: still only the 2022 announcement (WV Press, Crowdfund Insider reprints of the release); no news, permit or company update showing it was built or is running. Consider dropping next pass.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "wv-jefferson-ryan-stuart-summit-point",
+    "state": "WV",
+    "county": "Jefferson County",
+    "place": "Northwest of Summit Point (235 acres)",
+    "what": "Ryan Stuart Development (Reston, VA) bought 235 acres on 2026-04-09 for a data center project and briefed the Charles Town Utility Board (2026-04-29) on needing 100,000-130,000 gallons of water a day; no end user yet.",
+    "sources": [
+      "https://observerwv.com/data-center-project-planned-for-summit-point/"
+    ],
+    "why_unconfirmed": "Rechecked 2026-10-30: only the Observer (2026-04) story and a tracker; no Jefferson County filing, MW or $ figure found.",
+    "added": "2026-10-15",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
+    "id": "va-king-george-gev-technology-center",
+    "state": "VA",
+    "county": "King George County",
+    "place": "Northwest corner of Kings Highway (Route 3) and Bloomsbury Road",
+    "what": "Green Energy Ventures data center campus (King George Technology Center): about 300 acres, 13 buildings, 6.5 million sq ft; supervisors approved the rezoning from Agricultural to Industrial 3-2 and a height exception (Feb 2026). Proffers $3M at first building permit.",
+    "why_unconfirmed": "Found 2026-10-30 while checking Dahlgren West; only one outlet opened (Fredericksburg Free Press 2026-02-19). FXBG Advance also covered the plan (not opened). Not the same as Oasis Dahlgren West or Amazon Sealston.",
+    "sources": [
+      "https://www.fredericksburgfreepress.com/?p=163235",
+      "https://www.fxbgadvance.com/p/green-energy-ventures-presents-its?open=false"
+    ],
+    "added": "2026-10-30",
+    "last_checked": "2026-10-30",
+    "status": "open"
+  },
+  {
     "id": "or-morrow-county-approved-campuses",
     "state": "OR",
     "county": "Morrow County",
     "place": "Morrow County (Boardman area)",
     "what": "Morrow County planning director told the Governor's Data Center Advisory Committee (2026-04-24) that 10 data center campuses are approved in the county (about 4-5 buildings each), 1 application under review, plus a 1,300-acre and a 300-acre data center overlay.",
-    "why_unconfirmed": "Official count, but campuses are not named; only 3 Morrow records exist (Amazon Boardman bundle, Amazon exascale, Rowan Percheron). Need the county interactive map or land-use decisions to split them.",
+    "why_unconfirmed": "Resolved 2026-10-30 against the county assessor taxlot layer: the slide map's about 11 red outlines (2 at the airport, about 9 around Boardman) all sit on Amazon Data Services land. Now recorded as or-morrow-amazon-boardman (Port of Morrow cluster, about 6 outlines), or-morrow-amazon-olson-road, or-morrow-amazon-rippee-road, or-morrow-amazon-bombing-range-road, or-morrow-amazon-airport-west and or-morrow-amazon-pdx154; the exascale overlay is or-morrow-amazon-exascale and the 300-acre overlay may be Rowan Percheron. Which outline is the one application still under review is not stated (probably PDX 154 before its March 31 approval, or the airport west lot).",
     "sources": [
-      "https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf"
+      "https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf",
+      "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query"
     ],
     "added": "2026-10-28",
-    "last_checked": "2026-10-28",
+    "last_checked": "2026-10-30",
+    "status": "promoted"
+  },
+  {
+    "id": "or-morrow-columbia-river-technologies-rippee",
+    "state": "OR",
+    "county": "Morrow County",
+    "place": "79588 Rippee Road, Boardman",
+    "what": "Taxlot 04N25E110000202 at 79588 Rippee Road, next to Amazon's Rippee Road campus, carries about $43M of improvements (2026 roll) owned by Columbia River Technologies, LLC.",
+    "why_unconfirmed": "Owner and use unknown; could be a data center, an Amazon affiliate or an unrelated plant. No news or filing found.",
+    "sources": [
+      "https://services6.arcgis.com/MQGnkVpUbcAxMorv/arcgis/rest/services/2026_10_16_Assessment_Taxlot_Merge_shp/FeatureServer/0/query?where=MAPTAXLOT%3D%2704N25E110000202%27&outFields=MAPTAXLOT%2COWNER1%2CSITUSSTR%2CACRES%2CRMVIMPR%2CPLAN_ZONE%2CYRSOLD&returnGeometry=false&f=json"
+    ],
+    "added": "2026-10-30",
+    "last_checked": "2026-10-30",
     "status": "open"
   }
 ]

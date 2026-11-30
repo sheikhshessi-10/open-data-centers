@@ -660,5 +660,266 @@
       "news": "2026-10-15"
     },
     "notes": "DC Rapids LLC applied for a conditional use permit for a data center at 950 Fourth Ave. N. (city notice), a former paper mill site near downtown on the Wisconsin River. First filed around late April 2026 by Ruslan Zinurov (Performance Computing Holdings); now led by Anton Voronkin of New York-based PNK Group. Planning Commission hearing and recommendation set for Sept 16, 2026; those minutes were not yet posted, so the outcome is not known. On Oct 5, 2026 the Plan Commission recommended a city data center moratorium of up to 12 months and created a Data Center Overlay District (https://www.wirapids.gov/Archive.aspx?ADID=1610). An earlier 2025 proposal in the city was dropped (Wisconsin Watch). Coordinates not set: address known but not geocoded from a source."
+  },
+  {
+    "id": "wi-kenosha-microsoft-kenosha",
+    "name": "Microsoft Kenosha Data Center Site (I-94 and Highway 142)",
+    "owner": "Microsoft",
+    "operator": null,
+    "tier": "large",
+    "state": "WI",
+    "county": "Kenosha County",
+    "town": "Kenosha",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-01-27",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 240,
+        "unit": "acres bought by Microsoft",
+        "kind": "real",
+        "source": "https://fox6now.com/news/microsoft-buys-240-acres-kenosha-expanding-wisconsin-footprint",
+        "date": "2025-01-27"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Microsoft spokesperson: the land was bought 'for the purpose of datacenter development'; no development plan shared yet.",
+        "source": "https://www.wpr.org/news/kenosha-area-residents-data-center-moratorium-pause-microsoft-development",
+        "date": "2026-08-27"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Kenoshans Unite Against Microsoft Data Center; residents call for a moratorium or referendum",
+        "source": "https://www.wpr.org/news/kenosha-area-residents-data-center-moratorium-pause-microsoft-development",
+        "date": "2026-08-27"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "City and Microsoft signed an NDA in May 2024; city says Microsoft ended it on 2026-06-22",
+        "source": "https://www.wpr.org/news/kenosha-area-residents-data-center-moratorium-pause-microsoft-development",
+        "date": "2026-08-27"
+      }
+    ],
+    "news": [
+      {
+        "title": "Microsoft buys 240 acres in Kenosha, expanding Wisconsin footprint",
+        "outlet": "FOX6 Milwaukee",
+        "url": "https://fox6now.com/news/microsoft-buys-240-acres-kenosha-expanding-wisconsin-footprint",
+        "date": "2025-01-27",
+        "tone": "neutral"
+      },
+      {
+        "title": "Kenosha-area residents call for data center moratorium to pause Microsoft development",
+        "outlet": "WPR",
+        "url": "https://www.wpr.org/news/kenosha-area-residents-data-center-moratorium-pause-microsoft-development",
+        "date": "2026-08-27",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "State of Wisconsin and City of Kenosha announced the sale 2025-01-27; land northwest of I-94 and Highway 142, formerly in the town of Paris, rezoned by the city in Dec 2024 to allow a data center (FOX6). An earlier Navix Engineering application on the same land proposed four 250,000 sq ft buildings and a substation (DCD, via search). Separate campus from Microsoft Mount Pleasant (Racine County)."
+  },
+  {
+    "id": "wi-rock-panattoni-project-cornmaze",
+    "name": "Project Cornmaze (Town of Beloit / Town of Turtle)",
+    "owner": "Panattoni Development (formerly Cambrin LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "WI",
+    "county": "Rock County",
+    "town": "Town of Beloit",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-03",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": {
+        "value": "Pre-development agreement (dated 2025-07-15): developer reimburses the town up to $175,000 of project costs and pays for a sewer and water study",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.wpr.org/news/town-of-beloit-pre-development-agreement-develop-data-center",
+        "date": "2026-03-05"
+      },
+      "utility": null,
+      "acres": {
+        "value": 430,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://datacenterdynamics.com/en/news/real-estate-developer-panattoni-takes-over-meta-backed-data-center-proposal-in-southern-wisconsin/",
+        "date": "2026-05"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Facebook group 'No Beloit Data Center' (about 2,700 members); flyer urging a state moratorium and a ban on NDAs",
+        "source": "https://datacenterdynamics.com/en/news/real-estate-developer-panattoni-takes-over-meta-backed-data-center-proposal-in-southern-wisconsin/",
+        "date": "2026-05"
+      }
+    ],
+    "scrutiny": [
+      {
+        "what": "Town signed an NDA with Cambrin LLC before the project became public (Wisconsin Watch roundup, March 30, 2026 entry)",
+        "source": "https://wisconsinwatch.org/2026/04/latest-wisconsin-data-center-news-you-might-have-missed/",
+        "date": "2026-03-30"
+      }
+    ],
+    "news": [
+      {
+        "title": "Town of Beloit signs pre-development agreement to develop data center",
+        "outlet": "WPR",
+        "url": "https://www.wpr.org/news/town-of-beloit-pre-development-agreement-develop-data-center",
+        "date": "2026-03-05",
+        "tone": "neutral"
+      },
+      {
+        "title": "Panattoni takes over Meta-backed data center proposal in southern Wisconsin",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/real-estate-developer-panattoni-takes-over-meta-backed-data-center-proposal-in-southern-wisconsin/",
+        "date": "2026-05",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Gravel pit / quarry on the northeast side of the Town of Beloit, spanning into the Town of Turtle; property owned by Rock Road Companies (DCD). Cambrin LLC shares a name and email with documents tied to Meta's Beaver Dam campus, but Meta has not confirmed. Panattoni told the town administrator it was taking over (DCD, May 2026; exact date not readable). As of March 2026 no applications or site plans had been filed (WPR). Search summaries mention 700,000 sq ft hyperscale; not read from a primary page."
+  },
+  {
+    "id": "wi-racine-microsoft-caledonia",
+    "name": "Microsoft Project Nova (Caledonia) Proposal",
+    "owner": "Microsoft",
+    "operator": null,
+    "tier": "large",
+    "state": "WI",
+    "county": "Racine County",
+    "town": "Caledonia",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2025-09-24",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 244,
+        "unit": "acres to be rezoned",
+        "kind": "real",
+        "source": "https://www.wpr.org/news/microsoft-proposes-data-center-development-in-caledonia",
+        "date": "2025-09-24"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Microsoft (Oct 8, 2025): 'Based on the community feedback we heard, we have chosen not to move forward with this site.'",
+        "source": "https://www.datacenterdynamics.com/en/news/microsoft-cancels-plans-for-data-center-caledonia-wisconsin/",
+        "date": "2025-10-10"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Stop Project Nova resident group; about 30 people spoke against it at a September 2025 meeting",
+        "source": "https://www.datacenterdynamics.com/en/news/microsoft-cancels-plans-for-data-center-caledonia-wisconsin/",
+        "date": "2025-10-10"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Microsoft proposes data center development in Caledonia",
+        "outlet": "WPR",
+        "url": "https://www.wpr.org/news/microsoft-proposes-data-center-development-in-caledonia",
+        "date": "2025-09-24",
+        "tone": "neutral"
+      },
+      {
+        "title": "Microsoft cancels plans for data center in Caledonia, Wisconsin",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/microsoft-cancels-plans-for-data-center-caledonia-wisconsin/",
+        "date": "2025-10-10",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-10-30",
+      "news": "2026-10-30"
+    },
+    "notes": "Village President Thomas Weatherston confirmed Microsoft behind a 244-acre rezoning near We Energies' Oak Creek plant (WPR 2025-09-24). Application filed Aug 2025 for three data center buildings and a 15-acre substation; withdrawn before the Oct 14, 2025 board vote. Separate site from Microsoft's Mount Pleasant campus in the same county (wi-racine-microsoft-mount-pleasant). Wisconsin Watch's 'tentative land purchase agreements' in Caledonia refers to this project."
   }
 ]
