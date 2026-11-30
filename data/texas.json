@@ -1448,8 +1448,8 @@
     "state": "TX",
     "county": "Tarrant County",
     "town": "Mansfield",
-    "lat": null,
-    "lng": null,
+    "lat": 32.549823,
+    "lng": -97.074855,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -1492,7 +1492,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "3801 Britton Rd, Mansfield. MW not stated; stage not stated on page (running assumed, verify). Mansfield spans Tarrant, Johnson and Ellis counties; Tarrant assumed, verify parcel."
+    "notes": "3801 Britton Rd, Mansfield. MW not stated; stage not stated on page (running assumed, verify). Mansfield spans Tarrant, Johnson and Ellis counties; Tarrant assumed, verify parcel.",
+    "pin_source": "https://aligneddc.com/dallas-data-centers/",
+    "pin_address": "3801 Britton Rd, Mansfield, TX",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "tx-dallas-digital-realty-richardson",
@@ -2640,8 +2644,8 @@
     "state": "TX",
     "county": "Harris County",
     "town": "Katy",
-    "lat": null,
-    "lng": null,
+    "lat": 29.802136,
+    "lng": -95.75407,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -2690,7 +2694,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Listed under Skybox's Completed Projects. Now owned by Element Critical as 'Houston One' at 22000 Franz Road, Katy (Harris County per OSM road match): Covering Katy reports Element Critical expanding its Katy data center (existing 118,248 sq ft, 26 MW, adding a 10 MW hall and planning a larger campus on about 12 acres nearby): https://coveringkaty.com/business/element-critical-expands-katy-data-center-to-meet-growing-ai/ ; DCD says Skybox sold its Houston data center to Element Critical: https://www.datacenterdynamics.com/en/news/skybox-eyes-six-building-data-center-campus-in-san-angelo-texas/ . Trackers date the sale to March 2021 and say Skybox kept operating and leasing it (not confirmed from a primary source). Merged from lead tx-harris-element-critical-houston-one on 2026-10-28. No exact pin (OSM matched the road only)."
+    "notes": "Listed under Skybox's Completed Projects. Now owned by Element Critical as 'Houston One' at 22000 Franz Road, Katy (Harris County per OSM road match): Covering Katy reports Element Critical expanding its Katy data center (existing 118,248 sq ft, 26 MW, adding a 10 MW hall and planning a larger campus on about 12 acres nearby): https://coveringkaty.com/business/element-critical-expands-katy-data-center-to-meet-growing-ai/ ; DCD says Skybox sold its Houston data center to Element Critical: https://www.datacenterdynamics.com/en/news/skybox-eyes-six-building-data-center-campus-in-san-angelo-texas/ . Trackers date the sale to March 2021 and say Skybox kept operating and leasing it (not confirmed from a primary source). Merged from lead tx-harris-element-critical-houston-one on 2026-10-28. No exact pin (OSM matched the road only).",
+    "pin_source": "https://coveringkaty.com/business/element-critical-expands-katy-data-center-to-meet-growing-ai/",
+    "pin_address": "22000 Franz Road, Katy, TX",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "tx-travis-skybox-austin-i",
@@ -8540,8 +8548,8 @@
     "state": "TX",
     "county": "Collin County",
     "town": "Plano",
-    "lat": null,
-    "lng": null,
+    "lat": 33.015151,
+    "lng": -96.764802,
     "stage": "running",
     "announced": "2023-07-26",
     "confidence": "medium",
@@ -8599,7 +8607,11 @@
     "checked": {
       "metrics": "2026-10-28"
     },
-    "notes": "Existing ~450,000 sq ft building at 1000 Coit Road. Plano City Council approved property tax abatements through 2031 (Community Impact; amount not stated; trackers say ~$141M total tax benefits, unverified). CoreWeave expected full operation by Dec 31, 2023 (Community Impact); trackers list it as operating since end of 2023. No CoreWeave statement confirming the opening was fetched, so 'running' rests on the planned date plus trackers. Not pinned."
+    "notes": "Existing ~450,000 sq ft building at 1000 Coit Road. Plano City Council approved property tax abatements through 2031 (Community Impact; amount not stated; trackers say ~$141M total tax benefits, unverified). CoreWeave expected full operation by Dec 31, 2023 (Community Impact); trackers list it as operating since end of 2023. No CoreWeave statement confirming the opening was fetched, so 'running' rests on the planned date plus trackers. Not pinned.",
+    "pin_source": "https://communityimpact.com/dallas-fort-worth/plano-south/development/2023/07/26/coreweave-to-open-16b-data-center-in-plano",
+    "pin_address": "1000 Coit Road, Plano, TX",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "tx-hill-nexus-hubbard",
@@ -9754,8 +9766,8 @@
     "metrics": {
       "investment_usd": {
         "value": 900000000,
-        "unit": "USD (sum of three TDLR building registrations, $300M each; construction cost estimate only)",
-        "kind": "real",
+        "unit": "USD (our sum of three TDLR TABS registrations, Buildings A-C at $300M each; construction cost estimates)",
+        "kind": "estimate",
         "source": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026026954",
         "date": "2026-08-04"
       },
@@ -9773,9 +9785,9 @@
       "acres": null
     },
     "checked": {
-      "metrics": "2026-10-30"
+      "metrics": "2026-11-29"
     },
-    "notes": "Texas TDLR (TABS) registrations TABS2026026954, TABS2026026955 and TABS2026026959, filed 2026-08-04: 'PECOS COUNTY DATA CENTER' Buildings A, B and C at 6000 TX-18, Fort Stockton, TX 79735, Pecos County; owner Amazon Data Services, Inc.; each a 189,060 sq ft new data center building, $300M, start 8/1/2026, completion 12/1/2026; design firm Gensler; status 'Project Registered' (read 2026-10-30). Stage 'announced': a TDLR accessibility registration is not a building permit and no construction has been confirmed. Also reported by DCD (article not read, 403). Separate from tx-pecos-poolside-horizon (Poolside/CoreWeave, Longfellow Ranch): different owner, and no source ties the two. Promotes lead tx-pecos-amazon-fort-stockton."
+    "notes": "Texas TDLR (TABS) registrations TABS2026026954, TABS2026026955 and TABS2026026959, filed 2026-08-04: 'PECOS COUNTY DATA CENTER' Buildings A, B and C at 6000 TX-18, Fort Stockton, TX 79735, Pecos County; owner Amazon Data Services, Inc.; each a 189,060 sq ft new data center building, $300M, start 8/1/2026, completion 12/1/2026; design firm Gensler; status 'Project Registered' (read 2026-10-30). Stage 'announced': a TDLR accessibility registration is not a building permit and no construction has been confirmed. Also reported by DCD (article not read, 403). Separate from tx-pecos-poolside-horizon (Poolside/CoreWeave, Longfellow Ranch): different owner, and no source ties the two. Promotes lead tx-pecos-amazon-fort-stockton. Verify 2026-11-29: TABS2026026954 (Building A) and TABS2026026959 (Building C) re-read: $300M and 189,060 sq ft each, owner Amazon Data Services, Pecos County. Total is our own sum, so kind changed to estimate."
   },
   {
     "operator": null,
@@ -9809,8 +9821,8 @@
     "metrics": {
       "investment_usd": {
         "value": 1234000000,
-        "unit": "USD (sum of seven TDLR registrations: four data center buildings A-D at $300M each, Buildings L and N at $16M each, water Building M at $2M; construction cost estimates)",
-        "kind": "real",
+        "unit": "USD (our sum of seven TDLR TABS registrations: data center Buildings A-D at $300M each, Buildings L and N at $16M each, water Building M at $2M; construction cost estimates)",
+        "kind": "estimate",
         "source": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026027103",
         "date": "2026-08-18"
       },
@@ -9828,9 +9840,9 @@
       "acres": null
     },
     "checked": {
-      "metrics": "2026-10-30"
+      "metrics": "2026-11-29"
     },
-    "notes": "Texas TDLR (TABS) registrations, all owner Amazon Data Services, Inc., on County Road 241, Floydada, TX 79235, Floyd County (read 2026-10-30): TABS2026025594 'CONFIDENTIAL DATA CENTER' Building A, 1752 CR 241, filed 2026-07-20; 'Horizon Junction' Buildings B (1762 CR 241), C and D (1782 CR 241), filed 2026-08-05, each a 189,060 sq ft data center building, $300M, start 8/1/2026, completion 4/1/2027 (TABS2026027103/27104/27105); Building M water building 4,067 sq ft $2M (TABS2026027106); Buildings L (31,739 sq ft, TABS2026028130) and N (1,575 sq ft, TABS2026028129), $16M each, filed 2026-08-18. Design firm Gensler; status 'Project Registered'. Stage 'announced': a TDLR registration is not a building permit and no construction confirmed. Also reported by DCD (article not read, 403). Promotes lead tx-floyd-amazon-horizon-junction."
+    "notes": "Texas TDLR (TABS) registrations, all owner Amazon Data Services, Inc., on County Road 241, Floydada, TX 79235, Floyd County (read 2026-10-30): TABS2026025594 'CONFIDENTIAL DATA CENTER' Building A, 1752 CR 241, filed 2026-07-20; 'Horizon Junction' Buildings B (1762 CR 241), C and D (1782 CR 241), filed 2026-08-05, each a 189,060 sq ft data center building, $300M, start 8/1/2026, completion 4/1/2027 (TABS2026027103/27104/27105); Building M water building 4,067 sq ft $2M (TABS2026027106); Buildings L (31,739 sq ft, TABS2026028130) and N (1,575 sq ft, TABS2026028129), $16M each, filed 2026-08-18. Design firm Gensler; status 'Project Registered'. Stage 'announced': a TDLR registration is not a building permit and no construction confirmed. Also reported by DCD (article not read, 403). Promotes lead tx-floyd-amazon-horizon-junction. Verify 2026-11-29: TABS2026025594 (Building A, $300M), TABS2026027103 (Building B, $300M) and TABS2026028130 (Building L, $16M, 1750 CR 241) re-read and match. Total is our own sum, so kind changed to estimate."
   },
   {
     "id": "tx-tom-green-beacon-dove-creek",
@@ -9845,7 +9857,7 @@
     "lng": null,
     "stage": "announced",
     "announced": null,
-    "confidence": "high",
+    "confidence": "medium",
     "metrics": {
       "power_mw": {
         "value": 2409,
@@ -9915,7 +9927,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "TCEQ announced Westline TX Holdings LLC's air construction permit application on 2026-06-16 (site 0.25 mi south of US 67 on FM 2335, west Tom Green County). Reported capacity up to 2,409 MW via an Oil & Gas Watch brief of the application (permit number not read; TCEQ page not fetched). Local reporting: construction possibly from 2027, 1,200 construction jobs, 300+ permanent jobs (San Angelo LIVE). Beacon presented to commissioners 2026-06-02; court declined a moratorium. Rep. Drew Darby asked TCEQ for a public meeting. Formerly Dove Creek Technology Campus."
+    "notes": "TCEQ announced Westline TX Holdings LLC's air construction permit application on 2026-06-16 (site 0.25 mi south of US 67 on FM 2335, west Tom Green County). Reported capacity up to 2,409 MW via an Oil & Gas Watch brief of the application (permit number not read; TCEQ page not fetched). Local reporting: construction possibly from 2027, 1,200 construction jobs, 300+ permanent jobs (San Angelo LIVE). Beacon presented to commissioners 2026-06-02; court declined a moratorium. Rep. Drew Darby asked TCEQ for a public meeting. Formerly Dove Creek Technology Campus. Audit 2026-11-29: the Oil & Gas Watch brief (2026-06-25) names Beacon Data Centers as applicant; the 2,409 MW is the Dove Creek Technology Campus Power Plant's capacity, not a stated data center load. San Angelo LIVE (2026-04-08): Beacon 'in the early stages of exploring a potential project in the Dove Creek area'. The TCEQ notice itself was not read, so confidence is medium (news only)."
   },
   {
     "id": "tx-cameron-eneus-harlingen",
@@ -9930,8 +9942,23 @@
     "lng": null,
     "stage": "announced",
     "announced": null,
-    "confidence": "medium",
-    "metrics": {},
+    "confidence": "high",
+    "metrics": {
+      "acres": {
+        "value": 1785,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.eneusenergy.com/harlingen",
+        "date": "2026-11-29"
+      },
+      "power_mw": {
+        "value": 2000,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://www.eneusenergy.com/harlingen",
+        "date": "2026-11-29"
+      }
+    },
     "transparency": {
       "power_use": "not_asked",
       "water_use": "not_asked",
@@ -9942,7 +9969,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "Eneus Energy's Harlingen RGV Data Center page: a 1,785-acre site in Cameron County, Texas, with up to 2 GW of total power capacity, 16 data halls in the current design, a planned 765 kV line; initial planning and evaluation phase, built in phases. Page undated.",
+        "source": "https://www.eneusenergy.com/harlingen",
+        "date": "2026-11-29"
+      }
+    ],
     "opposition": [
       {
         "what": "City of Harlingen 120-day moratorium on data center approvals",
@@ -9965,13 +9998,6 @@
         "url": "https://therealdeal.com/texas/2026/05/26/harlingen-city-officials-approve-120-day-data-center-moratorium-to-modernize-land-regulations/",
         "date": "2026-05-26",
         "tone": "neutral"
-      },
-      {
-        "title": "Harlingen mayor raises questions after data center meeting",
-        "outlet": "Valley Morning Star (via AOL)",
-        "url": "https://www.aol.com/articles/harlingen-mayor-raises-questions-data-010400670.html",
-        "date": null,
-        "tone": "neutral"
       }
     ],
     "contacts": [],
@@ -9979,7 +10005,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "About 1,785 acres (a 2025 option covered 1,775 acres) near Valley International Airport; Eneus site says multi-billion; trackers say 1-2 GW and $14B (unverified). Harlingen WaterWorks board approved a 50-year contract (6-0) for up to 4.6M gal/day of treated effluent (potable backup) with RGV Property LLC (Advance News Journal). Harlingen 120-day moratorium on data center approvals (May 2026). Baxtel says Eneus sued Cameron County and the Texas AG over sealed records in May 2026 (single aggregator, unverified). Separate parcels from Fluidstack Cameron site (tx-cameron-fluidstack-harlingen) per Baxtel/Cleanview, about 1.3 miles apart; overlap not ruled out by deed records."
+    "notes": "About 1,785 acres (a 2025 option covered 1,775 acres) near Valley International Airport; Eneus site says multi-billion; trackers say 1-2 GW and $14B (unverified). Harlingen WaterWorks board approved a 50-year contract (6-0) for up to 4.6M gal/day of treated effluent (potable backup) with RGV Property LLC (Advance News Journal). Harlingen 120-day moratorium on data center approvals (May 2026). Baxtel says Eneus sued Cameron County and the Texas AG over sealed records in May 2026 (single aggregator, unverified). Separate parcels from Fluidstack Cameron site (tx-cameron-fluidstack-harlingen) per Baxtel/Cleanview, about 1.3 miles apart; overlap not ruled out by deed records. Verified 2026-11-29: Eneus's own Harlingen page gives 1,785 acres and up to 2 GW (page undated, date is the check date). Advance News Journal (2026-07-07) is an opinion column. The AOL/Valley Morning Star news link returned 404 (archive copy not reachable) and was dropped; the Real Deal page refused fetch (403)."
   },
   {
     "id": "tx-harris-serverfarm-houston-cutten",
@@ -9990,8 +10016,8 @@
     "state": "TX",
     "county": "Harris County",
     "town": "Houston",
-    "lat": null,
-    "lng": null,
+    "lat": 29.997195,
+    "lng": -95.562177,
     "stage": "building",
     "announced": null,
     "confidence": "high",
@@ -10044,7 +10070,11 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "TDLR TABS project TABS2025014250 'serverfarm - CTX2', 15555 Cutten Rd, Houston 77070, Harris County, owner Serverfarm, est. $137,000,000, 438,000 sq ft, registered 2025-03-14, start 2025-07-11, completion 2026-07-10 (current status after that date unknown). Serverfarm bought two Houston-area campuses in Sept 2024 (250 acres total, 500 MW+ potential, on-site substations); the other is HOU1, 28401 Betka Rd, Hockley, Harris County, 197 acres. Jan 2026 $3B credit facility (Energy Capital HTX). The 500 MW/250-acre figure is a company potential, not a filing. Hockley campus could become its own record."
+    "notes": "TDLR TABS project TABS2025014250 'serverfarm - CTX2', 15555 Cutten Rd, Houston 77070, Harris County, owner Serverfarm, est. $137,000,000, 438,000 sq ft, registered 2025-03-14, start 2025-07-11, completion 2026-07-10 (current status after that date unknown). Serverfarm bought two Houston-area campuses in Sept 2024 (250 acres total, 500 MW+ potential, on-site substations); the other is HOU1, 28401 Betka Rd, Hockley, Harris County, 197 acres. Jan 2026 $3B credit facility (Energy Capital HTX). The 500 MW/250-acre figure is a company potential, not a filing. Hockley campus could become its own record.",
+    "pin_source": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025014250",
+    "pin_address": "15555 Cutten Rd, Houston, TX",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "tx-caldwell-powerhouse-uhland",
@@ -10076,7 +10106,7 @@
       {
         "what": "Uhland residents resisted the developers (Austin Chronicle)",
         "source": "https://www.austinchronicle.com/news/how-data-centers-are-eating-up-rural-texas/",
-        "date": null
+        "date": "2026-04-30"
       }
     ],
     "scrutiny": [],
@@ -10085,7 +10115,7 @@
         "title": "PowerHouse Plans Austin Suburb Data Center But Seeks To Skirt City Control",
         "outlet": "Bisnow",
         "url": "https://www.bisnow.com/news/austin/data-center-development/powerhouse-plans-austin-suburb-data-center-skirt-city-control-134437",
-        "date": null,
+        "date": "2026-05-05",
         "tone": "neutral"
       },
       {
@@ -10099,7 +10129,7 @@
         "title": "How data centers are eating up rural Texas",
         "outlet": "Austin Chronicle",
         "url": "https://www.austinchronicle.com/news/how-data-centers-are-eating-up-rural-texas/",
-        "date": null,
+        "date": "2026-04-30",
         "tone": "bad"
       }
     ],
@@ -10108,58 +10138,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "About 500 acres inside the Tract-developed Caldwell Valley Technology Park near Uhland; PowerHouse petitioned to be released from Uhland's jurisdiction so only Caldwell County regulates it (Bisnow, DCD). Treated as a separate campus from tx-caldwell-tract-uhland (different developer) but sits in the same park; merge if later filings show it is a Tract tenant. MW and investment not stated. Local resistance (Austin Chronicle)."
-  },
-  {
-    "id": "tx-williamson-prominent-mesones-jarrell",
-    "name": "Mesones Prime campus (Jarrell)",
-    "owner": "Prominent Property Group",
-    "operator": null,
-    "tier": "large",
-    "state": "TX",
-    "county": "Williamson County",
-    "town": "Jarrell",
-    "lat": null,
-    "lng": null,
-    "stage": "announced",
-    "announced": null,
-    "confidence": "medium",
-    "metrics": {},
-    "transparency": {
-      "power_use": "not_asked",
-      "water_use": "not_asked",
-      "power_source": "not_asked",
-      "tax_break_size": "not_asked",
-      "jobs_promised_vs_actual": "not_asked",
-      "noise_tests": "not_asked",
-      "air_permits": "not_asked",
-      "community_deal": "not_asked"
-    },
-    "official_statements": [],
-    "opposition": [],
-    "scrutiny": [],
-    "news": [
-      {
-        "title": "Rise in data centers lead to opportunities, questions for Williamson County residents",
-        "outlet": "Williamson County Sun",
-        "url": "https://www.wilcosun.com/node/7478",
-        "date": "2026-04-06",
-        "tone": "neutral"
-      },
-      {
-        "title": "Mesones data center, Jarrell (ConnectCRE)",
-        "outlet": "ConnectCRE",
-        "url": "https://www.connectcre.com/?p=456476",
-        "date": null,
-        "tone": "neutral"
-      }
-    ],
-    "contacts": [],
-    "checked": {
-      "metrics": "2026-11-29",
-      "news": "2026-11-29"
-    },
-    "notes": "Team: Prominent Property Group, Savannah Developers, Power Infrastructure Partners. Property zoned for potential data center use after a Sept 2025 council workshop; utility, development and tax incentive agreements not finalized as of 2026-04-06 (Wilco Sun). Search summary of ConnectCRE (page returned 403, not read): about 150 acres at 3911 CR 305, about $850M, 200 MW with gas plus grid power, first building 2027. Treat those numbers as unverified. City projects $7.2M revenue once operating."
+    "notes": "About 500 acres inside the Tract-developed Caldwell Valley Technology Park near Uhland; PowerHouse petitioned to be released from Uhland's jurisdiction so only Caldwell County regulates it (Bisnow, DCD). Treated as a separate campus from tx-caldwell-tract-uhland (different developer) but sits in the same park; merge if later filings show it is a Tract tenant. MW and investment not stated. Local resistance (Austin Chronicle). Audit 2026-11-29: Austin Chronicle (2026-04-30, updated 2026-10-05) says PowerHouse pulled its item before the April 7 Uhland council vote and had contacted Caldwell County about filing there."
   },
   {
     "id": "tx-guadalupe-cloudburst-gigacenter",
@@ -10195,13 +10174,7 @@
       "community_deal": "not_asked"
     },
     "official_statements": [],
-    "opposition": [
-      {
-        "what": "Residents objected over health and environmental concerns; San Marcos council action on a related proposal (KUT 2026-02-18)",
-        "source": "https://www.kut.org/energy-environment/2026-02-18/san-marcos-city-council-blocks-proposed-data-center",
-        "date": "2026-02-18"
-      }
-    ],
+    "opposition": [],
     "scrutiny": [],
     "news": [
       {
@@ -10215,23 +10188,24 @@
         "title": "New data center planned near New Braunfels and San Marcos sparks debate",
         "outlet": "Community Impact",
         "url": "https://communityimpact.com/san-marcos-buda-kyle/development/new-data-center-planned-near-new-braunfels-and-san-marcos-sparks-debate/",
-        "date": null,
+        "date": "2025-05-21",
         "tone": "neutral"
       },
       {
         "title": "Hays County data center CloudBurst natural gas power",
         "outlet": "KUT / Texas Standard",
         "url": "https://texasstandard.org/stories/hays-county-data-center-cloudburst-natural-gas-power/",
-        "date": null,
+        "date": "2025-06-09",
         "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-11-29",
-      "news": "2026-11-29"
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
     },
-    "notes": "96-acre site at 2955 Francis Harris Lane, outside San Marcos city limits and ETJ, straddling Hays and Guadalupe counties; Community Impact says the data center building and any gas plant fall under Guadalupe County, Hays can permit only the admin building (county set to Guadalupe on that basis; W.Media says Hays). Energy Transfer supplies up to 450,000 MMBtu/day gas for an on-site behind-the-meter plant (10-year deal, per W.Media). Groundbreaking reported from a CloudBurst LinkedIn post (W.Media, 2025-11-19); trackers disagree on status. Hays judge says project likely proceeds. Residents raised health and environmental concerns. Not the same as tx-hays-highlander-san-marcos (blocked). Most facts here come from search summaries; only W.Media was opened."
+    "notes": "96-acre site at 2955 Francis Harris Lane, outside San Marcos and New Braunfels city limits and ETJs, straddling Hays and Guadalupe counties (Community Impact 2025-05-21, 1.2 GW total); county set to Guadalupe because the data center building falls there per Community Impact; W.Media says Hays. Texas Standard/KUT (2025-06-09) said construction timing was unclear; W.Media (2025-11-19) reports groundbreaking from a CloudBurst LinkedIn post, first 50 MW phase targeted Q4 2026, Energy Transfer gas supply for an on-site plant. Building stage rests on that one report. The KUT 2026-02-18 San Marcos council denial was Highlander SM One LLC's 200-acre proposal (record tx-hays-highlander-san-marcos), not CloudBurst, so that opposition entry was removed on audit 2026-11-29."
   },
   {
     "id": "tx-liberty-barupon-lamp",
@@ -10278,7 +10252,7 @@
       {
         "what": "Liberty County sought enforcement over construction without permits; residents raised water and TCEQ notice concerns",
         "source": "https://www.thevindicator.com/article/2867,liberty-county-says-not-so-fast-to-accidental-data-center",
-        "date": null
+        "date": "2026-05-22"
       }
     ],
     "scrutiny": [],
@@ -10294,7 +10268,7 @@
         "title": "Liberty County says not so fast to accidental data center",
         "outlet": "The Vindicator",
         "url": "https://www.thevindicator.com/article/2867,liberty-county-says-not-so-fast-to-accidental-data-center",
-        "date": null,
+        "date": "2026-05-22",
         "tone": "bad"
       },
       {
@@ -10336,10 +10310,10 @@
     "metrics": {
       "power_mw": {
         "value": 100,
-        "unit": "MW (up to 100 MW; 200 MW expansion planned 2030+)",
+        "unit": "MW",
         "kind": "real",
-        "source": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000041/cifr-20260630.htm",
-        "date": "2026-08-04"
+        "source": "https://thenextweb.com/news/cipher-digital-810m-junk-bond-amazon-data-center-texas",
+        "date": "2026-06-08"
       }
     },
     "transparency": {
@@ -10375,7 +10349,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "West of the city of Andrews, 250 acres; June 2026 Cipher bought 220 more acres next door for a second phase (search summaries). Stingray Compute LLC issued $810M senior secured notes 2026-06-15 to fund the facility (Cipher 10-Q filed 2026-08-04); 15-year triple-net Amazon lease with no termination for convenience (TNW, 2026-06-08). Energization expected H1 2026 per the 10-K; actual in-service date not read. Lead said county unknown; Andrews County from TNW."
+    "notes": "West of the city of Andrews, 250 acres; June 2026 Cipher bought 220 more acres next door for a second phase (search summaries). Stingray Compute LLC issued $810M senior secured notes 2026-06-15 to fund the facility (Cipher 10-Q filed 2026-08-04); 15-year triple-net Amazon lease with no termination for convenience (TNW, 2026-06-08). Energization expected H1 2026 per the 10-K; actual in-service date not read. Lead said county unknown; Andrews County from TNW. Audit 2026-11-29: the Cipher 10-Q confirms the $810.0M Stingray Compute 2031 senior secured notes but its text does not state the MW or name Amazon, so power_mw is re-sourced to The Next Web (2026-06-08: 100 MW, Andrews County, 15-year Amazon lease)."
   },
   {
     "id": "tx-potter-zone-frontier-hst",
@@ -10398,6 +10372,13 @@
         "kind": "real",
         "source": "https://www.sec.gov/Archives/edgar/data/0001956741/000121390026105332/ea0306953-8k_zone.htm",
         "date": "2026-09-24"
+      },
+      "power_mw": {
+        "value": 200,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://w.media/zone-frontier-leases-land-for-up-to-500-mw-texas-data-center-campus/",
+        "date": "2026-09-29"
       }
     },
     "transparency": {
@@ -10424,7 +10405,7 @@
         "title": "Zone Frontier leases land for up to 500 MW Texas data center campus",
         "outlet": "W.Media",
         "url": "https://w.media/zone-frontier-leases-land-for-up-to-500-mw-texas-data-center-campus/",
-        "date": null,
+        "date": "2026-09-29",
         "tone": "neutral"
       }
     ],
@@ -10433,6 +10414,6 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Found while re-checking lead tx-potter-randall-unnamed-paxton; this is not one of the unnamed developments in that lead. Zone Frontier subsidiary signed a 30-year ground lease (two 10-year extensions) with GKC Operating LLC on 2026-09-24 (company 8-K), purchase option reported at $100,000/acre before on-site generation operates, $135,000/acre after. Surrounds SPS's existing Potter County 345 kV substation (SPP region). Campus starts at 200 MW, could exceed 500 MW (company press release as relayed by W.Media; not read in primary). Long-term water supply tied to lease. Rent starts only when construction starts; construction must start within 4 years. 8-K details come from search summaries; the filing itself was not opened."
+    "notes": "Found while re-checking lead tx-potter-randall-unnamed-paxton; this is not one of the unnamed developments in that lead. 8-K opened 2026-11-29: Zone Frontier Inc. (NYSE American: ZONE) subsidiary signed a ground lease on 2026-09-24 with GKC Operating, LLC covering about 4,077 acres in Potter County for 'the Company's West Texas data center campus'; initial 30 years plus two 10-year extensions; option to buy the data center area at $100,000/acre before on-site generation reaches commercial operation, $135,000/acre after; lease commencement conditioned on utility commitments for at least 200 MW of firm service; HST Technologies named as AI infrastructure platform provider; space for solar and batteries. The 8-K states no project capacity; power_mw 200 is sourced to W.Media (2026-09-29: initial capacity 200 MW, potential beyond 500 MW). Location around SPS's Potter County 345 kV substation comes from earlier search summaries (not re-verified)."
   }
 ]

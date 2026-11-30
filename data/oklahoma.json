@@ -1071,7 +1071,7 @@
       {
         "what": "Resident protests and three citizen initiative petitions (172 valid signatures needed); council vote delayed five times",
         "source": "https://www.news9.com/data-centers-in-oklahoma/youve-dragged-your-feet-piedmont-delays-data-center-vote-for-fifth-time",
-        "date": null
+        "date": "2026-09-28"
       }
     ],
     "scrutiny": [],
@@ -1087,7 +1087,7 @@
         "title": "Piedmont Oklahoma data center Open Sky",
         "outlet": "News 9",
         "url": "https://www.news9.com/data-centers-in-oklahoma/piedmont-oklahoma-data-center-open-sky",
-        "date": null,
+        "date": "2026-09-18",
         "tone": "neutral"
       }
     ],
@@ -1150,17 +1150,17 @@
     "notes": "About 640 acres, about 19 buildings, Piedmont (News 9, 2026-10-27; location is Piedmont, not Yukon as the old lead said, near Frisco Rd). Council approved an amended master design statement 2026-10-26 and sent it back to Planning and Zoning; special P&Z meeting set 2026-11-17, then back to council. MW and investment not stated. County Canadian assumed, not parcel-verified. Replaces lead ok-canadian-beltline-yukon."
   },
   {
-    "id": "ok-grady-aligned-amber",
-    "name": "Aligned Data Centers Amber campus",
-    "owner": "Aligned Data Centers",
+    "id": "ok-wagoner-beale-atlas",
+    "name": "Project Atlas (Coweta)",
+    "owner": "Beale Infrastructure",
     "operator": null,
     "tier": "large",
     "state": "OK",
-    "county": "Grady County",
-    "town": "Amber",
+    "county": "Wagoner County",
+    "town": "Coweta",
     "lat": null,
     "lng": null,
-    "stage": "announced",
+    "stage": "cancelled",
     "announced": null,
     "confidence": "medium",
     "metrics": {},
@@ -1177,73 +1177,9 @@
     "official_statements": [],
     "opposition": [
       {
-        "what": "Neighboring landowners organized over water, noise, lighting, agriculture",
-        "source": "https://www.news9.com/grady-county-landowners-raise-concerns-over-proposed-data-center",
-        "date": null
-      }
-    ],
-    "scrutiny": [],
-    "news": [
-      {
-        "title": "Grady County landowners raise concerns over proposed data center",
-        "outlet": "News 9",
-        "url": "https://www.news9.com/grady-county-landowners-raise-concerns-over-proposed-data-center",
-        "date": null,
-        "tone": "neutral"
-      },
-      {
-        "title": "Grady County commissioners special meeting data center",
-        "outlet": "News 9",
-        "url": "https://www.news9.com/data-centers-in-oklahoma/grady-county-commissioners-special-meeting-data-center-oklahoma",
-        "date": null,
-        "tone": "neutral"
-      },
-      {
-        "title": "This rural Oklahoma town doesn't want a data center. It may not be able to stop the project",
-        "outlet": "Planetizen (aggregated)",
-        "url": "https://www.planetizen.com/news/2026/09/138510-rural-oklahoma-town-doesnt-want-data-center-it-may-not-be-able-stop-project",
-        "date": "2026-09-01",
-        "tone": "neutral"
-      }
-    ],
-    "contacts": [],
-    "checked": {
-      "metrics": "2026-11-29",
-      "news": "2026-11-29"
-    },
-    "notes": "Aligned bought about 800-850 acres half a mile outside Amber (about $17 million, late July 2026 per search summaries), up to 10 buildings, early planning, no construction. County commissioners said in September 2026 they have no jurisdiction; Amber is considering annexing 2,500+ acres including the site. Aligned says closed-loop cooling. MW not stated. Article dates not all read: planetizen date is month only (Sept 2026). Two of three sources are News 9 (same outlet) and the third is an aggregator, so confidence is medium at best."
-  },
-  {
-    "id": "ok-wagoner-beale-atlas",
-    "name": "Project Atlas (Coweta)",
-    "owner": "Beale Infrastructure",
-    "operator": null,
-    "tier": "large",
-    "state": "OK",
-    "county": "Wagoner County",
-    "town": "Coweta",
-    "lat": null,
-    "lng": null,
-    "stage": "cancelled",
-    "announced": null,
-    "confidence": "high",
-    "metrics": {},
-    "transparency": {
-      "power_use": "not_asked",
-      "water_use": "not_asked",
-      "power_source": "not_asked",
-      "tax_break_size": "not_asked",
-      "jobs_promised_vs_actual": "not_asked",
-      "noise_tests": "not_asked",
-      "air_permits": "not_asked",
-      "community_deal": "not_asked"
-    },
-    "official_statements": [],
-    "opposition": [
-      {
-        "what": "Coweta city commission denied rezoning 4-1",
+        "what": "Coweta Planning Commission voted 4-1 to recommend denying the rezoning (city council had the final say)",
         "source": "https://www.okenergytoday.com/2026/01/zoning-denied-for-proposed-coweta-data-center",
-        "date": null
+        "date": "2026-01-20"
       }
     ],
     "scrutiny": [],
@@ -1266,7 +1202,7 @@
         "title": "Zoning denied for proposed Coweta data center",
         "outlet": "OK Energy Today",
         "url": "https://www.okenergytoday.com/2026/01/zoning-denied-for-proposed-coweta-data-center",
-        "date": null,
+        "date": "2026-01-20",
         "tone": "good"
       },
       {
@@ -1280,8 +1216,9 @@
     "contacts": [],
     "checked": {
       "metrics": "2026-11-29",
-      "news": "2026-11-29"
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
     },
-    "notes": "About 270 acres (Baxtel says 235) near 16192 State Hwy 51B, Coweta, about 30 miles southeast of Tulsa. City commissioners denied rezoning 4-1 in January 2026 (lead says Jan 19); Beale withdrew 2026-03-30, no reason given, and said it will look for another Oklahoma site. Construction Review headline calls it a proposed $800M project (not read). Cancelled records stay as public record."
+    "notes": "About 270 acres between Highways 72 and 51-B near 16192 State Hwy 51B, Coweta, about 30 miles southeast of Tulsa (OK Energy Today, Tulsa Flyer). The Coweta Planning Commission (not the city council) voted 4-1 in January 2026 to recommend denial; the council vote was delayed several times at Beale's request; Beale withdrew 2026-03-30, no reason given, and said it will look elsewhere in Oklahoma (Tulsa Flyer). Construction Review headline calls it a proposed $800M project (not read). Cancelled records stay as public record."
   }
 ]

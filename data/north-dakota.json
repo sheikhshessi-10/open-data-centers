@@ -777,6 +777,11 @@
         "text": "Governor Burgum announced FX Solutions would build, and Atlas Power own and operate, a data center west of Williston: 240 MW first phase, planned growth to 500 then 700 MW, $1.9 billion, 77 acres.",
         "source": "https://www.governor.nd.gov/news/burgum-one-worlds-largest-data-centers-locate-williston-area-industry-targets-growth-nd",
         "date": "2022-01-26"
+      },
+      {
+        "text": "City of Williston staff report on the Fighting Pike data center (March 2025): 'The Atlas Power facility in Williams County is a cryptocurrency mine.'",
+        "source": "https://cms3.revize.com/revize/williston/Staff%20Report_FP_20250310_Final.pdf",
+        "date": "2025-03-10"
       }
     ],
     "opposition": [],
@@ -837,7 +842,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Promoted from lead nd-williams-atlas-power-williston. Official source is the Governor's 2022 release. Valley News Live (2026-08-27) lists Atlas Power Williston as operational at 700 MW in Williams County; that is the only current source for 'running' and for the 700 MW figure, so the 240 MW first-phase number is kept as the sourced metric. Crypto and HPC hosting by trade reports. Possibly related to Critical Data House's Fighting Pike campus (trackers say it is phase 2 of an adjacent site); not confirmed."
+    "notes": "Promoted from lead nd-williams-atlas-power-williston. Verified 2026-11-29: Governor's release (2022-01-26) says $1.9B multiyear project, 77-acre site west of Williston, phase one 240 MW, later 500 then 700 MW, two-year construction, sitework started January 2022. The City of Williston's March 2025 staff report calls the Atlas Power facility in Williams County an existing cryptocurrency mine, which supports stage running. Valley News Live (2026-08-27) lists it as operational at 700 MW but credits the US Data Center Map (tracker), so the 240 MW phase-one figure stays as the sourced metric. Possibly related to Critical Data House's Fighting Pike campus per trackers; not confirmed."
   },
   {
     "operator": null,
@@ -886,17 +891,17 @@
     "state": "ND",
     "county": "Williams County",
     "town": "Williston",
-    "stage": "building",
-    "announced": null,
-    "confidence": "medium",
+    "stage": "announced",
+    "announced": "2025-03-10",
+    "confidence": "high",
     "metrics": {
       "investment_usd": null,
       "power_mw": {
-        "value": 455,
-        "unit": "MW (seven buildings of about 65 MW)",
-        "kind": "estimate",
-        "source": "https://www.valleynewslive.com/2026/08/27/where-north-dakotas-data-centers-stand-26-facilities-tracked-statewide/",
-        "date": "2026-08-27"
+        "value": 510,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://cms3.revize.com/revize/williston/Staff%20Report_FP_20250310_Final.pdf",
+        "date": "2025-03-10"
       },
       "water_use": null,
       "power_source": null,
@@ -914,6 +919,6 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Promoted from lead nd-williams-critical-data-house-williston. Two news sources (Valley News Live 2026-08-27; DatacenterDynamics, date not read) plus a City of Williston staff report. Search summaries give: 455 MW, seven buildings, 300+ acres at US-2 and 56th St NW (city report says over 400 acres), Building 1 under construction per Baxtel (tracker, not used as a source). Stage building is from Valley News Live ('being built in multiple phases'); trackers disagree (planned vs under construction). Resident noise lawsuit reported in Minot Daily News 2026-05, unclear if tied to this developer. DCD article returned 403 on fetch."
+    "notes": "Promoted from lead nd-williams-critical-data-house-williston. Verified 2026-11-29 against the City of Williston staff report (P&Z public hearing item 6C, MyGov #25-000032, March 2025): applicant Critical Data Housing, LLC; owners of record Citation Northstar Center and Yam Capital LLC; property 510.91 acres (project site 'over 400 acres') southwest of US 2 and the US 85 Bypass, City of Williston, Williams County; seven buildings in three phases; power at the end of each phase 130 MW, 300 MW, 510 MW (power_mw now 510 from this official report); Building 1 operational by end of 2026, buildout by 2031; Phase 1 on an existing 115 kV MWEC line, later phases need a new 345 kV line sited by the ND PSC; about 16.4M gallons/yr water at buildout. DCD (date not read, fetch 403) and Valley News Live (2026-08-27) report 455 MW, which may be a later revision; the 510 vs 455 conflict is unresolved. Valley News Live says 'being built in multiple phases' but credits the US Data Center Map (a tracker) for its list, so stage is set back to announced until a permit, approval or construction report is found.Resident noise lawsuit reported in Minot Daily News 2026-05, unclear if tied to this developer."
   }
 ]

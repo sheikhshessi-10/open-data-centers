@@ -909,6 +909,13 @@
         "url": "https://scdailygazette.com/2026/08/27/spartanburg-data-center-not-subject-to-public-power-plant-rules-sc-regulators-rule/",
         "date": "2026-08-27",
         "tone": "neutral"
+      },
+      {
+        "title": "Proposed Spartanburg data center project appeals after county rejects application",
+        "outlet": "The Post and Courier",
+        "url": "https://www.postandcourier.com/spartanburg/news/spartanburg-data-center-300-jones-road-appeal-moratorium/article_63dc64e8-55ad-426d-9f17-79a2a0a8b136.html",
+        "date": "2026-08-24",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
@@ -916,6 +923,6 @@
       "metrics": "2026-10-15",
       "news": "2026-11-29"
     },
-    "notes": "Greenidge (now Vulcan Infrastructure & Power) sold its 152-acre Spartanburg property and its right to 60 MW of electrical service to an affiliate of The Lightstone Group and LightHouse Data Centers on 2025-12-11 for $18M cash plus up to $18M more ($180,000 per extra MW delivered by 2030). The property-holding company is named '300 Jones Road LLC'. Greenidge ran a bitcoin mine there (hosting for NYDIG from 2023). Probably the bitcoin site whose new data center permit set off Spartanburg County's 2026 moratorium (lead sc-spartanburg-bitcoin-site-redevelopment), not confirmed. Merges lead sc-spartanburg-greenidge-lsc-plant."
+    "notes": "Greenidge (now Vulcan Infrastructure & Power) sold its 152-acre Spartanburg property and its right to 60 MW of electrical service to an affiliate of The Lightstone Group and LightHouse Data Centers on 2025-12-11 for $18M cash plus up to $18M more ($180,000 per extra MW delivered by 2030). The property-holding company is named '300 Jones Road LLC'. Greenidge ran a bitcoin mine there (hosting for NYDIG from 2023). Post and Courier (2026-08-24): the Lightstone Group's 300 Jones Road data center, 'then referred to as Project Lighthouse', is what prompted Spartanburg County Council to vote for a moratorium; council delayed the moratorium's third reading on Aug 17, 2026. Merges lead sc-spartanburg-bitcoin-site-redevelopment. Merges lead sc-spartanburg-greenidge-lsc-plant."
   }
 ]

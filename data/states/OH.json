@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -278,6 +279,141 @@
       "status": "in effect",
       "source": "https://mercercountyoutlook.net/2026/10/12/city-of-wapakoneta-update-on-potential-data-center/",
       "date": "2026-10-12"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Trenton (Butler County)",
+      "what": "Issue 17: city charter amendment limiting new data centers to 25 MW.",
+      "vote_date": "2026-11-03",
+      "result": "passed, about 80% yes",
+      "source": "https://www.wcpo.com/news/local-news/in-your-community/butler-county/trenton-voters-approve-issue-17-limiting-new-data-centers-to-25-megawatts"
+    },
+    {
+      "place": "Conneaut (Ashtabula County)",
+      "what": "Amendment prohibiting data centers (above 25 MW per Venable).",
+      "vote_date": "2026-11-03",
+      "result": "passed, nearly 3 to 1",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Defiance (Defiance County)",
+      "what": "Charter amendment prohibiting data centers (above 25 MW per Venable).",
+      "vote_date": "2026-11-03",
+      "result": "passed, 65% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Sunbury (Delaware County)",
+      "what": "Charter amendment prohibiting data centers (above 25 MW per Venable).",
+      "vote_date": "2026-11-03",
+      "result": "passed, 79% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Oregon (Lucas County)",
+      "what": "Ordinance prohibiting construction of new data centers (above 25 MW per Venable).",
+      "vote_date": "2026-11-03",
+      "result": "passed, 61% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Granville (Licking County)",
+      "what": "Charter amendment prohibiting new data centers in village limits.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 84% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Pataskala (Licking County)",
+      "what": "Charter amendment prohibiting large-scale data centers.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 74% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Hubbard (Trumbull County)",
+      "what": "Ordinance banning data centers in city limits.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 77% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Urbana (Champaign County)",
+      "what": "Data center ban; exempts facilities owned by and serving a single enterprise with peak load under 7.5 MW (Inside Global Tech).",
+      "vote_date": "2026-11-03",
+      "result": "passed, 77% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Piqua (Miami County)",
+      "what": "Charter amendment banning construction of new data centers.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 67% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Upper Sandusky (Wyandot County)",
+      "what": "Charter amendment banning data centers.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 77% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Grove City (Franklin County)",
+      "what": "Issue 28: charter amendment requiring a public vote on projects of 50+ contiguous acres, 20+ MW peak demand or 500,000+ gallons of water a day, with community-impact standards.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 55% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Perry (Lake County)",
+      "what": "Issue 16: citizen-initiated rule requiring hyperscale data center developers seeking tax abatements, PILOTs or other incentives to post financial guarantees (bond) and meet noise limits.",
+      "vote_date": "2026-11-03",
+      "result": "passed, nearly 9 to 1",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Wilmington (Clinton County)",
+      "what": "Four referendums on council ordinances rezoning about 545-550 acres from rural residential to light industrial for data centers.",
+      "vote_date": "2026-11-03",
+      "result": "rezonings rejected (voters overturned them), about 80%",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Ashville (Pickaway County)",
+      "what": "Referendum on council-approved term summary with EdgeConneX for two data center buildings and a behind-the-meter gas plant (Resolution 06-2026).",
+      "vote_date": "2026-11-03",
+      "result": "rejected, 82% against",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Monroe Township (Adams County)",
+      "what": "Township zoning plan for unincorporated land, preserving rural and agricultural character.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 60% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Sprigg Township (Adams County)",
+      "what": "Township zoning plan for unincorporated land, similar to Monroe Township's.",
+      "vote_date": "2026-11-03",
+      "result": "passed, 53% yes",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Monroeville (Huron County)",
+      "what": "Non-binding advisory question on allowing data centers (enacts no rules).",
+      "vote_date": "2026-11-03",
+      "result": "rejected, nearly 9 to 1 against data centers",
+      "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/"
+    },
+    {
+      "place": "Ohio (statewide count of local measures)",
+      "what": "Ohio had 21 of the 41 local data center measures decided nationwide on Nov 3, 2026; 40 of 41 nationwide favored limits on data center development (also Ballotpedia, https://news.ballotpedia.org/?p=52198).",
+      "vote_date": "2026-11-03",
+      "result": "limits side won all Ohio measures listed above",
+      "source": "https://www.insideglobaltech.com/2026/11/25/november-2026-local-ballot-measures-address-data-center-development/"
     }
   ]
 }

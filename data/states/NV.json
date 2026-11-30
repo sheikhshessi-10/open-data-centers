@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "laws_and_bills": "2026-10-15",
     "local_rules": "2026-10-15",
-    "dockets": "2026-10-15"
+    "dockets": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -229,6 +230,15 @@
       "status": "in effect",
       "source": "https://pvtimes.com/news/nevada-lawmakers-could-hit-pause-on-data-centers-end-their-tax-breaks-190004/",
       "date": "2026-09-02"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Boulder City (Clark County)",
+      "what": "Question 1: would have added data centers as an approved use in the Eldorado Valley Transfer Area.",
+      "vote_date": "2026-11-03",
+      "result": "failed",
+      "source": "https://news.ballotpedia.org/?p=52198"
     }
   ]
 }

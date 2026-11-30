@@ -121,6 +121,14 @@
       "status": "in effect",
       "source": "https://washingtonstatestandard.com/2026/09/09/repub/oregon-governor-pauses-data-centers-on-state-land/",
       "date": "2026-09-09"
+    },
+    {
+      "place": "Morrow County",
+      "type": "zoning",
+      "what": "Planning director at the Governor's Data Center Advisory Committee (Apr 24, 2026): 10 data center campuses approved, 1 under review; a 1,300-acre data center overlay and a 300-acre data center overlay near Boardman, plus the Exascale Data Center Overlay at Boardman Airport. Data centers are an outright use with Type 2 administrative site plan review; the county has not adopted a conditional use permit for them; non-industrial land needs a rezone ('land swap') with a Limited Use Overlay.",
+      "status": "in effect",
+      "source": "https://www.oregon.gov/energy/get-involved/Documents/2026-04-24-2-Tamra-Mabbott-Morrow-County-DCAC-Presentation.pdf",
+      "date": "2026-04-24"
     }
   ]
 }

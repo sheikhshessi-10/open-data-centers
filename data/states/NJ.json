@@ -3,7 +3,8 @@
   "checked": {
     "incentives": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -87,6 +88,15 @@
       "status": "pending",
       "source": "https://njbiz.com/nj-data-center-energy-water-reporting-law/",
       "date": "2026-08-27"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Downe Township (Cumberland County)",
+      "what": "Non-binding advisory question; voters expressed support for limits / opposition to permitting data centers.",
+      "vote_date": "2026-11-03",
+      "result": "limits side won (non-binding)",
+      "source": "https://www.insideglobaltech.com/2026/11/25/november-2026-local-ballot-measures-address-data-center-development/"
     }
   ]
 }

@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -199,6 +200,23 @@
       "status": "in force",
       "source": "https://www.wusf.org/politics-issues/2026-10-14/data-centers-prohibited-under-st-petersburg-city-code",
       "date": "2026-10-14"
+    },
+    {
+      "place": "St. Johns County",
+      "type": "moratorium",
+      "what": "Commissioners unanimously approved a one-year moratorium on large-scale data centers (expires Oct 31, 2027) to study utility and infrastructure effects; no active data center applications. Size threshold not stated in the article.",
+      "status": "in effect",
+      "source": "https://jaxtoday.org/2026/11/03/st-johns-data-centers-2/",
+      "date": "2026-11-03"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Edgewater (Volusia County)",
+      "what": "Charter amendment barring new data centers from being approved, built, expanded or operated.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
     }
   ]
 }

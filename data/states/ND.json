@@ -3,7 +3,8 @@
   "checked": {
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -58,6 +59,22 @@
       "status": "repealed",
       "source": "https://www.valleynewslive.com/2026/07/13/applied-digital-expands-north-dakota-eyes-oliver-county-third-data-center/",
       "date": "2026-07-13"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Harwood (Cass County)",
+      "what": "Industrial Development Review Requirements Initiative: would have required review of certain developments, including data centers. The only Nov 3 measure nationwide where the limits side lost.",
+      "vote_date": "2026-11-03",
+      "result": "failed",
+      "source": "https://news.ballotpedia.org/?p=52198"
+    },
+    {
+      "place": "Mandan (Morton County)",
+      "what": "Measure 1: would prohibit large-scale and multiple data centers with combined electrical demand of 25 MW or more.",
+      "vote_date": "2026-12-15",
+      "result": null,
+      "source": "https://news.ballotpedia.org/?p=52614"
     }
   ]
 }

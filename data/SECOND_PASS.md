@@ -1,5 +1,16 @@
 # What the national sweeps still miss
 
+## Status 2026-11-29 (after waves 4 to 7)
+1,135 sites, 470 exact pins, 266 open leads (236 re-checked since 2026-10-28; 30 never re-checked). Waves 4-7 added Amazon's Northern Virginia campuses (EPA ECHO), AI lab and neocloud sites, colocation, crypto mines, ~240 lead re-checks, November 2026 stage changes and Nov 3 ballot results, and a source audit of every site added in waves 5-6 (4 demoted to leads).
+
+### Still open
+- **Leads never re-checked (30):** mostly AZ, ID, MT, CO, UT, WY, CA (San Jose addresses), NJ, FL, KY (DartPoints Lexington), LA (Corps permit MVK-2025-00553), PA (Somerton). Drop candidates: mt-silver-bow-cryptowatt-butte, mt-missoula-bonner-crypto-2017, wa-chelan-yahoo-wenatchee, ks-jefferson-crypto-colo-mclouth.
+- **Pins:** 665 sites have no exact pin; most have no street address in any source yet. Start with the largest by power_mw (Fermi, Creekstone, Berry Hill, Heartland).
+- **Per-site news, pushback, before/after:** never checked for most sites outside LA and MS (see coverage.py).
+- **Policy items not yet sourced:** NC Guilford and Chowan moratoria, MN Brown County, IL McHenry/Lee/Alton, OK Broken Arrow, AL Prichard, AK Petersburg, WA Yakima County, HI County Bill 170, PA Sen. Baker bill, GA PSC race, OH 25 MW constitutional amendment, Phoenix 2025 ordinance; federal items (BAAJA, Hawley) have no home file.
+- **Open questions:** Microsoft Cheyenne's three new campuses (FERC ER27-634, locations redacted); Savannah River Site 1 GW (no county yet); Verrus Mill Creek Salem OR (one outlet); the KVUE East Texas cancellation; Fleet vs Tract Peru Shelf/Peru Ridge; stages for ma-hampden-chestnutriver-holyoke (Holyoke ban) and sd-minnehaha-gemini-sioux-falls (petition); Deep Atomic INL (no county).
+
+## Earlier notes (2026-10-15, some lines now done)
 Three national sweeps ran on 2026-10-15 (pass 1: 655 sites; pass 2: 826; pass 3: 921 sites, 434 open leads, 391 exact pins). Pass 3 went company by company (colocation 10-Ks and location pages, crypto miners' SEC filings, Google/Meta/Microsoft location lists) and filled policy sections for 18 states.
 
 ## Still open after pass 3

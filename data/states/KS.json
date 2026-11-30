@@ -4,7 +4,7 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "local_rules": "2026-10-15",
-    "ballot_measures": "2026-10-15",
+    "ballot_measures": "2026-11-29",
     "laws_and_bills": "2026-10-15"
   },
   "incentives": [
@@ -142,10 +142,24 @@
   "ballot_measures": [
     {
       "place": "Emporia (city)",
-      "what": "Citizen-initiated ordinance to ban high-impact data centers in Emporia (petition validated July 2026; court ordered it onto the ballot).",
-      "vote_date": "2026-11",
-      "result": null,
+      "what": "Citizen-initiated ordinance banning 'High Impact Data Centers' (peak load over 10 MW or daily water draw over 100,000 gallons) and certain battery storage (petition validated July 2026; court ordered it onto the ballot). Result: Venable 2026-11-04 (https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions); definition: Inside Global Tech 2026-11-25 (https://www.insideglobaltech.com/2026/11/25/november-2026-local-ballot-measures-address-data-center-development/).",
+      "vote_date": "2026-11-03",
+      "result": "passed",
       "source": "https://www.ksn.com/news/state-regional/lyon-county-judge-orders-emporia-data-center-ban-on-ballot/amp/"
+    },
+    {
+      "place": "Ottawa (Franklin County)",
+      "what": "Bans data centers using more than 25 MW in city limits.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "El Dorado (Butler County)",
+      "what": "Bars 'High Impact Data Centers' (peak load over 10 MW or daily water draw over 100,000 gallons) and Type 2/3 battery storage.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.insideglobaltech.com/2026/11/25/november-2026-local-ballot-measures-address-data-center-development/"
     }
   ]
 }

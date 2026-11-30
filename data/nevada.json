@@ -1007,7 +1007,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "On Peru Drive in TRIC; Fleet has broken ground. Peru Ridge and adjacent Peru Shelf total 1,200 acres and could support an additional 1,040 MW (Peru Shelf not a separate record). Fleet's $10B construction figure covers both TRIC campuses (South Valley is nv-storey-fleet-south-valley). Reading 'PR RNO' as Peru Ridge and 'SV RNO' as South Valley in PUCN 26-05027 is our inference from the names."
+    "notes": "On Peru Drive in TRIC; Fleet has broken ground. Peru Ridge and adjacent Peru Shelf total 1,200 acres and could support an additional 1,040 MW (Peru Shelf is now its own record, nv-storey-tract-peru-shelf: Tract's projects page, read 2026-11-29, lists Peru Ridge at 517 acres / 230 MW and Peru Shelf at 686 acres / 810 MW as separate parks). Fleet's $10B construction figure covers both TRIC campuses (South Valley is nv-storey-fleet-south-valley). Reading 'PR RNO' as Peru Ridge and 'SV RNO' as South Valley in PUCN 26-05027 is our inference from the names."
   },
   {
     "id": "nv-lyon-microsoft-silver-springs",
@@ -1262,82 +1262,6 @@
     "notes": "Promoted from lead nv-clark-novva-las-vegas. Novva press release (Sept 2022): 275,000 sq ft, 20-acre campus, work began Oct 2021, opening expected late 2023. Whether it is running today is not confirmed by an official source (a tracker says operating 2025, not used). PUCN docket 26-05029 (filed 2026-05-29) covers Novva Las Vegas LLC and Proton NLV LLC for planned data centers in Las Vegas and North Las Vegas; MW of the agreement not read, so it may cover a second phase or campus (Novva also bought about 205 acres in Apex per DCD, not confirmed here). Stage kept at building until a source says running."
   },
   {
-    "id": "nv-washoe-amazon-sparks",
-    "name": "Amazon Data Services Sparks data centers",
-    "owner": "Amazon (Amazon Data Services)",
-    "operator": null,
-    "tier": "large",
-    "state": "NV",
-    "county": "Washoe County",
-    "town": "Sparks",
-    "lat": null,
-    "lng": null,
-    "stage": "announced",
-    "announced": null,
-    "confidence": "medium",
-    "metrics": {
-      "investment_usd": null,
-      "power_mw": null,
-      "water_use": null,
-      "power_source": null,
-      "cooling_type": null,
-      "jobs_promised_build": null,
-      "jobs_promised_perm": null,
-      "jobs_actual": null,
-      "tax_break": null,
-      "local_tax_paid": null,
-      "community_deal": null,
-      "utility": {
-        "value": "Sierra Pacific Power (NV Energy): Large Load Electric Service Agreement with Amazon Data Services, Inc. for future data center facilities in Sparks, plus a high-voltage distribution agreement",
-        "unit": "text",
-        "kind": "real",
-        "source": "https://pucweb1.state.nv.us/puc2/Dktinfo.aspx?Util=All",
-        "date": "2026-05-29"
-      },
-      "acres": null
-    },
-    "transparency": {
-      "power_use": "not_asked",
-      "water_use": "not_asked",
-      "power_source": "not_asked",
-      "tax_break_size": "not_asked",
-      "jobs_promised_vs_actual": "not_asked",
-      "noise_tests": "not_asked",
-      "air_permits": "not_asked",
-      "community_deal": "not_asked"
-    },
-    "official_statements": [
-      {
-        "text": "Sierra Pacific Power asked the PUCN to approve a Large Load Electric Service Agreement with Amazon Data Services, Inc. (docket 26-05026).",
-        "source": "https://pucweb1.state.nv.us/puc2/Dktinfo.aspx?Util=All",
-        "date": "2026-05-29"
-      }
-    ],
-    "opposition": [],
-    "scrutiny": [],
-    "news": [
-      {
-        "title": "NV Energy seeks large-load approvals for AWS, Prologis, Novva, and Fleet data centers",
-        "outlet": "New Project Media",
-        "url": "https://newprojectmedia.com/origination-nv-energy-seeks-large-load-approvals-for-aws-prologis-novva-and-fleet-data-centers/",
-        "date": "2026-05-28",
-        "tone": "neutral"
-      },
-      {
-        "title": "Amazon turns to geothermal, solar and storage to power Nevada data center growth",
-        "outlet": "Power Engineering",
-        "url": "https://www.power-eng.com/renewables/geothermal/amazon-turns-to-geothermal-solar-and-storage-to-power-nevada-data-center-growth/",
-        "date": "2026-05-12",
-        "tone": "neutral"
-      }
-    ],
-    "contacts": [],
-    "checked": {
-      "metrics": "2026-11-29"
-    },
-    "notes": "Promoted from lead nv-unknown-amazon-data-services (PUCN docket 26-05026, filed 2026-05-29). Location Sparks (Washoe County) comes from the New Project Media summary of the application, not the docket page itself. MW of the agreement not public in what was read. Amazon announced 700 MW of new geothermal, solar and storage for its Reno-area data centers (May 2026). No separate Amazon facility announcement or address found. Check Sparks/Washoe permits next."
-  },
-  {
     "id": "nv-storey-tract-virginia-highlands-park",
     "name": "Tract Virginia Highlands Technology Park",
     "owner": "Tract (Tract Capital Management)",
@@ -1474,67 +1398,6 @@
     "notes": "Promoted from lead nv-lyon-tract-silver-springs. Tract release (2025-09-17): about 1,060 acres at US 50 and USA Parkway, after a county rezoning and development agreement; up to 1.6 GW, initial 700 MW under utility study; no tenant named. Tract's projects page lists it as Sapphire, 1,063 acres, 700 MW (https://www.tract.com/projects/). Land developer, so stage is announced. Not the same as Microsoft Silver Springs (nv-lyon-microsoft-silver-springs, different owner)."
   },
   {
-    "id": "nv-clark-copia-bergen",
-    "name": "Bergen Data Center (Copia Digital)",
-    "owner": "Copia Power (Copia Digital, LLC)",
-    "operator": null,
-    "tier": "large",
-    "state": "NV",
-    "county": "Clark County",
-    "town": null,
-    "lat": null,
-    "lng": null,
-    "stage": "announced",
-    "announced": null,
-    "confidence": "medium",
-    "metrics": {
-      "investment_usd": null,
-      "power_mw": null,
-      "water_use": null,
-      "power_source": null,
-      "cooling_type": null,
-      "jobs_promised_build": null,
-      "jobs_promised_perm": null,
-      "jobs_actual": null,
-      "tax_break": null,
-      "local_tax_paid": null,
-      "community_deal": null,
-      "utility": null,
-      "acres": {
-        "value": 744,
-        "unit": "acres",
-        "kind": "estimate",
-        "source": "https://morethanjustparks.com/data-center-tracker/bergen-data-center-copia-digital-blm-las-vegas-field-office-nv--3de94e13-8dc8-49c6-9a64-490868c447d0",
-        "date": "2026-11-13"
-      }
-    },
-    "transparency": {
-      "power_use": "not_asked",
-      "water_use": "not_asked",
-      "power_source": "not_asked",
-      "tax_break_size": "not_asked",
-      "jobs_promised_vs_actual": "not_asked",
-      "noise_tests": "not_asked",
-      "air_permits": "not_asked",
-      "community_deal": "not_asked"
-    },
-    "official_statements": [
-      {
-        "text": "Copia Digital, LLC filed notice of a federal application for the Bergen Data Center Transmission Line Project (docket 26-01035).",
-        "source": "https://pucweb1.state.nv.us/puc2/Dktinfo.aspx?Util=All",
-        "date": "2026-01-27"
-      }
-    ],
-    "opposition": [],
-    "scrutiny": [],
-    "news": [],
-    "contacts": [],
-    "checked": {
-      "metrics": "2026-11-29"
-    },
-    "notes": "Promoted from lead nv-unknown-copia-bergen. PUCN docket 26-01035 (filed 2026-01-27) is Copia Digital's notice of the 'Bergen Data Center Transmission Line Project' (two lines up to 500 kV, about 0.85 mile). BLM Las Vegas Field Office right-of-way application (case NVNV106760478, pending since Nov 2025, 744 acres, Clark County, north of Las Vegas) per the Public Lands Intelligence tracker, which cites BLM records (https://mlrs.blm.gov/s/global-search/NVNV106760478, not opened). No MW published; the 500 kV lines indicate a large load. Not Monarch (Lyon County). No power deal, water filing or Clark County vote found as of 2026-11-13 per the tracker."
-  },
-  {
     "id": "nv-clark-jetai-moapa-campus",
     "name": "Jet.AI / Choo Choo Express Moapa data center campus",
     "owner": "Jet.AI Inc. and Choo Choo Express LLC (planned joint venture)",
@@ -1549,13 +1412,7 @@
     "announced": "2025-12-23",
     "confidence": "medium",
     "metrics": {
-      "investment_usd": {
-        "value": 500000000,
-        "unit": "USD",
-        "kind": "estimate",
-        "source": "https://finviz.com/news/260885/jetai-inc-jv-for-50mw-data-center-campus-in-moapa-nevada",
-        "date": "2025-12-23"
-      },
+      "investment_usd": null,
       "power_mw": {
         "value": 50,
         "unit": "MW",
@@ -1613,6 +1470,88 @@
     "checked": {
       "metrics": "2026-11-29"
     },
-    "notes": "Promoted from lead nv-clark-jetai-moapa. Company press release (2025-12-23) and Jet.AI's FY2025 10-K (https://www.sec.gov/Archives/edgar/data/1861622/000149315226009165/form10-k.htm, found in search, not opened here): term-sheet joint venture with exclusivity, about 20 acres, 50 MW; Jet.AI expects to commit about $10M over two years. The $500M is the release's illustrative value for a full build, not a budget. Land contribution is subject to definitive agreements and diligence; no definitive agreements, permits or utility contract as of the release. Counts as large on the 50 MW figure. Weak: could stall at the term-sheet stage."
+    "notes": "Promoted from lead nv-clark-jetai-moapa. Company press release (2025-12-23) and Jet.AI's FY2025 10-K (https://www.sec.gov/Archives/edgar/data/1861622/000149315226009165/form10-k.htm, found in search, not opened here): term-sheet joint venture with exclusivity, about 20 acres, 50 MW; Jet.AI expects to commit about $10M over two years. The $500M is the release's illustrative value for a full build, not a budget. Land contribution is subject to definitive agreements and diligence; no definitive agreements, permits or utility contract as of the release. Counts as large on the 50 MW figure. Weak: could stall at the term-sheet stage. Audit 2026-11-29: investment_usd ($500M) removed; the release calls it an illustrative enterprise value for a fully built 50 MW center (about $400M debt, $100M equity), not a committed investment."
+  },
+  {
+    "id": "nv-storey-tract-peru-shelf",
+    "name": "Tract Peru Shelf Technology Park",
+    "owner": "Tract (Tract Capital Management)",
+    "operator": null,
+    "tier": "large",
+    "state": "NV",
+    "county": "Storey County",
+    "town": "Tahoe Reno Industrial Center (McCarran)",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": "2024-04-30",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 810,
+        "unit": "MW utility capacity at full build-out (developer claim)",
+        "kind": "real",
+        "source": "https://www.tract.com/projects/",
+        "date": "2026-11-29"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "NV Energy (switch stations built as part of the park's site work)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://telecomtalk.info/tract-breaks-ground-810mw-datacenter-park-nevada/976156/",
+        "date": "2024-05-05"
+      },
+      "acres": {
+        "value": 686,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.tract.com/projects/",
+        "date": "2026-11-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Tract Breaks Ground on Peru Shelf Technology Park in Storey County Nevada (company release title).",
+        "source": "https://globenewswire.com/news-release/2024/04/30/2872517/0/en/Tract-Breaks-Ground-on-Peru-Shelf-Technology-Park-in-Storey-County-Nevada.html",
+        "date": "2024-04-30"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Tract Breaks Ground on 810 MW Hyperscale Data Center Park in Nevada",
+        "outlet": "TelecomTalk",
+        "url": "https://telecomtalk.info/tract-breaks-ground-810mw-datacenter-park-nevada/976156/",
+        "date": "2024-05-05",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Tract's own projects page (read 2026-11-29) lists Peru Shelf at 686 acres and 810 MW, separately from Peru Ridge (517 acres, 230 MW; record nv-storey-fleet-peru-ridge). Tract announced the groundbreaking on 2024-04-30 (GlobeNewswire release; title read, body blocked) for site work (horizontal development including NV Energy switch stations) inside the Tahoe-Reno Industrial Center. Tract is a land developer: no tenant, building permit or vertical data center construction confirmed, so 'building' means park site work only. Trackers say Fleet Data Centers' first project sits on 256 acres inside Peru Shelf and that NV Energy agreed to 2 GW; neither is confirmed by a primary source, and Fleet's campus is recorded as Peru Ridge (PUCN 26-05027 'PR RNO'). If a source shows Fleet's campus is inside Peru Shelf, merge the two."
   }
 ]

@@ -121,7 +121,7 @@
     {
       "place": "Mohave County",
       "type": "zoning",
-      "what": "Data centers in airport and manufacturing zones now need a Special Use Permit (Entrata project at White Hills may be exempt as it filed a preliminary site plan first).",
+      "what": "Data centers in airport and manufacturing zones now need a Special Use Permit (Entrata project at White Hills may be exempt as it filed a preliminary site plan first). The requirement was discussed at the Dec 1, 2025 Board meeting; exact adoption date not confirmed.",
       "status": "adopted (by Dec 2025)",
       "source": "https://azbex.com/planning-development/12-5b-mohave-data-center-plan-could-face-new-hurdle/",
       "date": "2025-12-16"
@@ -133,6 +133,14 @@
       "status": "no application (April 2026)",
       "source": "https://www.azfamily.com/2026/04/07/data-center-interest-yuma-raises-questions-about-water-heat/",
       "date": "2026-04-07"
+    },
+    {
+      "place": "Pima County",
+      "type": "moratorium",
+      "what": "Board of Supervisors voted 3-2 for a 120-day pause (extension possible) on data centers in unincorporated areas that had not yet submitted permits, while the county writes zoning rules and studies air, water, land use and cumulative impacts. Project Blue (Beale) and Project Gravel not covered. Article gives no date for final rules.",
+      "status": "in effect (adopted Sept 2026)",
+      "source": "https://www.kjzz.org/fronteras-desk/2026-09-23/pima-county-passes-120-day-moratorium-on-future-data-center-projects",
+      "date": "2026-09-23"
     }
   ]
 }

@@ -881,7 +881,7 @@
     "lng": null,
     "stage": "running",
     "announced": "2011-01-10",
-    "confidence": "high",
+    "confidence": "medium",
     "metrics": {
       "investment_usd": {
         "value": 1200000000,
@@ -948,7 +948,7 @@
     "checked": {
       "metrics": "2026-11-29"
     },
-    "notes": "Promoted from lead ut-salt-lake-nsa-bluffdale. Route Fifty (groundbreaking, Jan 2011): about 1.5 million sq ft on 200 acres inside Camp Williams, 65 MW, $1.2B excluding hardware, built by the Army Corps of Engineers. Cost estimates range up to about $1.9B across reports. County is Utah County (coordinates fall in Utah County per the Census geocoder, noted on the lead 2026-10-15). Federal facility; transparency left not_asked."
+    "notes": "Promoted from lead ut-salt-lake-nsa-bluffdale. Route Fifty (groundbreaking, Jan 2011): about 1.5 million sq ft on 200 acres inside Camp Williams, 65 MW, $1.2B excluding hardware, built by the Army Corps of Engineers. Cost estimates range up to about $1.9B across reports. County is Utah County (coordinates fall in Utah County per the Census geocoder, noted on the lead 2026-10-15). Federal facility; transparency left not_asked. Audit 2026-11-29: Route Fifty (2011-01-10) re-read: 65 MW, 200 acres inside Camp Williams, $1.2B excluding hardware. Confidence medium: two news sources, no official source on file."
   },
   {
     "id": "ut-iron-brightnight-red-butte",

@@ -1204,7 +1204,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "City of Rockford: Microsoft is the company evaluating the Monarch-controlled property in south Rockford for potential data center development; Microsoft is still evaluating the site and detailed development plans are not yet available. Microsoft plans community open houses.",
+        "source": "https://rockfordil.gov/m/newsflash/Home/Detail/242",
+        "date": "2026-11-13"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
     "news": [
@@ -1228,7 +1234,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "8685 Friday Rd near Chicago Rockford International Airport (tracker). TIF incentive agreement signed June 2026 (tracker). Governor paused new state data center incentive agreements July 1, 2026.",
+    "notes": "8685 Friday Rd near Chicago Rockford International Airport (tracker). TIF incentive agreement signed June 2026 (tracker). Governor paused new state data center incentive agreements July 1, 2026. 2026-11-13: the City of Rockford named Microsoft as the company evaluating the Monarch-controlled site (official city news item). Owner left as Monarch Energy because the city says Microsoft is only evaluating the site; change owner once Microsoft buys or leases it.",
     "pin_address": "8685 Friday Rd, Rockford, IL",
     "pin_geocoder": "osm",
     "pin_precision": "address",
@@ -3555,8 +3561,8 @@
     "state": "IL",
     "county": "Cook County",
     "town": "Chicago",
-    "lat": null,
-    "lng": null,
+    "lat": 41.879748,
+    "lng": -87.635696,
     "stage": "announced",
     "announced": "2026-07",
     "confidence": "medium",
@@ -3618,10 +3624,14 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
-    "notes": "Floors 2-6 of the landmarked 1927 office building at 300 W. Adams St. would become a data center with a new ComEd vault in former ground-floor retail space and ten rooftop backup generators. Commission on Chicago Landmarks Permit Review Committee approved with conditions on 2026-08-06; full commission approval still needed (Sun-Times 2026-08-13). City planning says it is exempt from the mayor's new data center review because zoning already allows data centers. Gabal affiliate bought the building in 2023 for $4M. Strategic Value Partners reported as partner (The Real Deal, via search; not read directly). Power is 20.4-50 MW, so it sits at the low edge of the 20 MW bar."
+    "notes": "Floors 2-6 of the landmarked 1927 office building at 300 W. Adams St. would become a data center with a new ComEd vault in former ground-floor retail space and ten rooftop backup generators. Commission on Chicago Landmarks Permit Review Committee approved with conditions on 2026-08-06; full commission approval still needed (Sun-Times 2026-08-13). City planning says it is exempt from the mayor's new data center review because zoning already allows data centers. Gabal affiliate bought the building in 2023 for $4M. Strategic Value Partners reported as partner (The Real Deal, via search; not read directly). Power is 20.4-50 MW, so it sits at the low edge of the 20 MW bar.",
+    "pin_source": "https://chicago.suntimes.com/real-estate/2026/08/13/loop-data-center-gabal-landmarked-office-building",
+    "pin_address": "300 W Adams St, Chicago, IL",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "operator": null,

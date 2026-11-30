@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -151,6 +152,22 @@
       "status": "enacted (date not confirmed)",
       "source": "https://talkbusiness.net/2026/08/fort-smith-water-surcharge-one-idea-in-crafting-data-center-development-rules/",
       "date": "2026-08-12"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Clarksville (Johnson County)",
+      "what": "Hatchbo Data Center Bond Authorization Referendum: would uphold an ordinance authorizing up to $50B in taxable industrial development bonds for a Serverfarm data center (bond financing, not a direct vote on building it).",
+      "vote_date": "2026-12-01",
+      "result": null,
+      "source": "https://news.ballotpedia.org/?p=52614"
+    },
+    {
+      "place": "Clarksville (Johnson County)",
+      "what": "SF ARK1 Data Center Bond Authorization Referendum: would uphold an ordinance authorizing up to $5B in bonds for land acquisition for data center operations.",
+      "vote_date": "2026-12-01",
+      "result": null,
+      "source": "https://news.ballotpedia.org/?p=52614"
     }
   ]
 }

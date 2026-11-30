@@ -376,7 +376,7 @@
     "town": "Hardin",
     "lat": null,
     "lng": null,
-    "stage": "closed",
+    "stage": "paused",
     "announced": "2020-10-06",
     "confidence": "high",
     "metrics": {
@@ -444,6 +444,6 @@
     "checked": {
       "metrics": "2026-11-29"
     },
-    "notes": "Promoted from lead mt-big-horn-beowulf-hardin. Marathon Digital's 10-Q (quarter ended 2021-09-30, SEC): Oct 6, 2020 agreements with Beowulf Energy affiliates and Two Point One to build a data center of up to 100 MW next to Beowulf's Hardin Station; over 17,300 miners deployed by Sept 30, 2021; about $34M of build cost paid by Marathon. Marathon later said it would move mining off Hardin (April 2022, per a search summary of Global Energy Monitor, not opened). Daily Montanan (2025-11-17) says the equipment is being decommissioned and Beowulf plans to expand once the PSC settles data center rates with NorthWestern. Stage set to closed on that basis. No exact pin; Hardin Station site. Same site as any Marathon Hardin record: none found in data/montana.json."
+    "notes": "Promoted from lead mt-big-horn-beowulf-hardin. Marathon Digital's 10-Q (quarter ended 2021-09-30, SEC): Oct 6, 2020 agreements with Beowulf Energy affiliates and Two Point One to build a data center of up to 100 MW next to Beowulf's Hardin Station; over 17,300 miners deployed by Sept 30, 2021; about $34M of build cost paid by Marathon. Marathon later said it would move mining off Hardin (April 2022, per a search summary of Global Energy Monitor, not opened). Daily Montanan (2025-11-17) says the equipment is being decommissioned and Beowulf plans to expand once the PSC settles data center rates with NorthWestern. Stage set to closed on that basis. No exact pin; Hardin Station site. Same site as any Marathon Hardin record: none found in data/montana.json. Audit 2026-11-29: Daily Montanan (2025-11-17) re-read: the Big Horn Data Hub has run bitcoin mining since 2020 'although not currently running'; Beowulf said some equipment is being decommissioned and it intends to expand once the PSC sets data center rates with NorthWestern. That is idle with plans to restart, so stage changed from closed to paused."
   }
 ]

@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -368,6 +369,15 @@
       "status": "adopted",
       "source": "https://agenda.savannahga.gov/publishing/august-27-2026-city-council-regular-meeting/1589_12681.html",
       "date": "2026-08-27"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Coweta County",
+      "what": "Special election ordered Nov 23, 2026 by Probate Judge Carrie B. Markham after a petition (11,065 signatures verified): repeal the April 7, 2026 approval of REZONE 24-019 (Project Sail, Atlas Development, 13 buildings, about $17.16B) and remove data centers and crypto mining as allowed uses in all county zoning districts.",
+      "vote_date": "2027-01-12",
+      "result": null,
+      "source": "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/"
     }
   ]
 }

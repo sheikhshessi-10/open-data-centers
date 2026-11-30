@@ -371,8 +371,8 @@
     "state": "PA",
     "county": "Indiana County",
     "town": "Homer City",
-    "lat": null,
-    "lng": null,
+    "lat": 40.513903,
+    "lng": -79.195801,
     "stage": "announced",
     "announced": "2025-04-02",
     "confidence": "high",
@@ -467,7 +467,11 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Former Homer City Generating Station (coal). Data center tenants not named. Stage 'building' per site work and tracker reports; turbine deliveries expected 2026. Trackers report construction under way; no opened source confirms, so stage kept at announced. UPDATE 2026-10-15: Amazon Data Services filed (Aug 28, 2026) a preliminary master land development plan with the Indiana County planning commission for 36 data center buildings in six phases on about 2,200 acres in Center and Blacklick townships, with power from FirstEnergy backed by the planned 4.5 GW gas plant; AWS estimates 1,500-2,000 permanent jobs (WJAC). Commission tabled it Sept 9, 2026. Trade reports say construction would start in December and run to 2036 (Baxtel, not a source). Stage kept at announced."
+    "notes": "Former Homer City Generating Station (coal). Data center tenants not named. Stage 'building' per site work and tracker reports; turbine deliveries expected 2026. Trackers report construction under way; no opened source confirms, so stage kept at announced. UPDATE 2026-10-15: Amazon Data Services filed (Aug 28, 2026) a preliminary master land development plan with the Indiana County planning commission for 36 data center buildings in six phases on about 2,200 acres in Center and Blacklick townships, with power from FirstEnergy backed by the planned 4.5 GW gas plant; AWS estimates 1,500-2,000 permanent jobs (WJAC). Commission tabled it Sept 9, 2026. Trade reports say construction would start in December and run to 2036 (Baxtel, not a source). Stage kept at announced.",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110000330339",
+    "pin_address": "Homer City Generating Station, 1750 Power Plant Rd, Homer City, PA (host power plant site; data center campus is on this redevelopment)",
+    "pin_geocoder": "osm",
+    "pin_precision": "facility"
   },
   {
     "id": "pa-luzerne-qts-salem",
@@ -3596,7 +3600,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "Site plan submitted to Watts Township shows ten 138,000 sq ft data center buildings (about 1.38M sq ft) between Amity Road, the Susquehanna Trail and US 322/22 (DCD, 2026-05-06). Land was planned as the Susquehanna Crossings logistics hub, dropped late 2025. Official source: township Zoning Hearing Board notice naming applicant MRPI Amity Hall, LLC/Susquehanna Crossing. Outcome of the June 30 hearing not found. MW not published."
@@ -3691,16 +3695,16 @@
         "title": "Records reveal sprawling data center and power plant plans for Elizabeth Township",
         "outlet": "PublicSource",
         "url": "https://www.publicsource.org/elizabeth-township-data-center-gas-plant/",
-        "date": null,
+        "date": "2026-10-05",
         "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
-    "notes": "Hendricks signed an option to buy the 549-acre former Fiore landfill property on Henderson Road (Youghiogheny River) on June 19, 2026 (Allegheny County property records per PublicSource). Plans range from 11 to 28 two-story buildings; at the town hall he described about 20 buildings of about 150,000 sq ft (about 3M sq ft) plus a gas plant. No plans or permits filed as of Oct. 2026. Hendricks also has an agreement to buy 705 acres in Penn Forest for another data center (PublicSource). Date of the PublicSource records article not shown on page."
+    "notes": "Hendricks signed an option to buy the 549-acre former Fiore landfill property on Henderson Road (Youghiogheny River) on June 19, 2026 (Allegheny County property records per PublicSource). Plans range from 11 to 28 two-story buildings; at the town hall he described about 20 buildings of about 150,000 sq ft (about 3M sq ft) plus a gas plant. No plans or permits filed as of Oct. 2026. Hendricks also has an agreement to buy 705 acres in Penn Forest for another data center (PublicSource). Date of the PublicSource records article not shown on page. Verify 2026-11-29: PublicSource gas-plant article dated 2026-10-05; it describes a 1 GW data center campus and gas plant (reporter description, not entered as a metric in this audit)."
   },
   {
     "id": "pa-lackawanna-scranton-materials-ransom",
@@ -3711,8 +3715,8 @@
     "state": "PA",
     "county": "Lackawanna County",
     "town": "Ransom Township",
-    "lat": null,
-    "lng": null,
+    "lat": 41.440066,
+    "lng": -75.704162,
     "stage": "blocked",
     "announced": "2025-11-25",
     "confidence": "medium",
@@ -3775,9 +3779,14 @@
     ],
     "contacts": [],
     "checked": {
-      "news": "2026-11-29"
+      "news": "2026-11-29",
+      "metrics": "2026-11-29"
     },
-    "notes": "Six-building campus (each about 156,648 sq ft footprint, 120 ft tall) plus two 8-million-gallon stormwater ponds on a 251-acre quarry at 819 Newton Road. Curative amendment filed Nov 2025; supervisors rejected it 2-1 on Jan 20, 2026; developer appealed to Lackawanna County Common Pleas (Times-Tribune). A Nov 2026 search summary says the appeal continues; not read. MW and dollar figures not published; included on building size (about 940,000 sq ft). Promoted from lead pa-lackawanna-scrantonmaterials-ransom."
+    "notes": "Six-building campus (each about 156,648 sq ft footprint, 120 ft tall) plus two 8-million-gallon stormwater ponds on a 251-acre quarry at 819 Newton Road. Curative amendment filed Nov 2025; supervisors rejected it 2-1 on Jan 20, 2026; developer appealed to Lackawanna County Common Pleas (Times-Tribune). A Nov 2026 search summary says the appeal continues; not read. MW and dollar figures not published; included on building size (about 940,000 sq ft). Promoted from lead pa-lackawanna-scrantonmaterials-ransom. Verify 2026-11-29: Times-Tribune (2026-02-28) re-read: 251 acres, 819 Newton Road, six buildings, appeal to Common Pleas. WVIA 2026-07-27 confirms the appeal and separates this site from Mudiita Land Venture's 500+ acres on Ransom Road (bought from KF Real Estate LLC), a different property.",
+    "pin_source": "https://www.wvia.org/news/local/2026-04-10/proposed-newton-data-center-campus-is-10th-planned-for-lackawanna-county",
+    "pin_address": "819 Newton Road, Ransom Township, PA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "pa-lackawanna-breakerstreet-jessup",
@@ -4393,5 +4402,436 @@
       "news": "2026-11-29"
     },
     "notes": "Developer Viridian Partners (Colorado) with McNees Wallace and Nurick as counsel. Supervisors said they cannot legally ban data centers under the PA Municipalities Planning Code. No drafts, drawings or land development plan filed as of Oct. 2025; no MW or dollar figure (a tracker claims 600 MW, not sourced). Size-bar judgment: 133-acre campus with 230 jobs treated as large; revisit if a plan shows otherwise."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Tobyhanna Township supervisors adopted a data center ordinance for Pocono Manor on Dec. 11, 2025 (reported by FOX56); a township tracker lists it as Ordinance No. 579, a permitted use in the Tourist Development Project District. No land development plan filed yet.",
+        "source": "https://fox56.com/news/local/tobyhanna-township-approves-second-data-center-zoning-overlay",
+        "date": "2025-12-15"
+      },
+      {
+        "text": "PA DEP Data Center Permit Tracker lists 'Unnamed Data Center (Pocono Manor Investors)', Tobyhanna Township, Monroe County: Proposed, no applications received.",
+        "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/static/DataCenterProjectTrackingAllProjects.csv",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [
+      {
+        "what": "PennFuture attorney and township resident Brigitte Meyer opposed by-right approval and wants zoning that lets the township pause or condition projects; residents rely on aquifer wells. Developer told the township the site has two wells, one rated 400 gallons per minute.",
+        "source": "https://delawarecurrents.org/2025/09/08/pennsylvania-data-centers/",
+        "date": "2025-09-08"
+      }
+    ],
+    "news": [
+      {
+        "title": "Concerns about water and power demands surface as data centers boom in Delaware River watershed",
+        "outlet": "Delaware Currents",
+        "url": "https://delawarecurrents.org/2025/09/08/pennsylvania-data-centers/",
+        "date": "2025-09-08",
+        "tone": "neutral"
+      },
+      {
+        "title": "Tobyhanna Township approves second data center zoning overlay",
+        "outlet": "FOX56",
+        "url": "https://fox56.com/news/local/tobyhanna-township-approves-second-data-center-zoning-overlay",
+        "date": "2025-12-15",
+        "tone": "neutral"
+      },
+      {
+        "title": "Coming to Some of Pennsylvania's Most Picturesque Places: Data Centers",
+        "outlet": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/05082026/data-centers-in-pennsylvania-poconos/",
+        "date": "2026-08-05",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "Hyperscale proposal (a pair of data centers) on a 193-acre parcel south of the Kalahari resort; a DRBC staff slide (https://www.nj.gov/drbc/library/documents/WMAC/101525/Thompson_DataCenters.pdf, Oct 2025) also lists it. No MW, investment or tenant published. Zoning only: no land development plan filed. Not the same as the separate 520-530 acre Glacial Till quarry overlay (Caughbaugh Road), which is a lead.",
+    "id": "pa-monroe-pocono-manor-investors-tobyhanna",
+    "name": "Pocono Manor Investors data center (Tobyhanna Township)",
+    "owner": "Pocono Manor Investors",
+    "state": "PA",
+    "county": "Monroe County",
+    "town": "Tobyhanna Township",
+    "stage": "announced",
+    "announced": "2025-05",
+    "confidence": "medium",
+    "metrics": {
+      "acres": {
+        "value": 193,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://delawarecurrents.org/2025/09/08/pennsylvania-data-centers/",
+        "date": "2025-09-08"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Township zoning officer issued zoning permits in August 2026 for 15 data centers and three gas generation facilities; disclosed at the Sept. 8, 2026 commissioners' meeting. Zoning ordinance allowing data centers adopted April 21, 2026.",
+        "source": "https://www.newporttownship.org/_files/ugd/160730_79fa1b2e28c5433db1f64f91a7b4ea4a.pdf",
+        "date": "2026-09-08"
+      },
+      {
+        "text": "PA DEP Data Center Permit Tracker lists 'Newport Township Data Center (Fit Energy)': Proposed, no applications received.",
+        "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/static/DataCenterProjectTrackingAllProjects.csv",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Three residents sued the township and commissioners in Luzerne County Court alleging Sunshine Act violations and asking that the ordinance be declared invalid (mid-October 2026).",
+        "source": "https://www.newporttownship.org/2026-newport-news",
+        "date": "2026-10-14"
+      },
+      {
+        "what": "Hundreds packed the Oct. 5, 2026 commissioners' meeting to oppose the project.",
+        "source": "https://www.timesleader.com/news/1761750/hundreds-gather-to-oppose-data-center-in-newport-twp",
+        "date": "2026-10-05"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Hundreds gather to oppose data center in Newport Twp.",
+        "outlet": "Times Leader",
+        "url": "https://www.timesleader.com/news/1761750/hundreds-gather-to-oppose-data-center-in-newport-twp",
+        "date": "2026-10-05",
+        "tone": "bad"
+      },
+      {
+        "title": "Fit Energy will use gas-powered fuel cells for Pennsylvania data center project",
+        "outlet": "POWER Magazine",
+        "url": "https://www.powermag.com/fit-energy-will-use-gas-powered-fuel-cells-for-pennsylvania-data-center-project",
+        "date": "2026-10-06",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "Fit Energy (backed by Montreal-based Fit Ventures) plans 15 buildings of about 460,000 sq ft each (about 7.7M sq ft) plus three gas generation facilities on about 1,386 acres of mined and quarried land owned by Newport Aggregate Inc. Land sale not closed as of late Oct 2026 (CEO expects year-end). No land development plans filed as of 2026-11-09; township engineer expects submission for the December planning meeting. Stage 'permitted' reflects August 2026 zoning permits only. A separate PA DEP entry 'Newport Ridge Data Center (Northpoint / Invenergy)' is also in Newport Township (see lead).",
+    "id": "pa-luzerne-fit-energy-newport",
+    "name": "Newport Township Data Center Campus (Fit Energy)",
+    "owner": "Fit Energy Group",
+    "state": "PA",
+    "county": "Luzerne County",
+    "town": "Newport Township",
+    "stage": "permitted",
+    "announced": "2026-10-06",
+    "confidence": "high",
+    "metrics": {
+      "acres": {
+        "value": 1386,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.newportdatacenter.com/",
+        "date": "2026-10-06"
+      },
+      "power_mw": {
+        "value": "160 MW IT load per data center building (15 buildings planned); fuel cells are the first on-site power source",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.newportdatacenter.com/",
+        "date": "2026-10-06"
+      },
+      "investment_usd": {
+        "value": 35000000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.newporttownship.org/2026-newport-news",
+        "date": "2026-11-09"
+      },
+      "power_source": {
+        "value": "Natural gas fuel cells from FuelCell Energy, plus gas generation; utility service at 66 kV and 230 kV under study",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.powermag.com/fit-energy-will-use-gas-powered-fuel-cells-for-pennsylvania-data-center-project",
+        "date": "2026-10-06"
+      },
+      "jobs_promised_perm": {
+        "value": "96 permanent jobs per building (developer boards)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.newportdatacenter.com/",
+        "date": "2026-10-06"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Salem Township supervisors approved expansion of the Special Data Center Overlay (more than 3,000 acres) at a special meeting on Oct. 27, 2026; planning commission recommended approval Sept. 24.",
+        "source": "https://fox56.com/data-centers/salem-township-approves-expansion-of-data-center-district-by-more-than-3000-acres",
+        "date": "2026-10-28"
+      },
+      {
+        "text": "PA DEP Data Center Permit Tracker lists '4-3 Salem Township Data Center (4-3 Glen Brook Group)': Proposed, no applications received.",
+        "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/static/DataCenterProjectTrackingAllProjects.csv",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "$1.2B land deal for second data center project in Salem Township announced by 4-3 Group",
+        "outlet": "Times Leader",
+        "url": "https://www.timesleader.com/news/1745226/1-2-billion-land-deal-for-second-data-center-project-in-salem-township-announced-by-4-3-group",
+        "date": "2026-06-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Salem Township approves expansion of data center district by more than 3,000 acres",
+        "outlet": "FOX56",
+        "url": "https://fox56.com/data-centers/salem-township-approves-expansion-of-data-center-district-by-more-than-3000-acres",
+        "date": "2026-10-28",
+        "tone": "neutral"
+      },
+      {
+        "title": "Salem Township district expansion",
+        "outlet": "Bisnow",
+        "url": "https://www.bisnow.com/news/philadelphia/data-center-community-relations/salem-township-district-expansion",
+        "date": "2026-10-29",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "Developer assembled land from about 194-200 landowners; says an unnamed end buyer is under NDA until zoning and closing; Bisnow and Times Leader cite a planned land sale of $1.2B to $1.4B (a land price, not construction cost). Still needs land development approval and permits. Separate from QTS Salem and AWS Salem in the same township. The developer's 185-acre 'Salem 4' (Moores 109 LLC) is also in the overlay expansion (FOX56).",
+    "id": "pa-luzerne-4-3-glenbrook-salem3",
+    "name": "Salem 3 Data Center Campus (4-3 Glen Brook Group)",
+    "owner": "4-3 Glen Brook Group LLC",
+    "state": "PA",
+    "county": "Luzerne County",
+    "town": "Salem Township",
+    "stage": "announced",
+    "announced": "2026-06-13",
+    "confidence": "high",
+    "metrics": {
+      "acres": {
+        "value": 4466,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://fox56.com/data-centers/salem-township-approves-expansion-of-data-center-district-by-more-than-3000-acres",
+        "date": "2026-10-28"
+      },
+      "power_mw": {
+        "value": "Potential demand roughly 3.5 to 4 GW; 39-building campus with its own power plant, subject to change",
+        "unit": "text",
+        "kind": "estimate",
+        "source": "https://www.timesleader.com/news/1745226/1-2-billion-land-deal-for-second-data-center-project-in-salem-township-announced-by-4-3-group",
+        "date": "2026-06-13"
+      },
+      "community_deal": {
+        "value": "$12 million community benefit toward a 24-hour micro-hospital, announced with the Oct. 27, 2026 overlay approval",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://fox56.com/data-centers/salem-township-approves-expansion-of-data-center-district-by-more-than-3000-acres",
+        "date": "2026-10-28"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "PA DEP Data Center Permit Tracker lists 'Unnamed Data Center (LBT Investment Group LLC)', Sugarloaf Township: Proposed, no applications received.",
+        "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/static/DataCenterProjectTrackingAllProjects.csv",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Residents opposed the proposed data center ordinance at the Dec. 30, 2025 public hearing; resident intervenors moved Feb. 17, 2026 to strike LBT's land use appeal in Luzerne County court.",
+        "source": "https://www.timesleader.com/news/1733053/sugarloaf-twp-supervisors-table-ordinance-regulating-datacenters",
+        "date": "2026-02-17"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Sugarloaf Twp. supervisors table ordinance regulating data centers",
+        "outlet": "Times Leader",
+        "url": "https://www.timesleader.com/news/1733053/sugarloaf-twp-supervisors-table-ordinance-regulating-datacenters",
+        "date": "2026-02-17",
+        "tone": "neutral"
+      },
+      {
+        "title": "Residents voice strong opposition to proposed data center ordinance in Sugarloaf Township",
+        "outlet": "FOX56",
+        "url": "https://www.fox56.com/news/local/residents-voice-strong-opposition-to-proposed-data-center-ordinance-in-sugarloaf-township",
+        "date": "2025-12-30",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "notes": "Chicago-based LBT filed a curative amendment challenge in 2025 and appealed to Luzerne County court after supervisors rejected it. Would tie into existing 230 kV lines (FOX56). Township already approved a warehouse on the site. Size (acres, MW, buildings) is NOT in any source I could open; a tracker (Cleanview) says about 185 acres and one 1.2M sq ft building, operations 2032, unverified. Tier 'large' is a judgment (multi-building campus per the company's per-building water estimate). Township agenda for 2026-09-28 lists a resolution declaring its zoning invalid for data centers; outcome not read.",
+    "id": "pa-luzerne-lbt-sugarloaf",
+    "name": "Sugarloaf Township data center (LBT Investment Group)",
+    "owner": "LBT Investment Group LLC",
+    "state": "PA",
+    "county": "Luzerne County",
+    "town": "Sugarloaf Township",
+    "stage": "announced",
+    "announced": "2025-08",
+    "confidence": "medium",
+    "metrics": {
+      "water_use": {
+        "value": "About 100,000 gallons per building (company estimate, closed-loop cooling)",
+        "unit": "text",
+        "kind": "estimate",
+        "source": "https://www.fox56.com/news/local/residents-voice-strong-opposition-to-proposed-data-center-ordinance-in-sugarloaf-township",
+        "date": "2025-12-30"
+      }
+    },
+    "checked": {
+      "news": "2026-11-29"
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Clinton Township supervisors denied Linde's plan on Sept. 9, 2026; Linde filed a land use appeal and a SALDO complaint (received Oct. 13) arguing the plan was deemed approved after a missed 90-day deadline.",
+        "source": "https://riverreporter.com/stories/clinton-township-to-face-legal-battle-with-data-center-developer,281808",
+        "date": "2026-10-15"
+      },
+      {
+        "text": "PA DEP Data Center Permit Tracker lists 'Linde Data Center / Forest City Energy Center LLC', Clinton Township, Wayne County: Proposed, no applications received.",
+        "source": "https://gis.dep.pa.gov/DataCenterPermitTracker/static/DataCenterProjectTrackingAllProjects.csv",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Township supervisors denied the plan Sept. 9, 2026 after a planning commission denial recommendation; residents petitioned (about 500 signatures per a tracker).",
+        "source": "https://riverreporter.com/stories/clinton-township-to-face-legal-battle-with-data-center-developer,281808",
+        "date": "2026-10-15"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Clinton Township to face legal battle with data center developer",
+        "outlet": "The River Reporter",
+        "url": "https://riverreporter.com/stories/clinton-township-to-face-legal-battle-with-data-center-developer,281808",
+        "date": "2026-10-15",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "20 data center buildings on Linde-owned land east of Route 247. A tracker cites about 2.36M sq ft and two gas plants of about 1.3-1.4 GW each (Forest City Energy Center LLC holds an option for the plants) from 28/22 News and Radio Catskill reports; the 28/22 page blocked my fetch, so not independently verified. No end user named. Stage 'blocked' = denied by township, on appeal; Linde claims deemed approval.",
+    "id": "pa-wayne-linde-clinton-township",
+    "name": "Linde Clinton Township data center and power campus",
+    "owner": "Linde Corporation",
+    "state": "PA",
+    "county": "Wayne County",
+    "town": "Clinton Township",
+    "stage": "blocked",
+    "announced": "2026-04-30",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 6000000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://riverreporter.com/stories/clinton-township-to-face-legal-battle-with-data-center-developer,281808",
+        "date": "2026-10-15"
+      },
+      "acres": {
+        "value": 800,
+        "unit": "acres (almost)",
+        "kind": "real",
+        "source": "https://riverreporter.com/stories/clinton-township-to-face-legal-battle-with-data-center-developer,281808",
+        "date": "2026-10-15"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    }
   }
 ]

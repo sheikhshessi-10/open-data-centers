@@ -2053,8 +2053,9 @@
     },
     "checked": {
       "news": "2026-11-29",
-      "opposition": "2026-11-29"
+      "opposition": "2026-11-29",
+      "metrics": "2026-11-29"
     },
-    "notes": "Promoted from lead ia-woodbury-salix. Search summaries (WOWT, DCD, IPR, KWIT) say MidAmerican Energy confirmed the ~900 annexed acres are being considered for a data center and Google is the prospective customer; land still needs rezoning. No MW or investment figure found. The article bodies were not all opened (only search summaries read), so confidence is medium. Owner field is MidAmerican (site developer); update if Google is confirmed as owner."
+    "notes": "Promoted from lead ia-woodbury-salix. Verified 2026-11-29 by opening WOWT (2026-08-03: MidAmerican Energy says Google 'has expressed interest in exploring a future data center in the Salix area' on a 900-acre site in southwest Woodbury County; 'This is not a project announcement, development agreement or request for approval') and IPR (2026-08-21: about 900 acres annexed in April, MidAmerican initiated it, Google prospective customer; Salix council voted 3-2 against a moratorium). DCD page refused fetch (403), date unknown. No MW or investment figure. Owner field is MidAmerican (site developer); update if Google is confirmed as owner."
   }
 ]

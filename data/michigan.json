@@ -1703,8 +1703,8 @@
     "state": "MI",
     "county": "Oakland County",
     "town": "Wixom",
-    "lat": null,
-    "lng": null,
+    "lat": 42.518479,
+    "lng": -83.537525,
     "stage": "blocked",
     "announced": null,
     "confidence": "medium",
@@ -1789,7 +1789,11 @@
       "news": "2026-10-28",
       "opposition": "2026-10-28"
     },
-    "notes": "Three buildings totaling 519,000+ sq ft (earlier reports: about 500,000 sq ft) on about 54-55 acres at 30625 S. Wixom Road, north of I-96. Developer Wixom Industrial One (Dennis Griffin) brought in St. Louis-based Sansone Group. No MW or dollar figure published; counted as large on building size. Read via search summaries 2026-10-28; lawsuit status after filing not found. Promoted from lead mi-oakland-sansone-wixom."
+    "notes": "Three buildings totaling 519,000+ sq ft (earlier reports: about 500,000 sq ft) on about 54-55 acres at 30625 S. Wixom Road, north of I-96. Developer Wixom Industrial One (Dennis Griffin) brought in St. Louis-based Sansone Group. No MW or dollar figure published; counted as large on building size. Read via search summaries 2026-10-28; lawsuit status after filing not found. Promoted from lead mi-oakland-sansone-wixom.",
+    "pin_source": "https://whmi.com/news/article/developer-sues-city-of-wixom-over-data-center-moratorium",
+    "pin_address": "30625 S Wixom Road, Wixom, MI",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "mi-ingham-lighthouse-holt-delhi",

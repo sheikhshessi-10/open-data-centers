@@ -555,7 +555,7 @@
         "unit": "USD",
         "kind": "real",
         "source": "https://www.mghpcc.org/holyokes-165-million-high-performance-computer-center-prepares-for-ribbon-cutting-ceremony-installation-of-first-computers",
-        "date": "2012-11-29"
+        "date": "2012-11-15"
       },
       "power_mw": null,
       "acres": null
@@ -578,7 +578,7 @@
         "title": "Holyoke's $165 million high performance computer center prepares for ribbon cutting",
         "outlet": "MGHPCC",
         "url": "https://www.mghpcc.org/holyokes-165-million-high-performance-computer-center-prepares-for-ribbon-cutting-ceremony-installation-of-first-computers",
-        "date": "2012-11-29",
+        "date": "2012-11-15",
         "tone": "neutral"
       },
       {
@@ -594,7 +594,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "University-run research computing center in Holyoke; MGHPCC release title gives its cost as $165 million (kept because $100M+). MW not published in sources found. Opened 2012. Holyoke's 2026 data center ban exempts it (WBUR). Publication date of the MGHPCC release approximated from the 2012 ribbon-cutting; verify."
+    "notes": "University-run research computing center in Holyoke; MGHPCC release title gives its cost as $165 million (kept because $100M+). MW not published in sources found. Opened 2012. Holyoke's 2026 data center ban exempts it (WBUR). Publication date of the MGHPCC release approximated from the 2012 ribbon-cutting; verify. Verify 2026-11-29: MGHPCC release dated 2012-11-15 (was approximated as 2012-11-29)."
   },
   {
     "id": "ma-hampden-chestnutriver-holyoke",
@@ -605,8 +605,8 @@
     "state": "MA",
     "county": "Hampden County",
     "town": "Holyoke",
-    "lat": null,
-    "lng": null,
+    "lat": 42.197575,
+    "lng": -72.600908,
     "stage": "announced",
     "announced": "2026-06-10",
     "confidence": "medium",
@@ -674,6 +674,10 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Developer Chestnut River Power and Infrastructure eyes a 20 MW 'micro facility', reportedly about $200M, at the vacant former Hampden Papers complex, 100 Water Street, by the canal system; about $2M per year in property tax claimed. Holyoke adopted a ban on new data centers (WBUR 2026-09-11); whether it blocks this project is not confirmed, so stage stays 'announced'. A change.org petition calls 100 Water St an abandoned cannabis facility (unverified conflict)."
+    "notes": "Developer Chestnut River Power and Infrastructure eyes a 20 MW 'micro facility', reportedly about $200M, at the vacant former Hampden Papers complex, 100 Water Street, by the canal system; about $2M per year in property tax claimed. Holyoke adopted a ban on new data centers (WBUR 2026-09-11); whether it blocks this project is not confirmed, so stage stays 'announced'. A change.org petition calls 100 Water St an abandoned cannabis facility (unverified conflict).",
+    "pin_source": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex",
+    "pin_address": "100 Water Street, Holyoke, MA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   }
 ]

@@ -1,7 +1,8 @@
 {
   "state": "ME",
   "checked": {
-    "dockets": "2026-10-15"
+    "dockets": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "laws_and_bills": [
     {
@@ -55,6 +56,43 @@
       "status": "open",
       "url": "https://www.maine.gov/energy/sites/maine.gov.energy/files/2026-05/DOER%20letter%20re%20EO%205%20data%20centers.pdf",
       "date": "2026-05-20"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "North Berwick (York County)",
+      "what": "Prohibits data centers of 25,000+ sq ft.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "Wells (York County)",
+      "what": "Retroactive 180-day moratorium on facilities of 100,000+ sq ft.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "Peru (Oxford County)",
+      "what": "180-day moratorium on data center development and permitting.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "Wiscasset (Lincoln County)",
+      "what": "Six-month moratorium on new or expanded data center applications.",
+      "vote_date": "2026-11-03",
+      "result": "passed",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "Hollis (York County)",
+      "what": "Article 2: 180-day moratorium on new or expanded data centers with at least 2,500 sq ft of data center area.",
+      "vote_date": "2026-12-08",
+      "result": null,
+      "source": "https://news.ballotpedia.org/?p=52614"
     }
   ]
 }

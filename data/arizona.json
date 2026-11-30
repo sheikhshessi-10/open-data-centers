@@ -2426,8 +2426,8 @@
     "state": "AZ",
     "county": "Maricopa County",
     "town": "Avondale",
-    "lat": null,
-    "lng": null,
+    "lat": 33.420565,
+    "lng": -112.311798,
     "stage": "building",
     "announced": null,
     "confidence": "high",
@@ -2464,7 +2464,11 @@
     "checked": {
       "metrics": "2026-10-28"
     },
-    "notes": "QTS lists 'Phoenix 4' at 11753 W Lower Buckeye Rd, Tolleson AZ 85353 (https://q.com/data-centers/phoenix-4/, no size or status). Maricopa County AQD: facility F054515 'IB10 Hermosa Ranch' (IB10 Hermosa Ranch LLC), 11753 W Lower Buckeye Rd, Avondale, parcel 500-66-449, type 'Data Centers (>100 MW)', permit P0013384, generators 'Not Yet Installed' (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F054515%27); and earthmoving permit F056815 'Qts Data Center' (Rummel Construction), 11545 W Pioneer St, Tolleson, same parcel, status operating (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F056815%27), so site work is under way: stage 'building'. Large because AQD classes it as a >100 MW data center. Separate from Prime PHX01 (parcel 500-66-005K, 3700 S Avondale Blvd). Promotes lead az-maricopa-qts-phoenix-4."
+    "notes": "QTS lists 'Phoenix 4' at 11753 W Lower Buckeye Rd, Tolleson AZ 85353 (https://q.com/data-centers/phoenix-4/, no size or status). Maricopa County AQD: facility F054515 'IB10 Hermosa Ranch' (IB10 Hermosa Ranch LLC), 11753 W Lower Buckeye Rd, Avondale, parcel 500-66-449, type 'Data Centers (>100 MW)', permit P0013384, generators 'Not Yet Installed' (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F054515%27); and earthmoving permit F056815 'Qts Data Center' (Rummel Construction), 11545 W Pioneer St, Tolleson, same parcel, status operating (https://gis.maricopa.gov/arcgis/rest/services/AQD/ImpactFacility/MapServer/0/query?outFields=*&f=json&where=facility_id%3D%27F056815%27), so site work is under way: stage 'building'. Large because AQD classes it as a >100 MW data center. Separate from Prime PHX01 (parcel 500-66-005K, 3700 S Avondale Blvd). Promotes lead az-maricopa-qts-phoenix-4.",
+    "pin_source": "https://q.com/data-centers/phoenix-4/",
+    "pin_address": "11753 W Lower Buckeye Rd, Avondale, AZ",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "az-pinal-ryan-southwest-crossing",

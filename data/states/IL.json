@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "laws_and_bills": "2026-10-15",
     "local_rules": "2026-10-15",
-    "dockets": "2026-10-15"
+    "dockets": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -76,6 +77,22 @@
       "status": "order issued March 2026",
       "url": "https://www.nprillinois.org/illinois/2026-03-20/regulators-ok-comeds-plan-to-increase-deposit-costs-for-large-load-projects-like-data-centers",
       "date": "2026-03-20"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Bloomington (McLean County)",
+      "what": "Non-binding advisory question recommending a moratorium on large-scale data centers.",
+      "vote_date": "2026-11-03",
+      "result": "passed (advisory)",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
+    },
+    {
+      "place": "Morgan County",
+      "what": "Non-binding advisory question recommending data center restrictions.",
+      "vote_date": "2026-11-03",
+      "result": "passed (advisory)",
+      "source": "https://www.venable.com/insights/publications/2026/11/voters-approve-data-center-restrictions"
     }
   ]
 }

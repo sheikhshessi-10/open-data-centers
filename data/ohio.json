@@ -871,8 +871,8 @@
     "state": "OH",
     "county": "Pike County",
     "town": "Piketon",
-    "lat": null,
-    "lng": null,
+    "lat": 39.019268,
+    "lng": -82.998421,
     "stage": "announced",
     "announced": "2026-03-20",
     "confidence": "medium",
@@ -950,7 +950,11 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Former Portsmouth Gaseous Diffusion Plant (DOE site). Aug 17, 2026: SB Energy to build, own and operate under a 20-year lease to OpenAI; initial 4.25 GW of AI compute, Nvidia option on remaining 3.75 GW (search summary of Nvidia/Axios). OpenAI says 35,000 construction jobs through 2032 and 2,500 long-term jobs (search summary; openai.com blocked). Construction expected to begin in 2026; stage left at announced. AEP Ohio (Sept 22, 2026): about 33 miles of new 765 kV line (Hanging Rock-Baku) plus rebuilds in Pike, Scioto and Lawrence counties to serve the planned data center campus at the former gaseous diffusion plant; the customer pays for the transmission; construction late 2027 to 2029 pending Ohio Power Siting Board approval; companion Baku-Gavin line to be filed as Case 26-0426-EL-BTX."
+    "notes": "Former Portsmouth Gaseous Diffusion Plant (DOE site). Aug 17, 2026: SB Energy to build, own and operate under a 20-year lease to OpenAI; initial 4.25 GW of AI compute, Nvidia option on remaining 3.75 GW (search summary of Nvidia/Axios). OpenAI says 35,000 construction jobs through 2032 and 2,500 long-term jobs (search summary; openai.com blocked). Construction expected to begin in 2026; stage left at announced. AEP Ohio (Sept 22, 2026): about 33 miles of new 765 kV line (Hanging Rock-Baku) plus rebuilds in Pike, Scioto and Lawrence counties to serve the planned data center campus at the former gaseous diffusion plant; the customer pays for the transmission; construction late 2027 to 2029 pending Ohio Power Siting Board approval; companion Baku-Gavin line to be filed as Case 26-0426-EL-BTX.",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110072153431",
+    "pin_address": "DOE Portsmouth Gaseous Diffusion Plant site, 3930 US Route 23, Piketon, OH (host site; campus is on this former uranium site)",
+    "pin_geocoder": "osm",
+    "pin_precision": "facility"
   },
   {
     "id": "oh-van-wert-qts-van-wert",
@@ -3890,8 +3894,8 @@
     "state": "OH",
     "county": "Trumbull County",
     "town": "McDonald",
-    "lat": null,
-    "lng": null,
+    "lat": 41.170968,
+    "lng": -80.725236,
     "stage": "blocked",
     "announced": "2025-11-07",
     "confidence": "medium",
@@ -3995,7 +3999,11 @@
       "news": "2026-10-28",
       "opposition": "2026-10-28"
     },
-    "notes": "100 Ohio Ave., McDonald (former U.S. Steel McDonald Works / McDonald Steel, ran 1915-2023). Applied Partners' AP McDonald LLC owned 52 acres and had 250 acres (Larry's Truck and Electric) and 65 acres (U.S. Steel) under contract in Nov 2025 (Business Journal). Minnesota developer Oppidan proposed 8-12 data center buildings plus 2-4 admin buildings in a five-year phased build, about 250 jobs and $7.3M a year in local taxes; no site plan filed; its consultants found heavy metals, petroleum and asbestos on site (Vindicator, Tribune Chronicle, Sept 2026). Village council passed a 12-month moratorium in Sept 2026 (stage 'blocked'). Possibly the '$1 billion data center that fell apart' in Mahoning Matters (2026-09-28), but that story could not be opened (site timed out and blocks scripted requests), so the link and whether Oppidan has formally walked away are unconfirmed. Promotes lead oh-trumbull-oppidan-mcdonald-steel."
+    "notes": "100 Ohio Ave., McDonald (former U.S. Steel McDonald Works / McDonald Steel, ran 1915-2023). Applied Partners' AP McDonald LLC owned 52 acres and had 250 acres (Larry's Truck and Electric) and 65 acres (U.S. Steel) under contract in Nov 2025 (Business Journal). Minnesota developer Oppidan proposed 8-12 data center buildings plus 2-4 admin buildings in a five-year phased build, about 250 jobs and $7.3M a year in local taxes; no site plan filed; its consultants found heavy metals, petroleum and asbestos on site (Vindicator, Tribune Chronicle, Sept 2026). Village council passed a 12-month moratorium in Sept 2026 (stage 'blocked'). Possibly the '$1 billion data center that fell apart' in Mahoning Matters (2026-09-28), but that story could not be opened (site timed out and blocks scripted requests), so the link and whether Oppidan has formally walked away are unconfirmed. Promotes lead oh-trumbull-oppidan-mcdonald-steel.",
+    "pin_source": "https://businessjournaldaily.com/major-data-center-planned-for-mcdonald-steel-site/",
+    "pin_address": "100 Ohio Ave, McDonald, OH",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "oh-licking-edgeconnex-new-albany",
@@ -4151,11 +4159,11 @@
       "community_deal": null,
       "utility": null,
       "acres": {
-        "value": 545,
-        "unit": "acres (four parcels, more than)",
+        "value": 500,
+        "unit": "acres rezoned for Ardent Technologies (Fox 8 later: nearly 550 acres across the four referendum parcels)",
         "kind": "real",
-        "source": "https://fox8.com/news/how-northeast-ohio-voted-on-data-center-issues-in-the-nov-3-general-election/amp/",
-        "date": "2026-11-04"
+        "source": "https://www.whio.com/news/local/another-500-acres-land-zoned-second-data-center-wilmington/KXXP722G6ZD4LMQV2Z6U4UJUQE/",
+        "date": "2026-02-19"
       }
     },
     "transparency": {
@@ -4199,7 +4207,7 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Council rezoned about 500 acres (four parcels, 545+ acres) from rural residential to light industrial in Feb 2026 for Ardent Technologies (WHIO); separate from the AWS Wilmington project (oh-clinton-amazon-wilmington). Residents (Wilmington Residents for Responsible Development, 1,529 signatures) forced four referendums; on Nov 3, 2026 about 80% voted to overturn the rezonings (Fox 8; Ballotpedia lists four Wilmington rezoning measures defeated). Size in MW or dollars not published. Set blocked: the zoning that allowed it was repealed by voters."
+    "notes": "Council rezoned about 500 acres (four parcels, 545+ acres) from rural residential to light industrial in Feb 2026 for Ardent Technologies (WHIO); separate from the AWS Wilmington project (oh-clinton-amazon-wilmington). Residents (Wilmington Residents for Responsible Development, 1,529 signatures) forced four referendums; on Nov 3, 2026 about 80% voted to overturn the rezonings (Fox 8; Ballotpedia lists four Wilmington rezoning measures defeated). Size in MW or dollars not published. Set blocked: the zoning that allowed it was repealed by voters. Verify 2026-11-29: WHIO (2026-02-19) gives 500 acres, council vote 5-2; Fox 8 (2026-11-04) says voters (80%) overturned the rezoning of nearly 550 acres; the 545 figure was not found in either source. WCPO page shows no publication date."
   },
   {
     "operator": null,
@@ -4355,7 +4363,7 @@
       }
     ],
     "contacts": [],
-    "notes": "Promoted from lead oh-brown-db-stu-mt-orab. Fox19 reports 5,000 to 7,000 projected construction workers. No MW, investment or named end user in these two sources; an advocacy case file alleges Meta but no mainstream source confirms (not used). Tracker pages say about 1,188 acres on 18 parcels (not used as source). DB Stu LLC began buying from the Southwest Ohio Regional Development Authority in Dec 2024 (per lead description).",
+    "notes": "Promoted from lead oh-brown-db-stu-mt-orab. Fox19 quotes a resident asking about 5,000 to 7,000 construction workers (not an official projection). No MW, investment or named end user in these two sources; an advocacy case file alleges Meta but no mainstream source confirms (not used). Tracker pages say about 1,188 acres on 18 parcels (not used as source). DB Stu LLC began buying from the Southwest Ohio Regional Development Authority in Dec 2024 (per lead description).",
     "id": "oh-brown-db-stu-mt-orab-mega-site",
     "name": "Mt. Orab Mega-Site",
     "owner": "DB Stu LLC (end user not named)",

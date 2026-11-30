@@ -1104,8 +1104,8 @@
     "state": "NJ",
     "county": "Gloucester County",
     "town": "Monroe Township",
-    "lat": null,
-    "lng": null,
+    "lat": 39.635988,
+    "lng": -74.93328,
     "stage": "blocked",
     "announced": null,
     "confidence": "medium",
@@ -1179,7 +1179,11 @@
       "news": "2026-10-28",
       "opposition": "2026-10-28"
     },
-    "notes": "About 1 million sq ft data center proposed at 3043 Black Horse Pike, Williamstown section of Monroe Township, Gloucester County (Inquirer, NJ101.5, NJ Monitor; read via search summaries 2026-10-28). Township repealed earlier approvals, called the application incomplete and banned data centers township-wide; Hexa's 102-page, 20-count complaint seeks $300M in damages (a damages claim, not the project cost, so investment_usd is null). Federal docket D.N.J. (filed/removed July 6, 2026). No MW figure published; counted as large on the ~1M sq ft size. Promoted from lead nj-gloucester-hexa-williamstown."
+    "notes": "About 1 million sq ft data center proposed at 3043 Black Horse Pike, Williamstown section of Monroe Township, Gloucester County (Inquirer, NJ101.5, NJ Monitor; read via search summaries 2026-10-28). Township repealed earlier approvals, called the application incomplete and banned data centers township-wide; Hexa's 102-page, 20-count complaint seeks $300M in damages (a damages claim, not the project cost, so investment_usd is null). Federal docket D.N.J. (filed/removed July 6, 2026). No MW figure published; counted as large on the ~1M sq ft size. Promoted from lead nj-gloucester-hexa-williamstown.",
+    "pin_source": "https://www.inquirer.com/south-jersey/monroe-new-jersey-data-center-ban-lawsuit-20260717.html",
+    "pin_address": "3043 Black Horse Pike, Williamstown, NJ",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "nj-monmouth-bellworks-holmdel",
@@ -1202,7 +1206,7 @@
         "unit": "MW (company FAQ: approximately 40 MW; campus power allocation up to about 48 MW)",
         "kind": "real",
         "source": "https://bell.works/lp/holmdel-data-center-faq/",
-        "date": "2026-11-29"
+        "date": "2026-08"
       },
       "acres": null
     },
@@ -1236,7 +1240,7 @@
         "title": "Holmdel data center at Bell Works",
         "outlet": "NJ 101.5",
         "url": "https://nj1015.com/holmdel-data-center-bell-works/",
-        "date": null,
+        "date": "2026-08-21",
         "tone": "neutral"
       },
       {
@@ -1252,6 +1256,6 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Bell Works company FAQ describes a data center of approximately 40 MW in a two-floor building on the footprint of an existing structure at the Holmdel Bell Works campus; current on-site use about 5 MW. Application was filed before Holmdel's Township Committee voted unanimously to ban data centers; township attorney says a complete application is generally reviewed under the rules in place when filed. Status of Planning Board review unknown. Opponents' petition says the building would be 91 feet from nearby homes (opponent claim). Article dates not captured."
+    "notes": "Bell Works company FAQ describes a data center of approximately 40 MW in a two-floor building on the footprint of an existing structure at the Holmdel Bell Works campus; current on-site use about 5 MW. Application was filed before Holmdel's Township Committee voted unanimously to ban data centers; township attorney says a complete application is generally reviewed under the rules in place when filed. Status of Planning Board review unknown. Opponents' petition says the building would be 91 feet from nearby homes (opponent claim). Article dates not captured. Verify 2026-11-29: NJ 101.5 (2026-08-21): 40 MW, site plan filed July 24, 2026, before the township's Aug 11 data center ban. FAQ item dated August 2026. Patch link returned 404 (no archive check possible this run)."
   }
 ]

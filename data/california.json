@@ -241,8 +241,8 @@
     "state": "CA",
     "county": "Santa Clara County",
     "town": "San Jose",
-    "lat": null,
-    "lng": null,
+    "lat": 37.424958,
+    "lng": -121.940047,
     "stage": "building",
     "announced": "2019-11-15",
     "confidence": "high",
@@ -305,7 +305,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "1657 Alviso-Milpitas Road. CEC docket 19-SPPE-04, exemption adopted 2022-07-14. KQED (Sept 2026) says under construction. City of San Jose file CP23-016 (4160 Zanker Rd / 1657 Alviso-Milpitas): two single-story data center buildings ~397,205 sq ft plus ~98,600 sq ft substation, 99 MW max, recycled water cooling."
+    "notes": "1657 Alviso-Milpitas Road. CEC docket 19-SPPE-04, exemption adopted 2022-07-14. KQED (Sept 2026) says under construction. City of San Jose file CP23-016 (4160 Zanker Rd / 1657 Alviso-Milpitas): two single-story data center buildings ~397,205 sq ft plus ~98,600 sq ft substation, 99 MW max, recycled water cooling.",
+    "pin_source": "https://www.sanjoseca.gov/your-government/departments-offices/planning-building-code-enforcement/planning-division/data-center-and",
+    "pin_address": "4160 Zanker Rd, San Jose, CA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "ca-santa-clara-microsoft-sjdc04",

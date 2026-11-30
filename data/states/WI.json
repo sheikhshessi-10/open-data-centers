@@ -4,7 +4,8 @@
     "incentives": "2026-10-15",
     "dockets": "2026-10-15",
     "laws_and_bills": "2026-10-15",
-    "local_rules": "2026-10-15"
+    "local_rules": "2026-10-15",
+    "ballot_measures": "2026-11-29"
   },
   "incentives": [
     {
@@ -178,6 +179,15 @@
       "status": "adopted",
       "source": "https://wisconsinwatch.org/2026/08/wisconsin-10-billion-data-center-proposal-columbia-county-town-pacific-developer/",
       "date": "2026-07"
+    }
+  ],
+  "ballot_measures": [
+    {
+      "place": "Janesville (Rock County)",
+      "what": "Requires a citywide vote before the city leases, sells, transfers or approves development of the former GM/JATCO site when project costs exceed $450M (followed a failed data center proposal there).",
+      "vote_date": "2026-11-03",
+      "result": "passed, 62.82% yes (unofficial Rock County results)",
+      "source": "https://www.wpr.org/news/janesville-passes-ballot-measure-national-wave-against-data-centers"
     }
   ]
 }

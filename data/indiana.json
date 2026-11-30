@@ -881,7 +881,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Plan Commission unanimously approved both site plans; City Council vote was expected May 20, 2026 (outcome not confirmed). Part of Amazon's $15B northern Indiana plan announced Nov 24, 2025 (about 1,100 jobs across sites). A tracker lists 1,655 MW of backup generation (SBN520/SBN750)."
+    "notes": "Plan Commission unanimously approved both site plans; City Council vote was expected May 20, 2026 (outcome not confirmed). Part of Amazon's $15B northern Indiana plan announced Nov 24, 2025 (about 1,100 jobs across sites). A tracker lists 1,655 MW of backup generation (SBN520/SBN750). Hobart Plan Commission agendas: April 7, 2026 engineering review of 'Data Center Site Plans located at the SE corner of 61st Avenue and Colorado Street' (PC 26-12 Hobart Owner LLC, 171.19 acres; PC 26-14 Wylie Capital/Langan Engineering, 605 acres); May 7, 2026 public hearings on PC 26-12 (168 acres SE of 61st Ave and Arizona St, 'Proposed data center') and the 555-acre Hobart Tech Park plat; a Hobart Tech Park Phase 2 site plan (555 acres) was tabled on the Dec 3, 2026 agenda. Agendas: https://www.cityofhobart.org/AgendaCenter/ViewFile/Agenda/_04072026-2552 ; https://www.cityofhobart.org/AgendaCenter/ViewFile/Agenda/_05072026-2563 ; https://www.cityofhobart.org/AgendaCenter/ViewFile/Agenda/_12032026-2703 . Merges lead in-lake-hobart-devco (its 168-acre parcel matches PC 26-12)."
   },
   {
     "id": "in-shelby-prologis-shelbyville",
@@ -2276,7 +2276,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "Valparaiso Redevelopment Commission unanimously approved an option agreement on Jan. 9, 2025 for Agincourt to buy 180 acres of city land near St. Mary Medical Center off Indiana 49, with a preliminary four-building campus layout; option was just over $9M for the land (GovTech). DCD reported four two-story 157,000 sq ft buildings (search summary, not read directly). Withdrawn 2025-03-11. No MW or dollar figure published; kept as large on the four-building, 180-acre scale."
@@ -2359,7 +2359,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "Indianapolis-based Jumping Bison LLC plans a multi-building data center on 340 acres annexed by Greensburg in 2024; no groundbreaking as of Jan 2026 (Greensburg Daily News 2026-01-15). DCD (page not readable directly; via search) reports a 550-acre site in the Business Enterprise Park along I-74, $800M in two $400M phases, and that the end developer is unclear. Acreage conflict 340 vs 550 unresolved; investment left out of metrics until read from a primary page."
@@ -2430,7 +2430,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "La Porte Board of Zoning Appeals unanimously approved a height variance (to 65 ft) for five new industrial buildings for a data center on 110 acres already zoned industrial in Thomas Rose Industrial Park (ABC57 2026-01-16; Herald-Dispatch 2026-01-15). Petitioner says it already has at least one data center in Northwest Indiana. Separate from Microsoft's La Porte campus in Radius Industrial Park (in-laporte-microsoft-la-porte). Stage 'permitted' reflects only the variance; no MW, dollar or end user published."
@@ -2524,10 +2524,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
-    "notes": "Plan commission narrowly recommended rezoning 2025-08-11; commissioners' final vote was scheduled for 2025-08-18 (IIB). White County EDO confirmed Blue Ladder Development (rep Joshua Levine) and the commissioners hosted a June 29, 2026 open house. As of early July 2026 Blue Ladder had not bought the land or named an end user (DCD via search). Summary-judgment hearing in the Snyder suit set for July 27 (InkFreeNews)."
+    "notes": "Plan commission narrowly recommended rezoning 2025-08-11; commissioners' final vote was scheduled for 2025-08-18 (IIB). White County EDO confirmed Blue Ladder Development (rep Joshua Levine) and the commissioners hosted a June 29, 2026 open house. As of early July 2026 Blue Ladder had not bought the land or named an end user (DCD via search). Summary-judgment hearing in the Snyder suit set for July 27 (InkFreeNews). Verify 2026-11-29: 287 acres (IIB 2025-08-13) re-read and matches; InkFreeNews (2026-06-26) says about 184 acres were ultimately rezoned near U.S. 24 and CR 1100 West. IIB does not name the developer; Blue Ladder is named by InkFreeNews."
   },
   {
     "id": "in-hendricks-radiusdc-plainfield",

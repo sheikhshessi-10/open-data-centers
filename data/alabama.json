@@ -1130,7 +1130,22 @@
     "stage": "announced",
     "announced": null,
     "confidence": "medium",
-    "metrics": {},
+    "metrics": {
+      "power_mw": {
+        "value": 50,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://techradar.com/pro/alabama-town-left-powerless-against-massive-new-bitcoin-mining-data-center-after-developer-finds-loophole-in-state-zoning-laws",
+        "date": "2026-08-19"
+      },
+      "acres": {
+        "value": 15,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://techradar.com/pro/alabama-town-left-powerless-against-massive-new-bitcoin-mining-data-center-after-developer-finds-loophole-in-state-zoning-laws",
+        "date": "2026-08-19"
+      }
+    },
     "transparency": {
       "power_use": "not_asked",
       "water_use": "not_asked",
@@ -1162,14 +1177,14 @@
         "title": "Somerville bitcoin mining data center's future rests in hands of four local homeowners",
         "outlet": "1819 News",
         "url": "https://1819news.com/news/item/somerville-bitcoin-mining-data-centers-future-rests-in-hands-of-four-local-homeowners-morgan-county-commission-chair-urges-them-to-not-give-in",
-        "date": null,
+        "date": "2026-06-20",
         "tone": "neutral"
       },
       {
         "title": "Alabama town left powerless against massive new bitcoin mining data center after developer finds loophole in state zoning laws",
         "outlet": "TechRadar",
         "url": "https://techradar.com/pro/alabama-town-left-powerless-against-massive-new-bitcoin-mining-data-center-after-developer-finds-loophole-in-state-zoning-laws",
-        "date": null,
+        "date": "2026-08-19",
         "tone": "bad"
       }
     ],
@@ -1178,6 +1193,6 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "15 acres near Union Road, southeast Morgan County. Search summaries say several outlets report 50 MW (DCD, TechRadar and 1819 News pages not opened; unverified). Morgan County approved a one-year moratorium 2026-06-23 and Somerville an 18-month one, but reporting says they may be unenforceable (Alabama counties cannot zone; site outside town limits, Somerville has no zoning). Chairman Ray Long says county cannot block it. VoltCore offered households cash and free internet; none accepted (June 2026). Parcel bought by Sovereign Global Solutions, moved to Sovereign Gazelle LLC."
+    "notes": "Verified 2026-11-29: TechRadar (2026-08-19) says VoltCore is building a 50 MW bitcoin mining data center on a 15-acre parcel (10-acre facility) in Somerville, Morgan County; parcel bought by Sovereign Global Solutions Inc., moved to Sovereign Gazelle LLC, with a third LLC, Project Avalanche, linked. 1819 News (2026-06-20) confirms a bitcoin mining data center planned on Union Road in Somerville and that four homeowners could block it by refusing an easement. The 50 MW rests on one outlet. DCD moratorium page refused fetch (403). Morgan County approved a one-year moratorium 2026-06-23 and Somerville an 18-month one, but reporting says they may be unenforceable."
   }
 ]

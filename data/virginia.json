@@ -108,8 +108,8 @@
     "state": "VA",
     "county": "Prince William County",
     "town": "Bristow",
-    "lat": null,
-    "lng": null,
+    "lat": 38.799242,
+    "lng": -77.580945,
     "stage": "permitted",
     "announced": "2023-11",
     "confidence": "medium",
@@ -187,7 +187,11 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Rezoned for up to 9 data centers, up to 3.5 million sq ft and 3 substations. Developer Stanley Martin sold to Amazon Data Services (reported by Washington Business Journal). Update 2026-10-28: EPA ECHO lists 'AMAZON DATA SERVICES INC IAD-264' at 13720 University Blvd, Gainesville (facility 110072219789), permit record with no inspection yet; this may be the first Devlin Technology Park building (not confirmed)."
+    "notes": "Rezoned for up to 9 data centers, up to 3.5 million sq ft and 3 substations. Developer Stanley Martin sold to Amazon Data Services (reported by Washington Business Journal). Update 2026-10-28: EPA ECHO lists 'AMAZON DATA SERVICES INC IAD-264' at 13720 University Blvd, Gainesville (facility 110072219789), permit record with no inspection yet; this may be the first Devlin Technology Park building (not confirmed).",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110072219789",
+    "pin_address": "13720 University Blvd, Gainesville, VA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "va-fauquier-amazon-warrenton",
@@ -6428,8 +6432,8 @@
     "state": "VA",
     "county": "Prince William County",
     "town": "Gainesville",
-    "lat": null,
-    "lng": null,
+    "lat": 38.794201,
+    "lng": -77.589078,
     "stage": "announced",
     "announced": "2024",
     "confidence": "high",
@@ -6480,7 +6484,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Microsoft local page: bought land in Prince William County in 2024; 'The approximately 124-acre property is located on Wellington Road in Gainesville'; 'The project remains in the early planning and permitting stage with actual datacenter construction still a long way off.' InsideNoVa: two parcels (13490 University Blvd and 5941 Wellington Rd) for $465.5M; a 2023 rezoning application seeks up to nearly 4 million sq ft. Promoted from lead va-prince-william-microsoft-gainesville."
+    "notes": "Microsoft local page: bought land in Prince William County in 2024; 'The approximately 124-acre property is located on Wellington Road in Gainesville'; 'The project remains in the early planning and permitting stage with actual datacenter construction still a long way off.' InsideNoVa: two parcels (13490 University Blvd and 5941 Wellington Rd) for $465.5M; a 2023 rezoning application seeks up to nearly 4 million sq ft. Promoted from lead va-prince-william-microsoft-gainesville.",
+    "pin_source": "https://www.insidenova.com/news/politics/microsoft-spends-big-on-data-center-land-near-gainesville/article_d14dc65e-d802-11ee-ac73-7396818a621f.html",
+    "pin_address": "13490 University Blvd, Gainesville, VA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "va-loudoun-amazon-smith-switch",
@@ -7270,8 +7278,8 @@
     "state": "VA",
     "county": "Loudoun County",
     "town": "Chantilly",
-    "lat": null,
-    "lng": null,
+    "lat": 38.918458,
+    "lng": -77.491753,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -7306,7 +7314,11 @@
     "news": [],
     "contacts": [],
     "checked": {},
-    "notes": "Amazon Data Services, Inc. facility at 43673 John Mosby Highway, Chantilly, VA, listed in EPA ECHO (facility 110067157524; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110067157524). AWS building codes in the permit name: IAD-61, IAD-63, IAD-65, IAD-86. EPA ECHO shows an inspection of this facility (latest 2023-06-14), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record). Possibly the Quarry Commerce Center site on Route 50 (lead va-loudoun-amazon-quarry-commerce-center); not confirmed."
+    "notes": "Amazon Data Services, Inc. facility at 43673 John Mosby Highway, Chantilly, VA, listed in EPA ECHO (facility 110067157524; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110067157524). AWS building codes in the permit name: IAD-61, IAD-63, IAD-65, IAD-86. EPA ECHO shows an inspection of this facility (latest 2023-06-14), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record). Possibly the Quarry Commerce Center site on Route 50 (lead va-loudoun-amazon-quarry-commerce-center); not confirmed.",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110067157524",
+    "pin_address": "43673 John Mosby Highway, Chantilly, VA",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "va-loudoun-amazon-sutton-bay",
@@ -7558,8 +7570,8 @@
     "state": "VA",
     "county": "Fairfax County",
     "town": "Herndon",
-    "lat": null,
-    "lng": null,
+    "lat": 38.936494,
+    "lng": -77.424679,
     "stage": "permitted",
     "announced": null,
     "confidence": "high",
@@ -7594,7 +7606,11 @@
     "news": [],
     "contacts": [],
     "checked": {},
-    "notes": "Amazon Data Services, Inc. facility at 13860 Redskin Drive, Herndon, VA, listed in EPA ECHO (facility 110072172712; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110072172712). AWS building codes in the permit name: IAD-500, IAD-501. EPA ECHO lists the facility with a permit record but no inspection yet, so construction or opening is not confirmed; stage kept at 'permitted'. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record)."
+    "notes": "Amazon Data Services, Inc. facility at 13860 Redskin Drive, Herndon, VA, listed in EPA ECHO (facility 110072172712; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110072172712). AWS building codes in the permit name: IAD-500, IAD-501. EPA ECHO lists the facility with a permit record but no inspection yet, so construction or opening is not confirmed; stage kept at 'permitted'. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record).",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110072172712",
+    "pin_address": "13860 Redskin Drive, Herndon, VA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "va-fairfax-amazon-loisdale",
@@ -7705,8 +7721,8 @@
     "state": "VA",
     "county": "Prince William County",
     "town": "Manassas",
-    "lat": null,
-    "lng": null,
+    "lat": 38.760047,
+    "lng": -77.517045,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -7741,7 +7757,11 @@
     "news": [],
     "contacts": [],
     "checked": {},
-    "notes": "Amazon Data Services, Inc. facility at 9000 Freedom Center Blvd, Manassas, VA, listed in EPA ECHO (facility 110070890991; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110070890991). AWS building codes in the permit name: IAD-130, IAD-131, IAD-313, DCA-072. EPA ECHO shows an inspection of this facility (latest 2026-08-07), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record)."
+    "notes": "Amazon Data Services, Inc. facility at 9000 Freedom Center Blvd, Manassas, VA, listed in EPA ECHO (facility 110070890991; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110070890991). AWS building codes in the permit name: IAD-130, IAD-131, IAD-313, DCA-072. EPA ECHO shows an inspection of this facility (latest 2026-08-07), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record).",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110070890991",
+    "pin_address": "9000 Freedom Center Blvd, Manassas, VA",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "va-prince-william-amazon-innovation-drive",
@@ -7849,8 +7869,8 @@
     "state": "VA",
     "county": "Prince William County",
     "town": "Manassas",
-    "lat": null,
-    "lng": null,
+    "lat": 38.779146,
+    "lng": -77.556051,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -7885,7 +7905,11 @@
     "news": [],
     "contacts": [],
     "checked": {},
-    "notes": "Amazon Data Services, Inc. facility at 7086 Wellington Road, Manassas, VA, listed in EPA ECHO (facility 110067012672; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110067012672). AWS building codes in the permit name: IAD-73, IAD-74, IAD-193, IAD-194, IAD-602. EPA ECHO shows an inspection of this facility (latest 2024-10-31), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record)."
+    "notes": "Amazon Data Services, Inc. facility at 7086 Wellington Road, Manassas, VA, listed in EPA ECHO (facility 110067012672; a Clean Air Act facility record), retrieved 2026-10-28 (https://echo.epa.gov/detailed-facility-report?fid=110067012672). AWS building codes in the permit name: IAD-73, IAD-74, IAD-193, IAD-194, IAD-602. EPA ECHO shows an inspection of this facility (latest 2024-10-31), so it is built; stage 'running' rests on that record. County from the ECHO record or ZIP code. Size, power and opening year not published. One record per ECHO facility (AWS groups each campus's buildings under one facility record).",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110067012672",
+    "pin_address": "7086 Wellington Road, Manassas, VA",
+    "pin_geocoder": "census",
+    "pin_precision": "address"
   },
   {
     "id": "va-prince-william-amazon-bethlehem-road",
@@ -8485,8 +8509,8 @@
     "state": "VA",
     "county": "Hanover County",
     "town": "Ashland",
-    "lat": null,
-    "lng": null,
+    "lat": 37.76031,
+    "lng": -77.447485,
     "stage": "announced",
     "announced": "2024-05",
     "confidence": "medium",
@@ -8555,11 +8579,15 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30",
       "opposition": "2026-10-30"
     },
-    "notes": "10171 E. Patrick Henry Road (State Route 54), east of I-95 on the Ashland town line. Up to nine 2-story buildings, up to 2.2 million sq ft across the campus (BizSense 2026-05-14); CEO Eric Wells earlier spoke of 2.5-3 million sq ft. Town of Ashland approved zoning for its part in late 2024; Hanover supervisors rejected an earlier county-side version in Dec 2024; the revised county-side rezoning got a 5-2 Planning Commission recommendation on 2026-08-20; no Board of Supervisors vote found as of 2026-10-30. No MW or dollar figure published; counted as large on floor area. Promoted from lead va-hanover-iron-horse."
+    "notes": "10171 E. Patrick Henry Road (State Route 54), east of I-95 on the Ashland town line. Up to nine 2-story buildings, up to 2.2 million sq ft across the campus (BizSense 2026-05-14); CEO Eric Wells earlier spoke of 2.5-3 million sq ft. Town of Ashland approved zoning for its part in late 2024; Hanover supervisors rejected an earlier county-side version in Dec 2024; the revised county-side rezoning got a 5-2 Planning Commission recommendation on 2026-08-20; no Board of Supervisors vote found as of 2026-10-30. No MW or dollar figure published; counted as large on floor area. Promoted from lead va-hanover-iron-horse.",
+    "pin_source": "https://richmondbizsense.com/2026/05/14/latest-iron-horse-data-center-proposal-teed-up-for-hanover-planning-commission-review/",
+    "pin_address": "10171 E Patrick Henry Road, Ashland, VA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "va-chesterfield-westdulles-tradeport-95",
@@ -8627,10 +8655,10 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
-    "notes": "Chesterfield County's data center status table (as of July 2026, https://www.chesterfield.gov/datacenters) lists 'Tradeport 95, 1250 Battery Brooke Parkway: Not approved; conditional use approval required' (official). TradePort 95 is WestDulles's project name for its Battery Brooke Parkway land (BizSense 2024-02-08). BizSense (2026-10-13) reports the WestDulles data center assemblage at 1500 and 1120 Battery Brooke Parkway; the Board of Zoning Appeals voted 4-0 to uphold the staff ruling that a CUP is needed; WestDulles is weighing a court appeal. No building count, floor area, MW or dollar figure published; counted as large on a 170-acre site plus 260-acre future phase. Merges leads va-chesterfield-tradeport-95 and va-chesterfield-westdulles-battery-brooke."
+    "notes": "Chesterfield County's data center status table (as of July 2026, https://www.chesterfield.gov/datacenters) lists 'Tradeport 95, 1250 Battery Brooke Parkway: Not approved; conditional use approval required' (official). TradePort 95 is WestDulles's project name for its Battery Brooke Parkway land (BizSense 2024-02-08). BizSense (2026-10-13) reports the WestDulles data center assemblage at 1500 and 1120 Battery Brooke Parkway; the Board of Zoning Appeals voted 4-0 to uphold the staff ruling that a CUP is needed; WestDulles is weighing a court appeal. No building count, floor area, MW or dollar figure published; counted as large on a 170-acre site plus 260-acre future phase. Merges leads va-chesterfield-tradeport-95 and va-chesterfield-westdulles-battery-brooke. Verify 2026-11-29: BizSense (2026-10-13) re-read: BZA denied WestDulles's appeal 4-0; gives the address as 1500 Battery Brooke Parkway (550-acre assemblage, 170-acre project site), while the county status table says 1250 Battery Brooke Parkway. Both kept in notes."
   },
   {
     "id": "va-king-george-oasis-dahlgren-west",
@@ -8714,7 +8742,7 @@
       "metrics": "2026-10-30",
       "news": "2026-10-30"
     },
-    "notes": "Off U.S. 301 (James Madison Parkway) just west of NSF Dahlgren. First proposed in 2024 by Potomac Development Group (about 500 acres, 10-15 buildings, about 9M sq ft); Oasis partner Nick Over was a PDG principal. Virginia Business (2026-08-30): 485 acres, 10 buildings, approved, construction not begun. Board of Supervisors approved it unanimously in Aug 2025 (per DCD and Northern Virginia Magazine, not opened directly). Power figure is from the DCD headline only. Promoted from lead va-king-george-dahlgren-west."
+    "notes": "Off U.S. 301 (James Madison Parkway) just west of NSF Dahlgren. First proposed in 2024 by Potomac Development Group (about 500 acres, 10-15 buildings, about 9M sq ft); Oasis partner Nick Over was a PDG principal. Virginia Business (2026-08-30): 485 acres, 10 buildings, approved, construction not begun. Board of Supervisors approved it unanimously in Aug 2025 (per DCD and Northern Virginia Magazine, not opened directly). Power figure is from the DCD headline only. Promoted from lead va-king-george-dahlgren-west. Verify 2026-11-29: Fredericksburg Free Press (2024-04-17) re-read: Potomac Development Group, Dahlgren West, 500 acres, 10-15 buildings, about 9M sq ft off U.S. 301. The 1,200 MW (DCD) and 485-acre (Virginia Business) figures could not be re-read (403); left as is, unverified."
   },
   {
     "id": "va-charles-city-diode-roxbury",
@@ -8795,7 +8823,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30",
       "opposition": "2026-10-30"
     },
@@ -8873,7 +8901,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "641 acres next to Dominion's Surry Nuclear Power Station; would host 20 to 30 data centers plus a hydrogen hub (WNN). Other 2023 coverage cites about 1 GW of data centers (not opened, not entered). No later status (zoning, permits, construction) found as of 2026-10-30, so stage 'announced' may be stale. Promoted from lead va-surry-gep-energy-park."
@@ -8887,8 +8915,8 @@
     "state": "VA",
     "county": "Henrico County",
     "town": "Varina",
-    "lat": null,
-    "lng": null,
+    "lat": 37.48812,
+    "lng": -77.364953,
     "stage": "cancelled",
     "announced": "2025-09",
     "confidence": "medium",
@@ -8951,10 +8979,14 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
-    "notes": "2248 Darbytown Road. Proposal for eight data centers of about 231,603 sq ft each (Virginia Business); Henrico Citizen calls it about 1 million sq ft. First case under Henrico's new data center permit rules; Planning Commission recommended denial (Sept 2025); PUP withdrawn 2025-10-13; vested-rights claim denied by the planning director (Dec 2025) and the Board of Zoning Appeals (2026-02-26). Site now has administrative approval for up to seven industrial buildings. MW/investment not published. Promoted from lead va-henrico-wagner-darbytown."
+    "notes": "2248 Darbytown Road. Proposal for eight data centers of about 231,603 sq ft each (Virginia Business); Henrico Citizen calls it about 1 million sq ft. First case under Henrico's new data center permit rules; Planning Commission recommended denial (Sept 2025); PUP withdrawn 2025-10-13; vested-rights claim denied by the planning director (Dec 2025) and the Board of Zoning Appeals (2026-02-26). Site now has administrative approval for up to seven industrial buildings. MW/investment not published. Promoted from lead va-henrico-wagner-darbytown.",
+    "pin_source": "https://virginiabusiness.com/developer-proposes-henrico-industrial-park-after-resistance-to-data-centers/",
+    "pin_address": "2248 Darbytown Road, Richmond, VA",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "va-wise-oasis-wise-innovation-hub",
@@ -9041,7 +9073,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "Lonesome Pine Regional Business and Technology Park (next to the existing Mineral Gap data center and Lonesome Pine Airport). About 2 million sq ft in nine buildings of about 240,000 sq ft, built in phases over about 10 years. Site already zoned industrial; still needs permits and environmental reviews. Development partner Ross Litkenhous co-founded Oasis Digital Properties. Promoted from lead va-wise-innovation-hub-lonesome-pine."
@@ -9131,7 +9163,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "Wood Haven Technology Park near the I-81/I-581 junction, owned by Roanoke, Roanoke County and Salem through the Western Virginia Regional Industrial Facility Authority. The authority voted 2026-09-11 to start a purchase agreement with Clearview Dynamics; on 2026-10-16 it confirmed Google as the parent, and a Google spokesperson confirmed Clearview is a Google subsidiary. Due diligence through March 2027; entitlements due by Sept 2027. Existing zoning allows data centers. Size, buildings and IT capacity not released. Promoted from lead va-roanoke-county-clearview-wood-haven."
@@ -9209,7 +9241,7 @@
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     },
     "notes": "About 2 million sq ft complex on 87 acres in the Strasburg industrial park (North Shenandoah Industrial & Business Park) next to I-81; information sheet lists construction starting Q3 2027 (WMRA). Under Town of Strasburg site plan review. Local and trade reports cite a $4.5 billion cost and 180 MW (NV Daily, DCD; not opened, not entered). Promoted from lead va-shenandoah-takanock-strasburg."
@@ -9227,7 +9259,7 @@
     "lng": null,
     "stage": "running",
     "announced": "2018-01",
-    "confidence": "medium",
+    "confidence": "low",
     "metrics": {
       "investment_usd": {
         "value": 65000000,
@@ -9302,6 +9334,6 @@
       "metrics": "2026-10-30",
       "news": "2026-10-30"
     },
-    "notes": "Corporate Landing Business Park. Subsea cable landing station and colocation running since 2018 on an about 11-acre site; the Development Authority agreed (Aug 2026) to sell 9 more acres for $1.8M for phase 3 (about 85,000 sq ft, ready second half of 2027). Campus counted as large on phase 3's 25 MW. One record for the whole campus. Promoted from lead va-virginia-beach-globalinx."
+    "notes": "Corporate Landing Business Park. Subsea cable landing station and colocation running since 2018 on an about 11-acre site; the Development Authority agreed (Aug 2026) to sell 9 more acres for $1.8M for phase 3 (about 85,000 sq ft, ready second half of 2027). Campus counted as large on phase 3's 25 MW. One record for the whole campus. Promoted from lead va-virginia-beach-globalinx. Verify 2026-11-29: Virginia Business and DCD pages both returned 403 and search was unavailable; the 25 MW and $65M figures could not be re-read. Confidence lowered to low."
   }
 ]

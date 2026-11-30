@@ -333,7 +333,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "Cheyenne Light, Fuel and Power (Black Hills) filed three Facility Expansion Agreements with Microsoft at FERC (docket ER27-634): 'Microsoft is developing three data center campuses within Cheyenne Light's certificated retail service territory' (Meadowlark, Equality and Frontier campuses). Microsoft pays for the new delivery-point facilities through contributions in aid of construction; construction waits on Wyoming PSC certificates.",
+        "source": "https://elibrary.ferc.gov/eLibrary/filelist?accession_number=20261124-5256",
+        "date": "2026-11-24"
+      }
+    ],
     "opposition": [],
     "scrutiny": [
       {
@@ -356,7 +362,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Company promises 'hundreds' of full-time roles and 'thousands' of construction tradespeople (no numbers given). Multiyear plan; several steps need public hearings. Could be treated as a phase of the existing Microsoft Cheyenne campus; kept separate because it is a new 3,200-acre site. Scrutiny item and Tribune Eagle article come from a search summary; reopen to confirm."
+    "notes": "Company promises 'hundreds' of full-time roles and 'thousands' of construction tradespeople (no numbers given). Multiyear plan; several steps need public hearings. Could be treated as a phase of the existing Microsoft Cheyenne campus; kept separate because it is a new 3,200-acre site. Scrutiny item and Tribune Eagle article come from a search summary; reopen to confirm. 2026-11-24 FERC filing (ER27-634, accession 20261124-5256) names three new Microsoft campuses served by Cheyenne Light: Meadowlark, Equality and Frontier. Site coordinates and load forecasts are redacted, so which campus sits where (Bison Business Park, Southeast Cheyenne, or elsewhere) is not known; tied to this expansion record for now, not to the running North Range campus. Split into separate records once the Wyoming PSC certificate filings show locations."
   },
   {
     "id": "wy-laramie-related-digital-cheyenne",

@@ -404,8 +404,8 @@
     "state": "NY",
     "county": "Erie County",
     "town": "Buffalo",
-    "lat": null,
-    "lng": null,
+    "lat": 42.918147,
+    "lng": -78.820581,
     "stage": "running",
     "announced": null,
     "confidence": "high",
@@ -448,7 +448,11 @@
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "Bitcoin mining facility at 1001 East Delavan Ave., Buffalo: over 60,000 sq ft under a 99-year lease (10-K filed 2026-03-31). Company footprint page lists Buffalo as an owned and operated node. Site MW not given separately: the 10-K says 141.7 MW available across its New York sites; a line reading '18.7 MW secured in Buffalo Alabama' is ambiguous and not used. Opening date not sourced (lease dated 2021-12-21)."
+    "notes": "Bitcoin mining facility at 1001 East Delavan Ave., Buffalo: over 60,000 sq ft under a 99-year lease (10-K filed 2026-03-31). Company footprint page lists Buffalo as an owned and operated node. Site MW not given separately: the 10-K says 141.7 MW available across its New York sites; a line reading '18.7 MW secured in Buffalo Alabama' is ambiguous and not used. Opening date not sourced (lease dated 2021-12-21).",
+    "pin_source": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026037677/ea0283764-10k_digipower.htm",
+    "pin_address": "1001 E Delavan Ave, Buffalo, NY",
+    "pin_geocoder": "osm",
+    "pin_precision": "address"
   },
   {
     "id": "ny-niagara-digipowerx-north-tonawanda",
@@ -1093,15 +1097,9 @@
     "lng": null,
     "stage": "building",
     "announced": "2024-04-01",
-    "confidence": "medium",
+    "confidence": "high",
     "metrics": {
-      "investment_usd": {
-        "value": 250000000,
-        "unit": "USD (building about $50M plus about $200M computing infrastructure, UB estimate)",
-        "kind": "estimate",
-        "source": "https://www.buffalo.edu/news/key-issues/empire-ai-research-computing-center.html",
-        "date": "2026-11-29"
-      },
+      "investment_usd": null,
       "power_mw": {
         "value": 20,
         "unit": "MW (starts at up to 5 MW, planned upgrades to 20 MW)",
@@ -1142,7 +1140,7 @@
         "title": "Governor Hochul announces Empire AI Beta fully online",
         "outlet": "Governor of New York",
         "url": "https://www.governor.ny.gov/news/governor-hochul-announces-empire-ai-beta-fully-online-federal-government-takes-inspiration-new",
-        "date": null,
+        "date": "2026-08-05",
         "tone": "neutral"
       }
     ],
@@ -1151,6 +1149,6 @@
       "metrics": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "UB FAQ page (dated 2026-11-18): new 46,000 sq ft research computing center on North Campus, initial use up to 5 MW, planned upgrades to 20 MW; construction began late 2026; operational about 2028. Cost: a Buffalo News report on a UB tour (about 2024) quoted UB's Venu Govindaraju at roughly $50M for the building and $200M for computing infrastructure; not re-verified at source, so kind is estimate. Empire AI Beta ($40M machine) already runs at UB. Public university research facility, kept because it passes the 20 MW / $100M test."
+    "notes": "UB FAQ page (dated 2026-11-18): new 46,000 sq ft research computing center on North Campus, initial use up to 5 MW, planned upgrades to 20 MW; construction began late 2026; operational about 2028. Cost: a Buffalo News report on a UB tour (about 2024) quoted UB's Venu Govindaraju at roughly $50M for the building and $200M for computing infrastructure; not re-verified at source, so kind is estimate. Empire AI Beta ($40M machine) already runs at UB. Public university research facility, kept because it passes the 20 MW / $100M test. Verify 2026-11-29: The cited UB page gives no facility cost (only the $500M+ statewide initiative), so the $250M estimate was removed; it rested on an unread Buffalo News report. UB page (official) confirms 46,000 sq ft, up to 5 MW rising to 20 MW, construction began late 2026, operational late summer 2028; confidence raised to high (official source)."
   }
 ]

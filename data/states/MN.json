@@ -95,6 +95,14 @@
       "status": "rejected",
       "source": "https://www.co.nobles.mn.us/wp-content/uploads/2026/05/260519a.pdf",
       "date": "2026-04-21"
+    },
+    {
+      "place": "Rochester (Olmsted County)",
+      "type": "moratorium",
+      "what": "City Council voted 5-1 for an interim ordinance pausing data center development in city limits for one year while the city studies best practices; no pending applications.",
+      "status": "in effect (adopted 2026-11-16)",
+      "source": "https://www.kttc.com/2026/11/17/rochester-city-council-approves-one-year-pause-data-centers/",
+      "date": "2026-11-16"
     }
   ]
 }

@@ -122,8 +122,8 @@
     "state": "KY",
     "county": "McCracken County",
     "town": "Paducah",
-    "lat": null,
-    "lng": null,
+    "lat": 37.112183,
+    "lng": -88.808542,
     "stage": "announced",
     "announced": "2026-07-29",
     "confidence": "high",
@@ -205,7 +205,11 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Announced by the U.S. Department of Energy on 2026-07-29 as a public-private partnership on federal land (DOE release quoted by the Lantern; DOE URL not captured). 'More than $100 billion' covers the data center and the power plants together. 1.8 GW data center capacity. Confidence high because the announcement is from DOE, an official source, though only seen through the Lantern."
+    "notes": "Announced by the U.S. Department of Energy on 2026-07-29 as a public-private partnership on federal land (DOE release quoted by the Lantern; DOE URL not captured). 'More than $100 billion' covers the data center and the power plants together. 1.8 GW data center capacity. Confidence high because the announcement is from DOE, an official source, though only seen through the Lantern.",
+    "pin_source": "https://echo.epa.gov/detailed-facility-report?fid=110072153892",
+    "pin_address": "DOE Paducah Gaseous Diffusion Plant site, 5600 Hobbs Road, Paducah, KY (host site; campus is on this former nuclear plant site)",
+    "pin_geocoder": "osm",
+    "pin_precision": "facility"
   },
   {
     "id": "ky-mccracken-riot-paducah",

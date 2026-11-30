@@ -457,7 +457,7 @@
     "scrutiny": [],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-30",
+      "metrics": "2026-11-29",
       "news": "2026-10-30"
     }
   },
@@ -474,7 +474,7 @@
     "lng": null,
     "stage": "announced",
     "announced": "2026-06-26",
-    "confidence": "medium",
+    "confidence": "low",
     "news": [
       {
         "title": "Parsons City Commission to Consider Land Purchase Option for Planned Micro-Data Center",
@@ -491,7 +491,7 @@
         "tone": "neutral"
       }
     ],
-    "notes": "Parsons City Commission approved a six-month (extendable) purchase option agreement with Texas-based HyperDataGrid in early July 2026 for 20-plus acres in Tolen Creek Industrial Park; construction needs separate approval. Right at the 20 MW bar. KOAM also covered it. Promotes lead ks-labette-hyperdatagrid-parsons.",
+    "notes": "Parsons City Commission approved a six-month (extendable) purchase option agreement with Texas-based HyperDataGrid in early July 2026 for 20-plus acres in Tolen Creek Industrial Park; construction needs separate approval. Right at the 20 MW bar. KOAM also covered it. Promotes lead ks-labette-hyperdatagrid-parsons. Verify 2026-11-29: Neither source could be opened (Parsons Chamber and DCD both 403) and search was unavailable; 20 MW sits exactly at the bar. Kept, confidence lowered to low until a city record is read.",
     "metrics": {
       "investment_usd": null,
       "power_mw": {

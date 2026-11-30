@@ -1596,6 +1596,11 @@
         "what": "Two 4th District councilmembers publicly oppose the project (demolition of the historic Western Newspaper Union building, few jobs)",
         "source": "https://www.kctv5.com/2026/07/27/two-kansas-city-councilmembers-oppose-proposed-downtown-kansas-city-data-center/",
         "date": "2026-07-27"
+      },
+      {
+        "what": "Kansas City City Council unanimously voted against the proposal (Thursday, Nov 12, 2026), upholding the Plan Commission denial",
+        "source": "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-denies-downtown-data-center-as-sen-hawley-calls-for-nationwide-moratorium",
+        "date": "2026-11-12"
       }
     ],
     "scrutiny": [],
@@ -1642,7 +1647,7 @@
       "news": "2026-10-28",
       "opposition": "2026-10-28"
     },
-    "notes": "20-story, ~384 ft, 141,000 sq ft tower designed by SOM on a 0.23-acre site at 10th and Central (Quality Hill), replacing the historic Western Newspaper Union building; only two floors would hold servers per KCUR. Miami-based Revitalization Unlimited (CEO Steve Austin). City Plan Commission denied it 6-0 on Aug 5, 2026; no City Council vote found as of 2026-10-28, so stage blocked (could be revived by council override). Promoted from lead mo-jackson-revitalization-unlimited-kc-tower. Nov 12, 2026: City Council unanimously denied the proposal (KSHB; date per isadatacentercoming tracker, KSHB says 'Thursday'), upholding the Plan Commission denial. Stage stays blocked."
+    "notes": "20-story, ~384 ft, 141,000 sq ft tower designed by SOM on a 0.23-acre site at 10th and Central (Quality Hill), replacing the historic Western Newspaper Union building; only two floors would hold servers per KCUR. Miami-based Revitalization Unlimited (CEO Steve Austin). City Plan Commission denied it 6-0 on Aug 5, 2026; no City Council vote found as of 2026-10-28, so stage blocked (could be revived by council override). Promoted from lead mo-jackson-revitalization-unlimited-kc-tower. Nov 12, 2026: City Council unanimously denied the proposal (KSHB article published 2026-11-12 18:27 CST says the vote was 'Thursday afternoon', which is Nov 12), upholding the Plan Commission denial. Stage stays blocked."
   },
   {
     "operator": null,
@@ -1751,6 +1756,6 @@
       "opposition": "2026-11-29",
       "news": "2026-11-29"
     },
-    "notes": "Promoted from lead mo-nodaway-reload. ReLoad (Chicago) first approached county economic development in late 2025 and handed the project to Scale Microgrids (New Jersey), per Sheridan Express 2026-05-02; KXCV (2026-08-10) names Scaled Microgrids as the developer. Figures are the developer's presentation as reported ($6B, 600 MW, ~700 acres, 10-year buildout; earlier KXCV coverage said $4B). Water plan reported as 600-650k gal/day of Maryville wastewater (revised from 1.5M gal/day). Permitting had not begun as of 2026-05-02. Maryville also passed its own moratorium. Developer decision on proceeding not found."
+    "notes": "Promoted from lead mo-nodaway-reload. ReLoad (Chicago) first approached county economic development in late 2025 and handed the project to Scale Microgrids (New Jersey), per Sheridan Express 2026-05-02; KXCV (2026-08-10) names Scaled Microgrids as the developer. Figures are the developer's presentation as reported ($6B, 600 MW, ~700 acres, 10-year buildout; earlier KXCV coverage said $4B). Water plan reported as 600-650k gal/day of Maryville wastewater (revised from 1.5M gal/day). Permitting had not begun as of 2026-05-02. Maryville also passed its own moratorium. Developer decision on proceeding not found. Audit 2026-11-29: KXCV (2026-04-30) called it a proposed $4 billion data center, while Sheridan Express (2026-05-02) reports $6B, 600 MW, about 700 acres; figures conflict, kept as estimates."
   }
 ]

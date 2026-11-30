@@ -46,6 +46,13 @@
       "what": "Large-load law, signed and effective June 20, 2025. Applies to new or expanded loads over 75 MW at one site (PUC may lower it). PUC must set ERCOT interconnection standards: study fee of at least $100,000, proof of site control, per-MW financial security. Large loads must help pay connection costs; PUC must review transmission cost allocation (incl. 4CP) by Dec 31, 2026. Loads connected after Dec 31, 2025 must install equipment allowing curtailment during firm load shed; ERCOT to buy emergency demand reductions from 75 MW+ loads; large loads must disclose backup generation. New large loads netting against existing generators need ERCOT study and PUC approval.",
       "source": "https://capitol.texas.gov/tlodocs/89R/analysis/html/SB00006F.htm",
       "date": "2025-06-20"
+    },
+    {
+      "name": "SB 293 (90th Legislature)",
+      "status": "pending",
+      "what": "Sen. Huffman (with 23 co-authors): repeals the sales and use tax exemptions for property used in certain data centers and large data center projects. Filed in the Senate 2026-11-09.",
+      "source": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB293",
+      "date": "2026-11-09"
     }
   ],
   "news": [
@@ -76,6 +83,13 @@
       "url": "https://www.dlapiper.com/en/insights/publications/2026/09/governor-abbott-expands-data-center-permitting-pause",
       "date": "2026-09",
       "tone": "neutral"
+    },
+    {
+      "title": "Governor-elect Gina Hinojosa (defeated Abbott) says she will issue a moratorium on data center approvals until the Legislature passes consumer and environmental protections, going beyond Abbott's pause on grid connections and environmental permits",
+      "outlet": "Inside Global Tech (Covington)",
+      "url": "https://www.insideglobaltech.com/2026/11/25/november-2026-local-ballot-measures-address-data-center-development/",
+      "date": "2026-11-25",
+      "tone": "bad"
     }
   ],
   "local_rules": [
