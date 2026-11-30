@@ -268,5 +268,99 @@
       "news": "2026-10-15"
     },
     "notes": "BLM Four Rivers Field Office application received Aug 2025 ('announced' = application month); pre-planning phase; notice of intent planned before end of 2026. Multi-building campus on Kuna-Mora Road with a natural-gas plant in the preliminary design; rights of way into Elmore County. MW and water not disclosed. Opposed by Sierra Club Idaho (press release, Sept 2026; not read in full)."
+  },
+  {
+    "id": "id-cassia-terravolt-declo",
+    "name": "TerraVolt Declo data center campus",
+    "owner": "TerraVolt Holdings, Inc.",
+    "operator": null,
+    "tier": "large",
+    "state": "ID",
+    "county": "Cassia County",
+    "town": "Declo",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-10-30",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 240,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://w.media/?p=45038",
+        "date": "2026-11-02"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Islanded behind-the-meter natural gas generation; firm gas supply of 55,000 MMBtu/day near the Williams Northwest Pipeline",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://w.media/?p=45038",
+        "date": "2026-11-02"
+      },
+      "cooling_type": {
+        "value": "Closed-loop water cooling",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.eastidahonews.com/?p=882980",
+        "date": "2026-11-11"
+      },
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 1077,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://w.media/?p=45038",
+        "date": "2026-11-02"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "TerraVolt Holdings announced options on 1,077 acres near Declo for a 240 MW behind-the-meter gas-powered data center campus.",
+        "source": "https://w.media/?p=45038",
+        "date": "2026-10-30"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "TerraVolt plans 240 MW behind-the-meter data center campus in Idaho",
+        "outlet": "W.Media",
+        "url": "https://w.media/?p=45038",
+        "date": "2026-11-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Declo residents bring heated questions to open house on proposed TerraVolt data center campus plan",
+        "outlet": "East Idaho News",
+        "url": "https://www.eastidahonews.com/?p=882980",
+        "date": "2026-11-11",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead id-cassia-terravolt. TerraVolt press release dated 2026-10-30 (via GlobeNewswire, read through W.Media 2026-11-02): option agreements on 1,077 acres near Declo, 240 MW initial on-site gas generation; it plans to sell construction-ready parcels to data center operators. East Idaho News (2026-11-11): about 1,100 acres optioned, CEO says about 300 to 400 acres would be developed; heated open house in Declo; next step is a land use application to Cassia County Planning and Zoning, none filed yet. A change.org petition opposes it (not used as a source). Options only, so stage announced."
   }
 ]

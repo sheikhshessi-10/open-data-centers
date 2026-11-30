@@ -9831,5 +9831,608 @@
       "metrics": "2026-10-30"
     },
     "notes": "Texas TDLR (TABS) registrations, all owner Amazon Data Services, Inc., on County Road 241, Floydada, TX 79235, Floyd County (read 2026-10-30): TABS2026025594 'CONFIDENTIAL DATA CENTER' Building A, 1752 CR 241, filed 2026-07-20; 'Horizon Junction' Buildings B (1762 CR 241), C and D (1782 CR 241), filed 2026-08-05, each a 189,060 sq ft data center building, $300M, start 8/1/2026, completion 4/1/2027 (TABS2026027103/27104/27105); Building M water building 4,067 sq ft $2M (TABS2026027106); Buildings L (31,739 sq ft, TABS2026028130) and N (1,575 sq ft, TABS2026028129), $16M each, filed 2026-08-18. Design firm Gensler; status 'Project Registered'. Stage 'announced': a TDLR registration is not a building permit and no construction confirmed. Also reported by DCD (article not read, 403). Promotes lead tx-floyd-amazon-horizon-junction."
+  },
+  {
+    "id": "tx-tom-green-beacon-dove-creek",
+    "name": "Dove Creek Technology Campus (Westline site)",
+    "owner": "Beacon Data Centers (Westline TX Holdings LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Tom Green County",
+    "town": "San Angelo area",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "power_mw": {
+        "value": 2409,
+        "unit": "MW up to, on-site gas power plant supplying co-located data center (TCEQ air permit application as reported)",
+        "kind": "real",
+        "source": "https://news.oilandgaswatch.org/template/brief/company-plans-massive-gas-power-plant-for-data-center-south-of-san-angelo-texas",
+        "date": "2026-06-25"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "TCEQ announced the air construction permit application for the Dove Creek Technology Campus Power Plant (Westline site)",
+        "source": "https://news.oilandgaswatch.org/template/brief/company-plans-massive-gas-power-plant-for-data-center-south-of-san-angelo-texas",
+        "date": "2026-06-16"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Residents objected at April 2026 meeting; commissioner Shawn Nanny opposed; resolution urging stronger state data center rules (2026-04-20)",
+        "source": "https://sanangelolive.com/news/county/2026-04-20/tom-green-county-calls-stronger-data-center-regulation",
+        "date": "2026-04-20"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Another Data Center Wants to Come to Tom Green County",
+        "outlet": "San Angelo LIVE!",
+        "url": "https://sanangelolive.com/news/county/2026-04-08/another-data-center-wants-come-tom-green-county",
+        "date": "2026-04-08",
+        "tone": "neutral"
+      },
+      {
+        "title": "Tom Green County Commissioners Reject Data Center Moratorium",
+        "outlet": "San Angelo LIVE!",
+        "url": "https://sanangelolive.com/news/county/2026-06-02/tom-green-county-commissioners-reject-data-center-moratorium",
+        "date": "2026-06-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Dove Creek Data Center Has Applied for a TCEQ Permit: Here's What to Know",
+        "outlet": "San Angelo LIVE!",
+        "url": "https://sanangelolive.com/comment/49688",
+        "date": "2026-08-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Company plans massive gas power plant for data center south of San Angelo, Texas",
+        "outlet": "Oil & Gas Watch",
+        "url": "https://news.oilandgaswatch.org/template/brief/company-plans-massive-gas-power-plant-for-data-center-south-of-san-angelo-texas",
+        "date": "2026-06-25",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "TCEQ announced Westline TX Holdings LLC's air construction permit application on 2026-06-16 (site 0.25 mi south of US 67 on FM 2335, west Tom Green County). Reported capacity up to 2,409 MW via an Oil & Gas Watch brief of the application (permit number not read; TCEQ page not fetched). Local reporting: construction possibly from 2027, 1,200 construction jobs, 300+ permanent jobs (San Angelo LIVE). Beacon presented to commissioners 2026-06-02; court declined a moratorium. Rep. Drew Darby asked TCEQ for a public meeting. Formerly Dove Creek Technology Campus."
+  },
+  {
+    "id": "tx-cameron-eneus-harlingen",
+    "name": "Eneus Energy Harlingen RGV campus",
+    "owner": "Eneus Energy",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Cameron County",
+    "town": "Harlingen",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "City of Harlingen 120-day moratorium on data center approvals",
+        "source": "https://therealdeal.com/texas/2026/05/26/harlingen-city-officials-approve-120-day-data-center-moratorium-to-modernize-land-regulations/",
+        "date": "2026-05-26"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "1,785-acre data center sets sight on development in Cameron County",
+        "outlet": "Advance News Journal",
+        "url": "https://www.anjournal.com/news-observations/1785-acre-data-center-sets-sight-development-cameron-county",
+        "date": "2026-07-07",
+        "tone": "neutral"
+      },
+      {
+        "title": "Harlingen city officials approve 120-day data center moratorium to modernize land regulations",
+        "outlet": "The Real Deal",
+        "url": "https://therealdeal.com/texas/2026/05/26/harlingen-city-officials-approve-120-day-data-center-moratorium-to-modernize-land-regulations/",
+        "date": "2026-05-26",
+        "tone": "neutral"
+      },
+      {
+        "title": "Harlingen mayor raises questions after data center meeting",
+        "outlet": "Valley Morning Star (via AOL)",
+        "url": "https://www.aol.com/articles/harlingen-mayor-raises-questions-data-010400670.html",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 1,785 acres (a 2025 option covered 1,775 acres) near Valley International Airport; Eneus site says multi-billion; trackers say 1-2 GW and $14B (unverified). Harlingen WaterWorks board approved a 50-year contract (6-0) for up to 4.6M gal/day of treated effluent (potable backup) with RGV Property LLC (Advance News Journal). Harlingen 120-day moratorium on data center approvals (May 2026). Baxtel says Eneus sued Cameron County and the Texas AG over sealed records in May 2026 (single aggregator, unverified). Separate parcels from Fluidstack Cameron site (tx-cameron-fluidstack-harlingen) per Baxtel/Cleanview, about 1.3 miles apart; overlap not ruled out by deed records."
+  },
+  {
+    "id": "tx-harris-serverfarm-houston-cutten",
+    "name": "Serverfarm Houston campus (CTX2 / HOU2, Cutten Rd)",
+    "owner": "Serverfarm",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Harris County",
+    "town": "Houston",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 137000000,
+        "unit": "USD estimated cost, TDLR TABS filing",
+        "kind": "real",
+        "source": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025014250",
+        "date": "2025-03-14"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "TDLR TABS registration for 438,000 sq ft, $137M project at 15555 Cutten Rd",
+        "source": "https://www.tdlr.texas.gov/TABS/Projects/TABS2025014250",
+        "date": "2025-03-14"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Serverfarm files to build two more data centers in Houston, Texas",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/serverfarm-files-to-build-two-more-data-centers-in-houston-texas",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Serverfarm acquires two data centers in Houston, Texas",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/serverfarm-acquires-two-data-centers-in-houston-texas/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "TDLR TABS project TABS2025014250 'serverfarm - CTX2', 15555 Cutten Rd, Houston 77070, Harris County, owner Serverfarm, est. $137,000,000, 438,000 sq ft, registered 2025-03-14, start 2025-07-11, completion 2026-07-10 (current status after that date unknown). Serverfarm bought two Houston-area campuses in Sept 2024 (250 acres total, 500 MW+ potential, on-site substations); the other is HOU1, 28401 Betka Rd, Hockley, Harris County, 197 acres. Jan 2026 $3B credit facility (Energy Capital HTX). The 500 MW/250-acre figure is a company potential, not a filing. Hockley campus could become its own record."
+  },
+  {
+    "id": "tx-caldwell-powerhouse-uhland",
+    "name": "PowerHouse Caldwell Valley Technology Park campus (Uhland)",
+    "owner": "PowerHouse Data Centers",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Caldwell County",
+    "town": "Uhland",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Uhland residents resisted the developers (Austin Chronicle)",
+        "source": "https://www.austinchronicle.com/news/how-data-centers-are-eating-up-rural-texas/",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "PowerHouse Plans Austin Suburb Data Center But Seeks To Skirt City Control",
+        "outlet": "Bisnow",
+        "url": "https://www.bisnow.com/news/austin/data-center-development/powerhouse-plans-austin-suburb-data-center-skirt-city-control-134437",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "PowerHouse looking to build 500-acre data center near Austin, Texas",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/powerhouse-looking-to-build-500-acre-data-center-near-austin-texas/",
+        "date": "2026-05-06",
+        "tone": "neutral"
+      },
+      {
+        "title": "How data centers are eating up rural Texas",
+        "outlet": "Austin Chronicle",
+        "url": "https://www.austinchronicle.com/news/how-data-centers-are-eating-up-rural-texas/",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 500 acres inside the Tract-developed Caldwell Valley Technology Park near Uhland; PowerHouse petitioned to be released from Uhland's jurisdiction so only Caldwell County regulates it (Bisnow, DCD). Treated as a separate campus from tx-caldwell-tract-uhland (different developer) but sits in the same park; merge if later filings show it is a Tract tenant. MW and investment not stated. Local resistance (Austin Chronicle)."
+  },
+  {
+    "id": "tx-williamson-prominent-mesones-jarrell",
+    "name": "Mesones Prime campus (Jarrell)",
+    "owner": "Prominent Property Group",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Williamson County",
+    "town": "Jarrell",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Rise in data centers lead to opportunities, questions for Williamson County residents",
+        "outlet": "Williamson County Sun",
+        "url": "https://www.wilcosun.com/node/7478",
+        "date": "2026-04-06",
+        "tone": "neutral"
+      },
+      {
+        "title": "Mesones data center, Jarrell (ConnectCRE)",
+        "outlet": "ConnectCRE",
+        "url": "https://www.connectcre.com/?p=456476",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Team: Prominent Property Group, Savannah Developers, Power Infrastructure Partners. Property zoned for potential data center use after a Sept 2025 council workshop; utility, development and tax incentive agreements not finalized as of 2026-04-06 (Wilco Sun). Search summary of ConnectCRE (page returned 403, not read): about 150 acres at 3911 CR 305, about $850M, 200 MW with gas plus grid power, first building 2027. Treat those numbers as unverified. City projects $7.2M revenue once operating."
+  },
+  {
+    "id": "tx-guadalupe-cloudburst-gigacenter",
+    "name": "CloudBurst San Marcos Gigacenter (Francis Harris Lane)",
+    "owner": "CloudBurst Data Centers",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Guadalupe County",
+    "town": "New Braunfels",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "power_mw": {
+        "value": 1200,
+        "unit": "MW first Gigacenter campus (50 MW first phase, due Q4 2026)",
+        "kind": "real",
+        "source": "https://w.media/cloudburst-breaks-ground-on-1-2-gw-ai-data-center-in-texas/",
+        "date": "2025-11-19"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Residents objected over health and environmental concerns; San Marcos council action on a related proposal (KUT 2026-02-18)",
+        "source": "https://www.kut.org/energy-environment/2026-02-18/san-marcos-city-council-blocks-proposed-data-center",
+        "date": "2026-02-18"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "CloudBurst breaks ground on 1.2 GW AI data center in Texas",
+        "outlet": "W.Media",
+        "url": "https://w.media/cloudburst-breaks-ground-on-1-2-gw-ai-data-center-in-texas/",
+        "date": "2025-11-19",
+        "tone": "neutral"
+      },
+      {
+        "title": "New data center planned near New Braunfels and San Marcos sparks debate",
+        "outlet": "Community Impact",
+        "url": "https://communityimpact.com/san-marcos-buda-kyle/development/new-data-center-planned-near-new-braunfels-and-san-marcos-sparks-debate/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Hays County data center CloudBurst natural gas power",
+        "outlet": "KUT / Texas Standard",
+        "url": "https://texasstandard.org/stories/hays-county-data-center-cloudburst-natural-gas-power/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "96-acre site at 2955 Francis Harris Lane, outside San Marcos city limits and ETJ, straddling Hays and Guadalupe counties; Community Impact says the data center building and any gas plant fall under Guadalupe County, Hays can permit only the admin building (county set to Guadalupe on that basis; W.Media says Hays). Energy Transfer supplies up to 450,000 MMBtu/day gas for an on-site behind-the-meter plant (10-year deal, per W.Media). Groundbreaking reported from a CloudBurst LinkedIn post (W.Media, 2025-11-19); trackers disagree on status. Hays judge says project likely proceeds. Residents raised health and environmental concerns. Not the same as tx-hays-highlander-san-marcos (blocked). Most facts here come from search summaries; only W.Media was opened."
+  },
+  {
+    "id": "tx-liberty-barupon-lamp",
+    "name": "Liberty American Multi-Sourced Power and Innovation Hub (LAMP)",
+    "owner": "BaRupOn LLC / QYK Brands",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Liberty County",
+    "town": "Raywood",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "power_mw": {
+        "value": 3000,
+        "unit": "MW planned over 4-6 phases (company statement)",
+        "kind": "real",
+        "source": "https://spectrumlocalnews.com/tx/austin/news/2026/05/01/liberty-energy-campus",
+        "date": "2026-05-03"
+      },
+      "acres": {
+        "value": 700,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://spectrumlocalnews.com/tx/austin/news/2026/05/01/liberty-energy-campus",
+        "date": "2026-05-03"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Liberty County sought enforcement over construction without permits; residents raised water and TCEQ notice concerns",
+        "source": "https://www.thevindicator.com/article/2867,liberty-county-says-not-so-fast-to-accidental-data-center",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Liberty energy campus",
+        "outlet": "Spectrum News",
+        "url": "https://spectrumlocalnews.com/tx/austin/news/2026/05/01/liberty-energy-campus",
+        "date": "2026-05-03",
+        "tone": "neutral"
+      },
+      {
+        "title": "Liberty County says not so fast to accidental data center",
+        "outlet": "The Vindicator",
+        "url": "https://www.thevindicator.com/article/2867,liberty-county-says-not-so-fast-to-accidental-data-center",
+        "date": null,
+        "tone": "bad"
+      },
+      {
+        "title": "Medical equipment manufacturer pivots chemical plant to data center and manufacturing campus",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/medical-equipment-manufacturer-pivots-chemical-plant-to-data-center-and-manufacturing-campus/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Liberty County residents urged to act on TCEQ comment deadline for Raywood plant",
+        "outlet": "Bluebonnet News",
+        "url": "https://bluebonnetnews.com/2026/05/26/liberty-county-residents-urged-to-act-on-tceq-comment-deadline-for-raywood-plant/",
+        "date": "2026-05-26",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 700 acres at FM 770 and CR 182 near Raywood. Spectrum News (2026-05-03): construction well underway, first phase expected in about 3 months, about 300 jobs, 3 GW planned, behind-the-meter power. Began as a plan for a methacrylic acid/PPE plastics plant. County says it was unaware of a data center and sought enforcement over building without permits (The Vindicator, date not read). QYK Brands applied to TCEQ for a temporary concrete batch plant air permit at 99 CR 182 (Bluebonnet News). The 3 GW is a company claim; no utility or ERCOT record read. Stage 'building' rests on Spectrum plus the county's own enforcement complaint."
+  },
+  {
+    "id": "tx-andrews-cipher-stingray",
+    "name": "Cipher Stingray campus (Amazon lease)",
+    "owner": "Cipher Digital (Stingray Compute LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Andrews County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "power_mw": {
+        "value": 100,
+        "unit": "MW (up to 100 MW; 200 MW expansion planned 2030+)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000041/cifr-20260630.htm",
+        "date": "2026-08-04"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Stingray Compute LLC issued $810M senior secured notes to fund the Stingray data center (Cipher 10-Q)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000041/cifr-20260630.htm",
+        "date": "2026-08-04"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Cipher Digital raises $810 million in junk bonds to build another Amazon data centre in Texas",
+        "outlet": "The Next Web",
+        "url": "https://thenextweb.com/news/cipher-digital-810m-junk-bond-amazon-data-center-texas",
+        "date": "2026-06-08",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "West of the city of Andrews, 250 acres; June 2026 Cipher bought 220 more acres next door for a second phase (search summaries). Stingray Compute LLC issued $810M senior secured notes 2026-06-15 to fund the facility (Cipher 10-Q filed 2026-08-04); 15-year triple-net Amazon lease with no termination for convenience (TNW, 2026-06-08). Energization expected H1 2026 per the 10-K; actual in-service date not read. Lead said county unknown; Andrews County from TNW."
+  },
+  {
+    "id": "tx-potter-zone-frontier-hst",
+    "name": "Zone Frontier Potter County campus",
+    "owner": "Zone Frontier Inc. (with HST Technologies)",
+    "operator": null,
+    "tier": "large",
+    "state": "TX",
+    "county": "Potter County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "acres": {
+        "value": 4077,
+        "unit": "acres leased (200-800 for data center buildings, 1,800+ for solar/storage)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001956741/000121390026105332/ea0306953-8k_zone.htm",
+        "date": "2026-09-24"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Zone Frontier 8-K: ground lease of about 4,077 acres in Potter County with purchase option",
+        "source": "https://www.sec.gov/Archives/edgar/data/0001956741/000121390026105332/ea0306953-8k_zone.htm",
+        "date": "2026-09-24"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Zone Frontier leases land for up to 500 MW Texas data center campus",
+        "outlet": "W.Media",
+        "url": "https://w.media/zone-frontier-leases-land-for-up-to-500-mw-texas-data-center-campus/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Found while re-checking lead tx-potter-randall-unnamed-paxton; this is not one of the unnamed developments in that lead. Zone Frontier subsidiary signed a 30-year ground lease (two 10-year extensions) with GKC Operating LLC on 2026-09-24 (company 8-K), purchase option reported at $100,000/acre before on-site generation operates, $135,000/acre after. Surrounds SPS's existing Potter County 345 kV substation (SPP region). Campus starts at 200 MW, could exceed 500 MW (company press release as relayed by W.Media; not read in primary). Long-term water supply tied to lease. Rent starts only when construction starts; construction must start within 4 years. 8-K details come from search summaries; the filing itself was not opened."
   }
 ]

@@ -3622,5 +3622,78 @@
       "news": "2026-10-30"
     },
     "notes": "Floors 2-6 of the landmarked 1927 office building at 300 W. Adams St. would become a data center with a new ComEd vault in former ground-floor retail space and ten rooftop backup generators. Commission on Chicago Landmarks Permit Review Committee approved with conditions on 2026-08-06; full commission approval still needed (Sun-Times 2026-08-13). City planning says it is exempt from the mayor's new data center review because zoning already allows data centers. Gabal affiliate bought the building in 2023 for $4M. Strategic Value Partners reported as partner (The Real Deal, via search; not read directly). Power is 20.4-50 MW, so it sits at the low edge of the 20 MW bar."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "power_mw": {
+        "value": 48,
+        "unit": "MW (utility power requested from ComEd)",
+        "kind": "real",
+        "source": "https://www.dailyherald.com/20260717/technology/opponents-readying-to-fight-proposed-south-elgin-data-center/",
+        "date": "2026-07-17"
+      },
+      "acres": {
+        "value": 20,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.dailyherald.com/20260717/technology/opponents-readying-to-fight-proposed-south-elgin-data-center/",
+        "date": "2026-07-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "South Elgin village board unanimously rejected annexation and the special use (Aug 2026); online petition passed 5,400 signatures by July 17, 2026",
+        "source": "https://therealdeal.com/chicago/2026/08/19/south-elgin-becomes-latest-village-to-reject-a-data-center/",
+        "date": "2026-08-19"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "South Elgin becomes latest village to reject a data center",
+        "outlet": "The Real Deal",
+        "url": "https://therealdeal.com/chicago/2026/08/19/south-elgin-becomes-latest-village-to-reject-a-data-center/",
+        "date": "2026-08-19",
+        "tone": "bad"
+      },
+      {
+        "title": "Opponents readying to fight proposed South Elgin data center",
+        "outlet": "Daily Herald",
+        "url": "https://www.dailyherald.com/20260717/technology/opponents-readying-to-fight-proposed-south-elgin-data-center/",
+        "date": "2026-07-17",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "notes": "Promoted from lead il-kane-white-rose-project-kilo. About 200,000 sq ft on 20 acres at the northwest corner of Kenyon Road and Route 25 (33W304 Kenyon Rd). Daily Herald (2026-10-13, per earlier lead note) says South Elgin then adopted a temporary moratorium; White Rose said it was 'evaluating options' and may sue. One resident's '48,000 MW' figure is a unit error; 48 MW is the ComEd request. Meets the 20 MW bar on the ComEd figure. Blocked stage is by the annexation denial.",
+    "id": "il-kane-whiterose-south-elgin",
+    "name": "Project Kilo (South Elgin)",
+    "owner": "Whiterose Partners LLC (landowner Kenyon Brothers Co.)",
+    "state": "IL",
+    "county": "Kane County",
+    "town": "South Elgin",
+    "stage": "blocked",
+    "announced": "2026-07-17",
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    }
   }
 ]

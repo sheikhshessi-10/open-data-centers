@@ -2528,5 +2528,94 @@
       "news": "2026-10-30"
     },
     "notes": "Plan commission narrowly recommended rezoning 2025-08-11; commissioners' final vote was scheduled for 2025-08-18 (IIB). White County EDO confirmed Blue Ladder Development (rep Joshua Levine) and the commissioners hosted a June 29, 2026 open house. As of early July 2026 Blue Ladder had not bought the land or named an end user (DCD via search). Summary-judgment hearing in the Snyder suit set for July 27 (InkFreeNews)."
+  },
+  {
+    "id": "in-hendricks-radiusdc-plainfield",
+    "name": "RadiusDC Plainfield campus (AllPoints 18 and 19, Indy I / Indy II)",
+    "owner": "RadiusDC",
+    "operator": null,
+    "tier": "large",
+    "state": "IN",
+    "county": "Hendricks County",
+    "town": "Plainfield",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2026-01-05",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 24,
+        "unit": "MW (RadiusDC campus figure per DatacenterDynamics headline; unverified, page blocked)",
+        "kind": "estimate",
+        "source": "https://www.datacenterdynamics.com/en/news/radiusdc-announces-24mw-data-center-campus-outside-indianapolis-indiana/",
+        "date": "2026-01"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 31,
+        "unit": "acres (per lead record, from DCD; WRTV does not state acres)",
+        "kind": "estimate",
+        "source": "https://www.datacenterdynamics.com/en/news/radiusdc-announces-24mw-data-center-campus-outside-indianapolis-indiana/",
+        "date": "2026-01"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Plainfield Plan Commission minutes of Jan. 5, 2026 cover the RadiusDC primary plat and development plan for two data centers at Smith Rd and AllPoints Pkwy.",
+        "source": "https://www.townofplainfield.com/AgendaCenter/ViewFile/Minutes/_01052026-715",
+        "date": "2026-01-05"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "More than a dozen residents spoke against at the Plan Commission meeting",
+        "source": "https://www.wrtv.com/news/local-news/plainfield-could-be-home-to-the-next-data-center",
+        "date": "2026-01-06"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Plainfield could be home to the next data center",
+        "outlet": "WRTV",
+        "url": "https://www.wrtv.com/news/local-news/plainfield-could-be-home-to-the-next-data-center",
+        "date": "2026-01-06",
+        "tone": "neutral"
+      },
+      {
+        "title": "RadiusDC announces 24MW data center campus outside Indianapolis, Indiana",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/radiusdc-announces-24mw-data-center-campus-outside-indianapolis-indiana/",
+        "date": "2026-01",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Two edge data centers of about 100,000 sq ft each on about 31 acres at the southeast corner of Smith Road and AllPoints Parkway. Plan Commission unanimously approved the primary plat (Jan. 5, 2026). Town council review may have followed; not confirmed. MW caveat: the DCD article and the town minutes returned 403 to me, so the 24 MW (and a staff estimate of about 18 MW per building) come from search-result summaries and the DCD headline; re-check. If under 20 MW this would fall under the size bar."
   }
 ]

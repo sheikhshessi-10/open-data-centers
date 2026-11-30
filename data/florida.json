@@ -940,5 +940,140 @@
       "opposition": "2026-10-28"
     },
     "notes": "Seven-building, about 896,000 sq ft data center campus plus mixed use on private land north of I-75 and south of Yorkshire Street (Activity Center 6 since 2002). City staff finished an initial review and were waiting on the applicant to fix deficiencies (ABC7, Aug 29, 2026); not approved. The ~50 MW figure is from the Suncoast Searchlight report and may be an estimate. City documents not read. Promoted from lead fl-sarasota-north-port-holdings-300."
+  },
+  {
+    "id": "fl-martin-silverfox-indiantown",
+    "name": "Project Silver Fox (13820 Silver Fox Road, Indiantown)",
+    "owner": "Silver Fox 606 LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "FL",
+    "county": "Martin County",
+    "town": "Indiantown",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "acres": {
+        "value": 606,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://www.wptv.com/news/region-martin-county/indiantown/indiantown-project-silver-fox-data-center-plan-returns-with-changes-resident-concerns-remain",
+        "date": "2026-11-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Neighbors' pushback caused withdrawal of first plan; Village of Indiantown considering data center moratorium (Nov 5 meeting); developer lawsuit against the village",
+        "source": "https://cbs12.com/news/local/indiantown-council-sets-november-5-meeting-to-consider-data-center-moratorium-florida-news-local-news-data-center-updates-in-indiantown",
+        "date": "2026-10"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Who is behind the massive data center planned for Indiantown",
+        "outlet": "WPTV",
+        "url": "https://www.wptv.com/news/region-martin-county/indiantown/whos-behind-the-massive-data-center-planned-for-indiantown",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Project Silver Fox data center plan returns with changes, resident concerns remain",
+        "outlet": "WPTV",
+        "url": "https://www.wptv.com/news/region-martin-county/indiantown/indiantown-project-silver-fox-data-center-plan-returns-with-changes-resident-concerns-remain",
+        "date": null,
+        "tone": "bad"
+      },
+      {
+        "title": "Indiantown's data center war escalates as developer takes village to court",
+        "outlet": "CBS12",
+        "url": "https://cbs12.com/news/local/data-center-developer-sues-indiantown-alleges-village-is-illegally-blocking-25m-project-indiantown-martin-county-data-center-silver-fox-606-llc-data-center-lawsuit-25-million-project-village-of-indiantown-village-council-planning-board-data",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Silver Fox 606 LLC proposed a 2M sq ft data processing center (revised as 'waterless') on 606 acres at 13820 Silver Fox Road. Master site plan withdrawn late April 2026 (WPTV 2026-04-29), then a revised proposal returned. Developer sued the Village of Indiantown (writ of prohibition; CBS12 gives a $25M project figure); a Martin County judge enjoined a zoning appeals hearing. Village set a Nov 5 meeting on a moratorium (three sites in the works excluded). Outcome of the suit and vote not found. Article dates not captured; MW not published; large by size (2M sq ft)."
+  },
+  {
+    "id": "fl-osceola-yeehaw-junction-datacenter",
+    "name": "Yeehaw Junction Data Center Campus (rezoning)",
+    "owner": "Unnamed developer (land owned by Yeehaw Ranch LLC and Patricia and Clyde Luke)",
+    "operator": null,
+    "tier": "large",
+    "state": "FL",
+    "county": "Osceola County",
+    "town": "Yeehaw Junction",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-09-18",
+    "confidence": "low",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "acres": {
+        "value": 434,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://www.datacenterdynamics.com/en/news/company-seeks-to-rezone-434-acres-for-data-center-in-osceola-county-florida/",
+        "date": "2024-09-18"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Company seeks to rezone 434 acres for data center in Osceola County, Florida",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/company-seeks-to-rezone-434-acres-for-data-center-in-osceola-county-florida/",
+        "date": "2024-09-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "Big plot of land in Florida could become one of nation's largest data centers",
+        "outlet": "KTVZ (CNN Regional, from WESH)",
+        "url": "https://ktvz.com/cnn-regional/2024/09/18/big-plot-of-land-in-florida-could-become-one-of-nations-largest-data-centers/",
+        "date": "2024-09-18",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Two news sources, both read only as search excerpts (DCD page returned 403): a county official said a company is looking at a 7-million-sq-ft data center on about 450 acres at Yeehaw Junction (WESH/KTVZ, 2024-09-18); DCD says a rezoning of 434 acres was sought, engineering firm Kimley-Horn plans show nine data centers, land owned by Yeehaw Ranch LLC and Patricia and Clyde Luke (which may not be the developer). Developer unnamed; no later status found in this run; MW not published. Confidence low until the rezoning application or later coverage is read directly. Size qualifies as large (7M sq ft)."
   }
 ]

@@ -1079,5 +1079,78 @@
     "pin_source": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/",
     "pin_address": "2000 Corporate Drive, Orangeburg, NY 10962",
     "pin_geocoder": "osm"
+  },
+  {
+    "id": "ny-erie-empire-ai-ub",
+    "name": "Empire AI Gamma (University at Buffalo)",
+    "owner": "Empire AI Consortium (University at Buffalo)",
+    "operator": null,
+    "tier": "large",
+    "state": "NY",
+    "county": "Erie County",
+    "town": "Amherst (UB North Campus)",
+    "lat": null,
+    "lng": null,
+    "stage": "building",
+    "announced": "2024-04-01",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 250000000,
+        "unit": "USD (building about $50M plus about $200M computing infrastructure, UB estimate)",
+        "kind": "estimate",
+        "source": "https://www.buffalo.edu/news/key-issues/empire-ai-research-computing-center.html",
+        "date": "2026-11-29"
+      },
+      "power_mw": {
+        "value": 20,
+        "unit": "MW (starts at up to 5 MW, planned upgrades to 20 MW)",
+        "kind": "real",
+        "source": "https://www.buffalo.edu/news/key-issues/empire-ai-research-computing-center.html",
+        "date": "2026-11-18"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "UB: Empire AI center will use up to 5 MW initially with upgrades to 20 MW; construction began late 2026.",
+        "source": "https://www.buffalo.edu/news/key-issues/empire-ai-research-computing-center.html",
+        "date": "2026-11-18"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Empire AI research computing center",
+        "outlet": "University at Buffalo",
+        "url": "https://www.buffalo.edu/news/key-issues/empire-ai-research-computing-center.html",
+        "date": "2026-11-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "Governor Hochul announces Empire AI Beta fully online",
+        "outlet": "Governor of New York",
+        "url": "https://www.governor.ny.gov/news/governor-hochul-announces-empire-ai-beta-fully-online-federal-government-takes-inspiration-new",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "UB FAQ page (dated 2026-11-18): new 46,000 sq ft research computing center on North Campus, initial use up to 5 MW, planned upgrades to 20 MW; construction began late 2026; operational about 2028. Cost: a Buffalo News report on a UB tour (about 2024) quoted UB's Venu Govindaraju at roughly $50M for the building and $200M for computing infrastructure; not re-verified at source, so kind is estimate. Empire AI Beta ($40M machine) already runs at UB. Public university research facility, kept because it passes the 20 MW / $100M test."
   }
 ]

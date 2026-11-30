@@ -1180,5 +1180,78 @@
       "opposition": "2026-10-28"
     },
     "notes": "About 1 million sq ft data center proposed at 3043 Black Horse Pike, Williamstown section of Monroe Township, Gloucester County (Inquirer, NJ101.5, NJ Monitor; read via search summaries 2026-10-28). Township repealed earlier approvals, called the application incomplete and banned data centers township-wide; Hexa's 102-page, 20-count complaint seeks $300M in damages (a damages claim, not the project cost, so investment_usd is null). Federal docket D.N.J. (filed/removed July 6, 2026). No MW figure published; counted as large on the ~1M sq ft size. Promoted from lead nj-gloucester-hexa-williamstown."
+  },
+  {
+    "id": "nj-monmouth-bellworks-holmdel",
+    "name": "Bell Works Holmdel Data Center",
+    "owner": "Bell Works (Inspired by Somerset Development)",
+    "operator": null,
+    "tier": "large",
+    "state": "NJ",
+    "county": "Monmouth County",
+    "town": "Holmdel",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 40,
+        "unit": "MW (company FAQ: approximately 40 MW; campus power allocation up to about 48 MW)",
+        "kind": "real",
+        "source": "https://bell.works/lp/holmdel-data-center-faq/",
+        "date": "2026-11-29"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Bell Works says the project is approximately 40 MW (company FAQ).",
+        "source": "https://bell.works/lp/holmdel-data-center-faq/",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Petitions urging Holmdel to withdraw the Bell Works data center application; community information meeting 2026-08-26; township ban on data centers",
+        "source": "https://actionnetwork.org/petitions/tell-zucker-to-withdraw-data-center-application/",
+        "date": "2026-08"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Holmdel data center at Bell Works",
+        "outlet": "NJ 101.5",
+        "url": "https://nj1015.com/holmdel-data-center-bell-works/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Data center hysteria, no DX",
+        "outlet": "Patch",
+        "url": "https://patch.com/new-jersey/holmdel-hazlet/data-center-hysteria-nodx",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Bell Works company FAQ describes a data center of approximately 40 MW in a two-floor building on the footprint of an existing structure at the Holmdel Bell Works campus; current on-site use about 5 MW. Application was filed before Holmdel's Township Committee voted unanimously to ban data centers; township attorney says a complete application is generally reviewed under the rules in place when filed. Status of Planning Board review unknown. Opponents' petition says the building would be 91 feet from nearby homes (opponent claim). Article dates not captured."
   }
 ]

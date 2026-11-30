@@ -683,5 +683,237 @@
       "opposition": "2026-10-28"
     },
     "notes": "640 acres near the Bison Substation north of Mapleton, west of Fargo (lead: Section 15 near Wheatland). Conditional use permit application filed with Harmony Township Sept 15, 2026 (reported by several outlets; filing itself not read). CEO Blake Nixon said it cannot be built without the township permit and did not rule out litigation. Construction 2-4 years. Moratorium vote outcome not found as of 2026-10-28. Separate from nd-cass-applied-digital-polaris-forge-2 (Harwood). Promoted from lead nd-cass-geronimo-harmony-township."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Basin Electric and NextEra Energy Resources signed a memorandum of understanding to explore joint development of the River Run Energy Center, a roughly 1,450 MW combined-cycle gas facility that would be the foundation for a multi-gigawatt data center campus; they applied to SPP's expedited study process in October 2025.",
+        "source": "https://www.basinelectric.com/News-center/news-releases/Basin-Electric-Power-Cooperative-and-NextEra-Energy-Resources-announce-collaboration-to-bring-responsible-growth-jobs-and-economic-benefits-to-North-Dakota-through-development-of-the-River-Run-Energy-Center",
+        "date": "2025-12-08"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "id": "nd-mercer-nextera-basin-river-run",
+    "name": "River Run Energy Center and data center campus",
+    "owner": "NextEra Energy Resources and Basin Electric Power Cooperative",
+    "state": "ND",
+    "county": "Mercer County",
+    "town": null,
+    "stage": "announced",
+    "announced": "2025-12-08",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 1450,
+        "unit": "MW (combined-cycle gas plant meant to power the data center; data center load itself not stated)",
+        "kind": "real",
+        "source": "https://www.basinelectric.com/News-center/news-releases/Basin-Electric-Power-Cooperative-and-NextEra-Energy-Resources-announce-collaboration-to-bring-responsible-growth-jobs-and-economic-benefits-to-North-Dakota-through-development-of-the-River-Run-Energy-Center",
+        "date": "2025-12-08"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "On-site 1,450 MW combined-cycle natural gas plant next to Leland Olds 345-kV substation, under Basin Electric's Large Load Commercial Program",
+        "unit": "description",
+        "kind": "real",
+        "source": "https://www.nexteraenergyresources.com/river-run-energy-center/faq.html",
+        "date": "2026-03-01"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Basin Electric Power Cooperative",
+        "unit": "name",
+        "kind": "real",
+        "source": "https://www.basinelectric.com/News-center/news-releases/Basin-Electric-Power-Cooperative-and-NextEra-Energy-Resources-announce-collaboration-to-bring-responsible-growth-jobs-and-economic-benefits-to-North-Dakota-through-development-of-the-River-Run-Energy-Center",
+        "date": "2025-12-08"
+      },
+      "acres": null
+    },
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead nd-mercer-nextera-data-center. Basin Electric news release (2025-12-08) is the official source; NextEra project FAQ and a Mercer County open-house flyer (March 2026) back the location (next to Leland Olds substation, Hwy 200). Search summaries also say Mercer County passed a one-year data center moratorium in March 2026 and the project needs county zoning plus NDDEQ air and water permits; those items were not opened, so not logged as opposition yet. Data center end user and MW not named."
+  },
+  {
+    "operator": "Atlas Power",
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Governor Burgum announced FX Solutions would build, and Atlas Power own and operate, a data center west of Williston: 240 MW first phase, planned growth to 500 then 700 MW, $1.9 billion, 77 acres.",
+        "source": "https://www.governor.nd.gov/news/burgum-one-worlds-largest-data-centers-locate-williston-area-industry-targets-growth-nd",
+        "date": "2022-01-26"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Where North Dakota's data centers stand: 26 facilities tracked statewide",
+        "outlet": "Valley News Live",
+        "url": "https://www.valleynewslive.com/2026/08/27/where-north-dakotas-data-centers-stand-26-facilities-tracked-statewide/",
+        "date": "2026-08-27",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "id": "nd-williams-atlas-power-williston",
+    "name": "Atlas Power Williston data center",
+    "owner": "Atlas Power",
+    "state": "ND",
+    "county": "Williams County",
+    "town": "Williston",
+    "stage": "running",
+    "announced": "2022-01-26",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 1900000000,
+        "unit": "USD (multiyear, all phases)",
+        "kind": "real",
+        "source": "https://www.governor.nd.gov/news/burgum-one-worlds-largest-data-centers-locate-williston-area-industry-targets-growth-nd",
+        "date": "2022-01-26"
+      },
+      "power_mw": {
+        "value": 240,
+        "unit": "MW (first phase; phases 2 and 3 planned to 500 then 700 MW)",
+        "kind": "real",
+        "source": "https://www.governor.nd.gov/news/burgum-one-worlds-largest-data-centers-locate-williston-area-industry-targets-growth-nd",
+        "date": "2022-01-26"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 77,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.governor.nd.gov/news/burgum-one-worlds-largest-data-centers-locate-williston-area-industry-targets-growth-nd",
+        "date": "2022-01-26"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Promoted from lead nd-williams-atlas-power-williston. Official source is the Governor's 2022 release. Valley News Live (2026-08-27) lists Atlas Power Williston as operational at 700 MW in Williams County; that is the only current source for 'running' and for the 700 MW figure, so the 240 MW first-phase number is kept as the sourced metric. Crypto and HPC hosting by trade reports. Possibly related to Critical Data House's Fighting Pike campus (trackers say it is phase 2 of an adjacent site); not confirmed."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "City of Williston staff report on the Fighting Pike project (March 2025 plat/zoning packet; PDF text not readable, so contents not quoted).",
+        "source": "https://cms3.revize.com/revize/williston/Staff%20Report_FP_20250310_Final.pdf",
+        "date": "2025-03-10"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Where North Dakota's data centers stand: 26 facilities tracked statewide",
+        "outlet": "Valley News Live",
+        "url": "https://www.valleynewslive.com/2026/08/27/where-north-dakotas-data-centers-stand-26-facilities-tracked-statewide/",
+        "date": "2026-08-27",
+        "tone": "neutral"
+      },
+      {
+        "title": "455MW data center campus proposed in North Dakota",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/455mw-data-center-campus-proposed-in-north-dakota",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "id": "nd-williams-critical-data-house-fighting-pike",
+    "name": "Project Fighting Pike (Williston)",
+    "owner": "Critical Data House",
+    "state": "ND",
+    "county": "Williams County",
+    "town": "Williston",
+    "stage": "building",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 455,
+        "unit": "MW (seven buildings of about 65 MW)",
+        "kind": "estimate",
+        "source": "https://www.valleynewslive.com/2026/08/27/where-north-dakotas-data-centers-stand-26-facilities-tracked-statewide/",
+        "date": "2026-08-27"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Promoted from lead nd-williams-critical-data-house-williston. Two news sources (Valley News Live 2026-08-27; DatacenterDynamics, date not read) plus a City of Williston staff report. Search summaries give: 455 MW, seven buildings, 300+ acres at US-2 and 56th St NW (city report says over 400 acres), Building 1 under construction per Baxtel (tracker, not used as a source). Stage building is from Valley News Live ('being built in multiple phases'); trackers disagree (planned vs under construction). Resident noise lawsuit reported in Minot Daily News 2026-05, unclear if tied to this developer. DCD article returned 403 on fetch."
   }
 ]

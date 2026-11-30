@@ -1790,5 +1790,160 @@
       "opposition": "2026-10-28"
     },
     "notes": "Three buildings totaling 519,000+ sq ft (earlier reports: about 500,000 sq ft) on about 54-55 acres at 30625 S. Wixom Road, north of I-96. Developer Wixom Industrial One (Dennis Griffin) brought in St. Louis-based Sansone Group. No MW or dollar figure published; counted as large on building size. Read via search summaries 2026-10-28; lawsuit status after filing not found. Promoted from lead mi-oakland-sansone-wixom."
+  },
+  {
+    "id": "mi-ingham-lighthouse-holt-delhi",
+    "name": "Holt Economic Opportunity Park data center (Delhi Township)",
+    "owner": "Lighthouse Sustainability (pitched with Lansing Economic Area Partnership)",
+    "operator": null,
+    "tier": "large",
+    "state": "MI",
+    "county": "Ingham County",
+    "town": "Holt",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2026-10-27",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 10000000000,
+        "unit": "USD (more than)",
+        "kind": "real",
+        "source": "https://www.bridgemi.com/michigan-environment-watch/michigan-township-rejects-data-center-pitch-before-talks-even-begin/",
+        "date": "2026-10-30"
+      },
+      "power_mw": {
+        "value": 1000,
+        "unit": "MW (up to)",
+        "kind": "real",
+        "source": "https://www.bridgemi.com/michigan-environment-watch/michigan-township-rejects-data-center-pitch-before-talks-even-begin/",
+        "date": "2026-10-30"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 423,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.bridgemi.com/michigan-environment-watch/michigan-township-rejects-data-center-pitch-before-talks-even-begin/",
+        "date": "2026-10-30"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Michigan township rejects data center pitch before talks even begin",
+        "outlet": "Bridge Michigan",
+        "url": "https://www.bridgemi.com/michigan-environment-watch/michigan-township-rejects-data-center-pitch-before-talks-even-begin/",
+        "date": "2026-10-30",
+        "tone": "bad"
+      },
+      {
+        "title": "Delhi Township data center deal appears to be withdrawn",
+        "outlet": "Lansing City Pulse",
+        "url": "https://lansingcitypulse.com/delhi-township-data-center-deal-appears-to-be-withdrawn/",
+        "date": "2026-11-10",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "423-acre Holt Economic Opportunity Park just west of US 127 (LEAP holds a purchase option; site readied with a $6.5M state grant). Pitched about Oct 27, 2026 as a $10B+ campus; Bridge says up to 1 GW, other reports say 700 MW. Delhi Township board voted 6-0 on Oct 30, 2026 to oppose it and ended its LEAP partnership; Lighthouse told LEAP it was withdrawing on Nov 9, 2026 (LEAP statement Nov 10). No rezoning application was ever filed; township is under a data center moratorium. Not related to LightHouse Data Centers (Lightstone)."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "acres": {
+        "value": 250,
+        "unit": "acres (more than 250)",
+        "kind": "real",
+        "source": "https://www.fox17online.com/news/local-news/wyoming-kentwood-byron-center/potential-microsoft-data-center-sparks-concerns-among-dorr-township-residents-over-land-conversion",
+        "date": "2026-02-03"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Microsoft representative Jonah Miller told the township board it takes a 'community first' approach, supports the township taking its time, and 'will pay our own way.'",
+        "source": "https://wilcoxnewspapers.com/dorr-twp-approves-12-month-moratorium-on-data-centers/",
+        "date": "2026-03-04"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Dorr Township board approved a 12-month data center moratorium (Mar 2026) after resident opposition over farmland, water and power",
+        "source": "https://wilcoxnewspapers.com/dorr-twp-approves-12-month-moratorium-on-data-centers/",
+        "date": "2026-03-04"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Microsoft plans a data center in Allegan County",
+        "outlet": "WMUK",
+        "url": "https://www.wmuk.org/wmuk-news/2025-12-22/microsoft-plans-a-data-center-in-allegan-county",
+        "date": "2025-12-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Dorr Twp approves 12-month moratorium on data centers",
+        "outlet": "Allegan County News",
+        "url": "https://wilcoxnewspapers.com/dorr-twp-approves-12-month-moratorium-on-data-centers/",
+        "date": "2026-03-04",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "notes": "Promoted from lead mi-allegan-microsoft-dorr. Microsoft bought about 272 acres off 144th Ave near US-131 in 2024. No MW or investment released. Microsoft's other West Michigan sites: mi-kent-microsoft-gaines, mi-kent-microsoft-lowell.",
+    "id": "mi-allegan-microsoft-dorr-township",
+    "name": "Microsoft Dorr Township campus",
+    "owner": "Microsoft",
+    "state": "MI",
+    "county": "Allegan County",
+    "town": "Dorr Township",
+    "stage": "announced",
+    "announced": "2025-12-22",
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    }
   }
 ]

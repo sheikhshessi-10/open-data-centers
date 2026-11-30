@@ -1040,5 +1040,248 @@
       "opposition": "2026-10-28"
     },
     "notes": "About 827 acres near North Highway 97 and Rock School Road, annexed by Sand Springs in summer 2025 and rezoned by the city council in February 2026. Developer White Rose Partners; its site says Google is interested in buying the project and Google is described as the likely end user (not confirmed by Google). County is Osage: Tulsa Flyer (2026-01-15) says Google would be a top taxpayer in Osage County and the annexation suit was filed in Osage County District Court; the lead had guessed Tulsa County. No MW, dollar or building count published; counted as a hyperscale campus. Promoted from lead ok-tulsa-google-spring."
+  },
+  {
+    "id": "ok-canadian-cloverleaf-piedmont-open-sky",
+    "name": "Project Open Sky (Cloverleaf Piedmont campus)",
+    "owner": "Cloverleaf Infrastructure",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Canadian County",
+    "town": "Piedmont",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Resident protests and three citizen initiative petitions (172 valid signatures needed); council vote delayed five times",
+        "source": "https://www.news9.com/data-centers-in-oklahoma/youve-dragged-your-feet-piedmont-delays-data-center-vote-for-fifth-time",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Piedmont data center plan advances as council delays final vote amid resident backlash",
+        "outlet": "KOKH (OKCFox)",
+        "url": "https://okcfox.com/news/local/piedmont-data-center-plan-advances-as-council-delays-final-vote-amid-resident-backlash",
+        "date": "2026-10-22",
+        "tone": "neutral"
+      },
+      {
+        "title": "Piedmont Oklahoma data center Open Sky",
+        "outlet": "News 9",
+        "url": "https://www.news9.com/data-centers-in-oklahoma/piedmont-oklahoma-data-center-open-sky",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Multi-building hyperscale-style campus on about 633 acres just north of Piedmont (News 9; one News 9 report also says about 1,000 acres). Council approved amendments to the master plan on 2026-10-22 (KOKH): water capped at 75,000 gal/day, developer funds water study, about 6 miles of new sewer; final approval vote was set for 2026-11-12 (outcome not found). Cleanview lists 500 MW (tracker, not a source). Cloverleaf has an alternate site option. Residents filed citizen initiative petitions. County Canadian per trackers; Piedmont also touches Kingfisher and Logan counties, so county not verified on a parcel record. Related: ok-canadian-beltline-piedmont."
+  },
+  {
+    "id": "ok-canadian-beltline-piedmont",
+    "name": "Beltline Energy Piedmont data center campus",
+    "owner": "Beltline Energy",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Canadian County",
+    "town": "Piedmont",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Piedmont advances second proposed data center",
+        "outlet": "News 9",
+        "url": "https://www.news9.com/data-centers-in-oklahoma/piedmont-advances-second-proposed-data-center",
+        "date": "2026-10-27",
+        "tone": "neutral"
+      },
+      {
+        "title": "Piedmont data center plan advances as council delays final vote amid resident backlash (mentions Beltline)",
+        "outlet": "KOKH (OKCFox)",
+        "url": "https://okcfox.com/news/local/piedmont-data-center-plan-advances-as-council-delays-final-vote-amid-resident-backlash",
+        "date": "2026-10-22",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 640 acres, about 19 buildings, Piedmont (News 9, 2026-10-27; location is Piedmont, not Yukon as the old lead said, near Frisco Rd). Council approved an amended master design statement 2026-10-26 and sent it back to Planning and Zoning; special P&Z meeting set 2026-11-17, then back to council. MW and investment not stated. County Canadian assumed, not parcel-verified. Replaces lead ok-canadian-beltline-yukon."
+  },
+  {
+    "id": "ok-grady-aligned-amber",
+    "name": "Aligned Data Centers Amber campus",
+    "owner": "Aligned Data Centers",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Grady County",
+    "town": "Amber",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Neighboring landowners organized over water, noise, lighting, agriculture",
+        "source": "https://www.news9.com/grady-county-landowners-raise-concerns-over-proposed-data-center",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Grady County landowners raise concerns over proposed data center",
+        "outlet": "News 9",
+        "url": "https://www.news9.com/grady-county-landowners-raise-concerns-over-proposed-data-center",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Grady County commissioners special meeting data center",
+        "outlet": "News 9",
+        "url": "https://www.news9.com/data-centers-in-oklahoma/grady-county-commissioners-special-meeting-data-center-oklahoma",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "This rural Oklahoma town doesn't want a data center. It may not be able to stop the project",
+        "outlet": "Planetizen (aggregated)",
+        "url": "https://www.planetizen.com/news/2026/09/138510-rural-oklahoma-town-doesnt-want-data-center-it-may-not-be-able-stop-project",
+        "date": "2026-09-01",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Aligned bought about 800-850 acres half a mile outside Amber (about $17 million, late July 2026 per search summaries), up to 10 buildings, early planning, no construction. County commissioners said in September 2026 they have no jurisdiction; Amber is considering annexing 2,500+ acres including the site. Aligned says closed-loop cooling. MW not stated. Article dates not all read: planetizen date is month only (Sept 2026). Two of three sources are News 9 (same outlet) and the third is an aggregator, so confidence is medium at best."
+  },
+  {
+    "id": "ok-wagoner-beale-atlas",
+    "name": "Project Atlas (Coweta)",
+    "owner": "Beale Infrastructure",
+    "operator": null,
+    "tier": "large",
+    "state": "OK",
+    "county": "Wagoner County",
+    "town": "Coweta",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Coweta city commission denied rezoning 4-1",
+        "source": "https://www.okenergytoday.com/2026/01/zoning-denied-for-proposed-coweta-data-center",
+        "date": null
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Beale Infrastructure pulls application for Project Atlas in Coweta",
+        "outlet": "KRMG",
+        "url": "https://www.krmg.com/2026/03/31/beale-infrastructure-pulls-application-for-project-atlas-in-coweta/",
+        "date": "2026-03-31",
+        "tone": "neutral"
+      },
+      {
+        "title": "Developer pulls out of Project Atlas data center",
+        "outlet": "Tulsa Flyer",
+        "url": "https://tulsaflyer.org/2026/03/30/news/post/developer-pulls-out-of-project-atlas-data-center/",
+        "date": "2026-03-30",
+        "tone": "good"
+      },
+      {
+        "title": "Zoning denied for proposed Coweta data center",
+        "outlet": "OK Energy Today",
+        "url": "https://www.okenergytoday.com/2026/01/zoning-denied-for-proposed-coweta-data-center",
+        "date": null,
+        "tone": "good"
+      },
+      {
+        "title": "Developer withdraws data center plan in Coweta",
+        "outlet": "OK Energy Today",
+        "url": "https://www.okenergytoday.com/2026/03/developer-withdraws-data-center-plan-in-coweta",
+        "date": "2026-03-30",
+        "tone": "good"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 270 acres (Baxtel says 235) near 16192 State Hwy 51B, Coweta, about 30 miles southeast of Tulsa. City commissioners denied rezoning 4-1 in January 2026 (lead says Jan 19); Beale withdrew 2026-03-30, no reason given, and said it will look for another Oklahoma site. Construction Review headline calls it a proposed $800M project (not read). Cancelled records stay as public record."
   }
 ]

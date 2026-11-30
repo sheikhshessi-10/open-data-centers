@@ -1058,5 +1058,126 @@
       "news": "2026-10-15"
     },
     "notes": "Near Cheshire Drive / U.S. 280. Council rezoned ~437 acres to Employment Center-Industrial on Feb. 4, 2025 (a proposal to add 'Data Center' as a permitted use went to council in April 2025; outcome not confirmed); Westervelt Realty transferred the land to Swift Willow Property LLC in June 2025 (about $6.57M). WKRG/CBS 42 (https://www.wkrg.com/news/westover-residents-voice-concerns-over-proposed-data-center/amp/, undated, about Aug 2026) describes two data center buildings on 450+ acres near U.S. 280, tenant undisclosed, and a development agreement under negotiation (sound, water, lighting, power standards). Council adopted a six-month data center moratorium in Aug 2026, but data centers remain permitted by right in the district. Inside Climate News (Aug 2026) mentions a 'conceptual zoning plan' for 14 buildings in probate records, possibly this site."
+  },
+  {
+    "id": "al-shelby-northpoint-wilsonville",
+    "name": "NorthPoint Wilsonville hyperscale project",
+    "owner": "NorthPoint Development",
+    "operator": null,
+    "tier": "large",
+    "state": "AL",
+    "county": "Shelby County",
+    "town": "Wilsonville",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Residents petitioned against project before any application",
+        "source": "https://alabamareflector.com/2025/08/24/wilsonville-residents-seek-preemptive-strike-against-massive-data-center-project/",
+        "date": "2025-08-24"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Wilsonville residents seek preemptive strike against massive data center project",
+        "outlet": "Alabama Reflector",
+        "url": "https://alabamareflector.com/2025/08/24/wilsonville-residents-seek-preemptive-strike-against-massive-data-center-project/",
+        "date": "2025-08-24",
+        "tone": "bad"
+      },
+      {
+        "title": "Alabama town's residents seek preemptive strike against massive data center project",
+        "outlet": "Inside Climate News",
+        "url": "https://insideclimatenews.org/news/20082025/wilsonville-alabama-residents-against-massive-data-center/",
+        "date": "2025-08-20",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Shelby County probate records show NorthPoint holds a two-year option on about 687 acres spanning Wilsonville and unincorporated Shelby County; 3 million sq ft; a feasibility plan reportedly projected 1,008 MW peak demand (document not authenticated, NorthPoint did not respond). Council had no formal annexation application as of Aug 2025; no 2026 update found. Stage 'announced' is generous: never formally announced by the company. The option (about Aug 2025) may be near expiry."
+  },
+  {
+    "id": "al-morgan-voltcore-somerville",
+    "name": "VoltCore Somerville bitcoin mining data center",
+    "owner": "VoltCore (parcel held by Sovereign Gazelle LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "AL",
+    "county": "Morgan County",
+    "town": "Somerville",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {},
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Morgan County one-year data center moratorium approved",
+        "source": "https://www.datacenterdynamics.com/en/news/morgan-county-alabama-passes-data-center-moratorium-blocking-cryptomine-proposal/",
+        "date": "2026-06-23"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Morgan County, Alabama passes data center moratorium blocking cryptomine proposal",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/morgan-county-alabama-passes-data-center-moratorium-blocking-cryptomine-proposal/",
+        "date": "2026-06-23",
+        "tone": "neutral"
+      },
+      {
+        "title": "Somerville bitcoin mining data center's future rests in hands of four local homeowners",
+        "outlet": "1819 News",
+        "url": "https://1819news.com/news/item/somerville-bitcoin-mining-data-centers-future-rests-in-hands-of-four-local-homeowners-morgan-county-commission-chair-urges-them-to-not-give-in",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Alabama town left powerless against massive new bitcoin mining data center after developer finds loophole in state zoning laws",
+        "outlet": "TechRadar",
+        "url": "https://techradar.com/pro/alabama-town-left-powerless-against-massive-new-bitcoin-mining-data-center-after-developer-finds-loophole-in-state-zoning-laws",
+        "date": null,
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "15 acres near Union Road, southeast Morgan County. Search summaries say several outlets report 50 MW (DCD, TechRadar and 1819 News pages not opened; unverified). Morgan County approved a one-year moratorium 2026-06-23 and Somerville an 18-month one, but reporting says they may be unenforceable (Alabama counties cannot zone; site outside town limits, Somerville has no zoning). Chairman Ray Long says county cannot block it. VoltCore offered households cash and free internet; none accepted (June 2026). Parcel bought by Sovereign Global Solutions, moved to Sovereign Gazelle LLC."
   }
 ]

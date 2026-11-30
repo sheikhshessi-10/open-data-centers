@@ -867,5 +867,262 @@
       "news": "2026-10-28"
     },
     "notes": "Utah Governor's Office of Economic Opportunity (2026-04-09): $17.08B capital investment over 20 years, 106 jobs, 10 GW planned near Delta, construction began late 2025; 50% REDTIF credit for 20 years. Company/trade reports: 1,100+ acres (trackers: Phase 1 220 MW on 1,143 acres), on-site gas (about 300 MW by 2027), a 13,000-acre, 1+ GW solar lease (March 2026), BluSky AI agreement for up to 50 MW (Aug 2025). The 'building' stage reflects GOEO's statement; early work reported is a gas connection, not data halls. Promoted from lead ut-millard-creekstone-delta."
+  },
+  {
+    "id": "ut-utah-nsa-utah-data-center",
+    "name": "NSA Utah Data Center (Camp Williams)",
+    "owner": "National Security Agency (built by U.S. Army Corps of Engineers)",
+    "operator": null,
+    "tier": "large",
+    "state": "UT",
+    "county": "Utah County",
+    "town": "Bluffdale",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": "2011-01-10",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 1200000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://route-fifty.com/infrastructure/2011/01/1b-nsa-spy-center-underway-in-utah/283683",
+        "date": "2011-01-10"
+      },
+      "power_mw": {
+        "value": 65,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://route-fifty.com/infrastructure/2011/01/1b-nsa-spy-center-underway-in-utah/283683",
+        "date": "2011-01-10"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 200,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://route-fifty.com/infrastructure/2011/01/1b-nsa-spy-center-underway-in-utah/283683",
+        "date": "2011-01-10"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "$1B NSA 'spy' center underway in Utah",
+        "outlet": "Route Fifty",
+        "url": "https://route-fifty.com/infrastructure/2011/01/1b-nsa-spy-center-underway-in-utah/283683",
+        "date": "2011-01-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Booting Up: New NSA Data Farm Takes Root In Utah",
+        "outlet": "NPR",
+        "url": "https://www.npr.org/blogs/alltechconsidered/2013/09/23/225381596/booting-up-new-nsa-data-farm-takes-root-in-utah",
+        "date": "2013-09-23",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead ut-salt-lake-nsa-bluffdale. Route Fifty (groundbreaking, Jan 2011): about 1.5 million sq ft on 200 acres inside Camp Williams, 65 MW, $1.2B excluding hardware, built by the Army Corps of Engineers. Cost estimates range up to about $1.9B across reports. County is Utah County (coordinates fall in Utah County per the Census geocoder, noted on the lead 2026-10-15). Federal facility; transparency left not_asked."
+  },
+  {
+    "id": "ut-iron-brightnight-red-butte",
+    "name": "Red Butte Energy and Data Center Campus",
+    "owner": "BrightNight",
+    "operator": null,
+    "tier": "large",
+    "state": "UT",
+    "county": "Iron County",
+    "town": "About 8 miles north of Newcastle",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-05-14",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": "1.5 GW data center capacity, with 300 MW solar, battery storage and 1.5 GW natural gas",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://brightnightpower.com/red-butte",
+        "date": "2026-11-29"
+      },
+      "water_use": {
+        "value": "About 1,900 acre-feet per year at full build-out (1.5 GW); BrightNight plans to buy or transfer water rights",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.sltrib.com/news/2026/05/15/iron-county-residents-raise/",
+        "date": "2026-05-15"
+      },
+      "power_source": {
+        "value": "Natural gas (Kern River pipeline) plus solar and batteries",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.sltrib.com/news/2026/05/15/iron-county-residents-raise/",
+        "date": "2026-05-15"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 2600,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.sltrib.com/news/2026/05/15/iron-county-residents-raise/",
+        "date": "2026-05-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "BrightNight says Red Butte is in development and permitting: 1.5 GW data center with 300 MW solar and 1.5 GW natural gas, about 8 miles north of Newcastle.",
+        "source": "https://brightnightpower.com/red-butte",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Iron County residents raise concerns over BrightNight data center project",
+        "outlet": "Salt Lake Tribune",
+        "url": "https://www.sltrib.com/news/2026/05/15/iron-county-residents-raise/",
+        "date": "2026-05-15",
+        "tone": "bad"
+      },
+      {
+        "title": "Iron County bans approval of new data centers",
+        "outlet": "Salt Lake Tribune",
+        "url": "https://www.sltrib.com/news/2026/05/26/iron-county-bans-approval-new-data/",
+        "date": "2026-05-26",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead ut-iron-red-butte. Developer BrightNight (own project page) and Salt Lake Tribune (2026-05-15): conditional use permit proposal filed with Iron County Planning Department the week before the May 14 open house; site mixes private land and Utah Trust Lands. Iron County then paused processing of new or incomplete data center applications for 180 days (Tribune 2026-05-26), which put this application on hold; the Tribune later (2026-09-17) said the county is drafting a new ordinance. End user not disclosed. Acreage differs by report (2,564 in a UPHE piece, 2,600 in the Tribune). Separate from Antelope Data Center (ut-iron-pronghorn-antelope)."
+  },
+  {
+    "id": "ut-utah-tract-eagle-mountain-parks",
+    "name": "Tract Eagle Mountain technology parks (Pole Canyon, Pony Express)",
+    "owner": "Tract (Tract Capital Management)",
+    "operator": null,
+    "tier": "large",
+    "state": "UT",
+    "county": "Utah County",
+    "town": "Eagle Mountain",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2024-01-17",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": "More than 400 MW in the queue with Rocky Mountain Power via new transmission by 2028",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://eaglemountain.gov/wp-content/uploads/2024/10/Eagle-Mountain-Press-Release_1.17.2024-1.pdf",
+        "date": "2024-01-17"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Rocky Mountain Power",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://eaglemountain.gov/wp-content/uploads/2024/10/Eagle-Mountain-Press-Release_1.17.2024-1.pdf",
+        "date": "2024-01-17"
+      },
+      "acres": {
+        "value": 668,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://eaglemountain.gov/wp-content/uploads/2024/10/Eagle-Mountain-Press-Release_1.17.2024-1.pdf",
+        "date": "2024-01-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Tract completed acquisition of more than 668 acres in Eagle Mountain and is in Rocky Mountain Power's queue for more than 400 MW of new transmission capacity by 2028.",
+        "source": "https://eaglemountain.gov/wp-content/uploads/2024/10/Eagle-Mountain-Press-Release_1.17.2024-1.pdf",
+        "date": "2024-01-17"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Colorado-based company acquires land for another data center in Eagle Mountain",
+        "outlet": "KSL",
+        "url": "https://www.ksl.com/article/50855355/colorado-based-company-acquires-land-for-another-data-center-in-eagle-mountain-",
+        "date": "2024-01-17",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead ut-utah-tract-eagle-mountain. Tract release (hosted on eaglemountain.gov, Jan 2024): completed purchase of more than 668 acres in Eagle Mountain's Regional Technology Innovation overlay (by-right data center use); in Rocky Mountain Power's queue for 400+ MW by 2028; the mayor and the state economic development corporation are quoted. Trackers list Pole Canyon (844 acres) and Pony Express (225 acres, 120 MW) as parts of this holding; trackers not used for figures. No tenant, building permit or utility contract found, so stage is announced. One record for the land holding until a building is permitted."
   }
 ]

@@ -2638,5 +2638,177 @@
     "stage": "cancelled",
     "announced": "2019-06-06",
     "confidence": "medium"
+  },
+  {
+    "id": "az-cochise-spacex-tombstone-resources",
+    "name": "Cochise data center campus near Apache Generating Station (Tombstone Resources)",
+    "owner": "SpaceX (via Tombstone Resources LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "AZ",
+    "county": "Cochise County",
+    "town": "Cochise",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11-02",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 50000000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.azfamily.com/2026/11/17/spacex-plans-50b-data-center-campus-cochise-county/",
+        "date": "2026-11-16"
+      },
+      "power_mw": {
+        "value": 6000,
+        "unit": "MW (full build-out)",
+        "kind": "real",
+        "source": "https://www.kjzz.org/business/2026-11-03/largest-data-center-proposal-in-arizona-heads-to-cochise-county-1st-community-meeting-scheduled",
+        "date": "2026-11-03"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": {
+        "value": "Arizona Electric Power Cooperative (wholesale) / Sulphur Springs Valley Electric Cooperative (retail)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.kjzz.org/business/2026-11-03/largest-data-center-proposal-in-arizona-heads-to-cochise-county-1st-community-meeting-scheduled",
+        "date": "2026-11-03"
+      },
+      "acres": {
+        "value": 750,
+        "unit": "acres (about)",
+        "kind": "real",
+        "source": "https://www.kjzz.org/business/2026-11-03/largest-data-center-proposal-in-arizona-heads-to-cochise-county-1st-community-meeting-scheduled",
+        "date": "2026-11-03"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Largest data center proposal in Arizona heads to Cochise County. 1st community meeting scheduled",
+        "outlet": "KJZZ",
+        "url": "https://www.kjzz.org/business/2026-11-03/largest-data-center-proposal-in-arizona-heads-to-cochise-county-1st-community-meeting-scheduled",
+        "date": "2026-11-03",
+        "tone": "neutral"
+      },
+      {
+        "title": "SpaceX is behind proposed data center in Cochise County",
+        "outlet": "KJZZ",
+        "url": "https://www.kjzz.org/fronteras-desk/2026-11-10/spacex-is-behind-proposed-data-center-in-cochise-county",
+        "date": "2026-11-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "SpaceX plans $50B data center campus in Cochise County",
+        "outlet": "AZ Family (3TV/CBS 5)",
+        "url": "https://www.azfamily.com/2026/11/17/spacex-plans-50b-data-center-campus-cochise-county/",
+        "date": "2026-11-16",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Special use application (reported as SU26-22) filed with Cochise County Development Services about Nov 2, 2026 by Tombstone Resources LLC, a SpaceX affiliate; SpaceX presented at a public meeting at Cochise Elementary (KJZZ Nov 10). About 750 acres bought from AEPCO plus 348 acres from Southline Transmission, near the Apache Generating Station and Willcox Playa, U.S. 191. 6 GW full build-out (reports say four phases of about 1.5 GW), 90 MW gas backup, dry cooling. Planning and Zoning hearing Dec 9, 2026. A petition against has 1,000+ signatures. AZ Family (Nov 16, 2026) reports SpaceX announced a $50B investment, plus $3B+ for grid upgrades in the application."
+  },
+  {
+    "id": "az-maricopa-grandilla-tonopah-campus",
+    "name": "Grandilla / Foot Creek Tonopah data center and solar site",
+    "owner": "Grandilla (Arizona) Inc. and Foot Creek Corporation (landowners)",
+    "operator": null,
+    "tier": "large",
+    "state": "AZ",
+    "county": "Maricopa County",
+    "town": "Tonopah (491st Ave and Thomas Rd)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-02-18",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 638,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://azbex.com/planning-development/maricopa-county-board-approves-rezoning-for-638-acre-data-center-solar-site/",
+        "date": "2026-02-18"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Maricopa County Board of Supervisors approved the rezoning for the Grandilla/Foot Creek data center and solar site (reported by AZBEX).",
+        "source": "https://azbex.com/planning-development/maricopa-county-board-approves-rezoning-for-638-acre-data-center-solar-site/",
+        "date": "2026-02-18"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Maricopa County Board approves rezoning for 638-acre data center, solar site",
+        "outlet": "AZBEX",
+        "url": "https://azbex.com/planning-development/maricopa-county-board-approves-rezoning-for-638-acre-data-center-solar-site/",
+        "date": "2026-02-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "2.25 million sq ft data center campus proposed outside Phoenix, Arizona",
+        "outlet": "Data Center Dynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/225-million-sq-ft-data-center-campus-proposed-outside-phoenix-arizona/",
+        "date": "2026-02-20",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead az-maricopa-grandilla-tonopah. Maricopa County Board of Supervisors approved a comprehensive plan change and rezoning (Rural-43 to IND-2 with an industrial unit plan overlay) of 638 acres at 491st Ave and Thomas Rd near Tonopah for a data center with solar and batteries (AZBEX, 2026-02-18); conceptual plan of 9 buildings, about 2.25M sq ft, plus a 26-acre switchyard (AZBEX; DCD). No end user, MW or development plan yet; the Board's own agenda was not opened. Baxtel dates the IND-2 step to Dec 2025 and says Grandilla co-owns 917 acres in the Harquahala campus area (tracker, not used). Entitlement only, so stage is announced."
   }
 ]

@@ -565,7 +565,7 @@
     "town": null,
     "lat": null,
     "lng": null,
-    "stage": "announced",
+    "stage": "cancelled",
     "announced": "2025",
     "confidence": "medium",
     "metrics": {
@@ -652,6 +652,13 @@
         "url": "https://cowboystatedaily.com/2026/08/25/prometheus-pushes-ahead-on-32b-wyoming-data-centers-as-legal-challenge-fades/",
         "date": "2026-08-25",
         "tone": "neutral"
+      },
+      {
+        "title": "Prometheus Abruptly Drops Natrona Data Center Plan, Eyes New Wyoming Locations",
+        "outlet": "Cowboy State Daily",
+        "url": "https://cowboystatedaily.com/2026/10/28/prometheus-abruptly-drops-natrona-data-center-project-eyes-new-wyoming-locations/",
+        "date": "2026-10-28",
+        "tone": "bad"
       }
     ],
     "contacts": [],
@@ -659,7 +666,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "Land owned by Russell Gordy. Site moved from north of I-25 (data center part had been planned for Converse County, which rescinded its industrial park fast-track policy in May 2026 after the attorney general said it lacked authority). Prometheus asked Natrona County for industrial park zoning to avoid Wyoming Industrial Siting Council review; no application yet as of Sept 2, 2026; commissioners said a vote is months away. Company figure of about $16B per county conflicts with the reported $500M. Project announced late 2025."
+    "notes": "Land owned by Russell Gordy. Site moved from north of I-25 (data center part had been planned for Converse County, which rescinded its industrial park fast-track policy in May 2026 after the attorney general said it lacked authority). Prometheus asked Natrona County for industrial park zoning to avoid Wyoming Industrial Siting Council review; no application yet as of Sept 2, 2026; commissioners said a vote is months away. Company figure of about $16B per county conflicts with the reported $500M. Project announced late 2025. 2026-10-28: Prometheus Hyperscale said it will not pursue a data center in Natrona or Converse counties (president Trevor Neilson, statement to WyoFile; Cowboy State Daily). The Falls Ranch landowner says the project will move ahead under a new development company, not yet named; if one appears, update this record rather than adding a new one."
   },
   {
     "id": "wy-laramie-cleanspark-cheyenne",

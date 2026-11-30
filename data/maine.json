@@ -229,5 +229,79 @@
       "news": "2026-10-15"
     },
     "notes": "85,000 sq ft Tier III AI data center proposed in vacant Bates Mill No. 3 (140 Mill St. per search excerpts), downtown Lewiston; up to 30 jobs reported. Made public 2025-12-11; rejected 2025-12-16. Promoted from lead me-androscoggin-lewiston-ai."
+  },
+  {
+    "id": "me-penobscot-nautilus-millinocket",
+    "name": "Nautilus Millinocket Data Center",
+    "owner": "Nautilus Data Technologies",
+    "operator": null,
+    "tier": "large",
+    "state": "ME",
+    "county": "Penobscot County",
+    "town": "Millinocket",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2021-06-05",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 300000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.bangordailynews.com/2025/04/09/mainefocus/mainefocus-business/300m-data-center-former-millinocket-paper-mill-canceled",
+        "date": "2025-04-09"
+      },
+      "power_mw": {
+        "value": 60,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://www.bangordailynews.com/2025/04/09/mainefocus/mainefocus-business/300m-data-center-former-millinocket-paper-mill-canceled",
+        "date": "2025-04-09"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "$300M data center at former Millinocket paper mill is canceled",
+        "outlet": "Bangor Daily News",
+        "url": "https://www.bangordailynews.com/2025/04/09/mainefocus/mainefocus-business/300m-data-center-former-millinocket-paper-mill-canceled",
+        "date": "2025-04-09",
+        "tone": "neutral"
+      },
+      {
+        "title": "Former Millinocket paper mill site will host $300 million data center",
+        "outlet": "Bangor Daily News",
+        "url": "https://www.bangordailynews.com/2021/06/05/penobscot/former-millinocket-paper-mill-site-will-host-300-million-data-center",
+        "date": "2021-06-05",
+        "tone": "good"
+      },
+      {
+        "title": "Nautilus Comes Ashore With Water-Cooled Data Center in Maine",
+        "outlet": "Data Center Frontier",
+        "url": "https://datacenterfrontier.com/nautilus-comes-ashore-with-water-cooled-data-center-in-maine/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Announced June 2021 for the former Great Northern Paper mill site (redevelopment group One North); 60 MW, $300M, up to 30 jobs, slated to run by end of 2022. Bangor Daily News (2025-04-09) reports Nautilus abandoned the plan without announcing it; the site redevelopment leader said Nautilus was not the best partner. Never built. Trackers (Baxtel, DatacenterMap) mark it cancelled, April 2025. Metric dates: the MW and cost figure are the 2021 plan as restated in the 2025 article."
   }
 ]

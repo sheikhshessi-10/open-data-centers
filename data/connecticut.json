@@ -92,5 +92,269 @@
       "metrics": "2026-10-15"
     },
     "notes": "Belmont, Mass.-based NE Edge proposed a data center on Millstone land. Waterford selectmen voted 2-1 on 2025-04-16 to let NE Edge assign the host fee agreement to NE Edge Waterford LLC. Stage 'cancelled' rests on an opinion piece by the opposing group's founder saying the host agreement 'has ended due to a default, with the agreement expiring according to its terms' (Apr 2026) and an EnergizeCT internal summary calling it 'stalled / likely inactive' (~300 MW, ~1.5M sq ft). Confirm with Waterford town records or The Day. The Day article copy is hosted on the Town of Waterford document center."
+  },
+  {
+    "id": "ct-middlesex-globalcommon-cromwell",
+    "name": "Global Common Cromwell Data Center",
+    "owner": "Global Common LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "CT",
+    "county": "Middlesex County",
+    "town": "Cromwell",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 240,
+        "unit": "MW IT (full build; phase 1 about 40 MW IT)",
+        "kind": "real",
+        "source": "https://globalcommon.com/connecticut-data-center-project/",
+        "date": "2026-11-29"
+      },
+      "acres": {
+        "value": 159,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://globalcommon.com/connecticut-data-center-project/",
+        "date": "2026-11-29"
+      },
+      "power_source": {
+        "value": "Fuel-cell microgrid on natural gas; Enbridge pipeline transport and Emera Energy supply agreement (per developer)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://globalcommon.com/connecticut-data-center-project/",
+        "date": "2026-11-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Developers pitch fuel cells for proposed data centers in Beacon Falls, Colchester and Cromwell",
+        "outlet": "CT Mirror",
+        "url": "https://ctmirror.org/?p=1186082",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Developer project page (Global Common LLC): 159-acre assemblage fronting Geer Street, Cromwell; zoned to allow data centers by right; exclusive option on two parcels; site plan application expected early 2027; town meeting to consider a 6-month data center moratorium on Dec 3. Phase 1 about 40 MW IT; full build up to 240 MW IT (an image filename on the page says 300 MW; text says 240). No total cost stated ('hundreds of millions'). CT Mirror confirms Cromwell fuel-cell data center pitch. Not a Connecticut Siting Council filing as of the page. Announced date unknown."
+  },
+  {
+    "id": "ct-hartford-atlas-bloomfield",
+    "name": "Atlas Capital Bloomfield Data Center (132 Griffin Road North)",
+    "owner": "Atlas Capital Group",
+    "operator": null,
+    "tier": "large",
+    "state": "CT",
+    "county": "Hartford County",
+    "town": "Bloomfield",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "acres": {
+        "value": 44,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://www.datacenterdynamics.com/en/news/real-estate-firm-atlas-capital-group-may-develop-1m-square-foot-data-center-in-connecticut/",
+        "date": "2026-11-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Real estate firm Atlas Capital Group may develop 1M square foot data center in Connecticut",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/real-estate-firm-atlas-capital-group-may-develop-1m-square-foot-data-center-in-connecticut/",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "NY developer proposes 1M-sq-ft data center in Connecticut",
+        "outlet": "Hartford Business Journal",
+        "url": "https://hartfordbusiness.com/article/ny-developer-proposes-1m-sq-ft-data-center-in-connecticut/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Two news sources (DCD, Hartford Business Journal): NY-based Atlas Capital Group outlined a roughly 1M sq ft two-story data center (about 900,000 sq ft data space plus a 127,000 sq ft substation) on a 44-acre vacant site at 132 Griffin Road North, Bloomfield, informally presented to the Town Plan and Zoning Commission (meeting June 26, 2025). Company said a substation is needed and preliminary talks were held with Eversource. No formal application filed as of latest report; no Siting Council petition found. Article dates not captured (pages paywalled); MW not published. Qualifies as large by size (1M sq ft)."
+  },
+  {
+    "id": "ct-newhaven-gotspace-wallingford",
+    "name": "Gotspace Wallingford Data Center",
+    "owner": "Gotspace Data Partners",
+    "operator": null,
+    "tier": "large",
+    "state": "CT",
+    "county": "New Haven County",
+    "town": "Wallingford",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2021-04-01",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "acres": {
+        "value": 57,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://capacitymedia.com/articles/3828638/gotspace-data-partners-plans-data-centres-across-connecticut",
+        "date": "2021-12-09"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center proposed for Wallingford, Connecticut",
+        "outlet": "DatacenterDynamics",
+        "url": "https://datacenterdynamics.com/en/news/data-center-proposed-for-wallingford-connecticut",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Gotspace Data Partners plans data centres across Connecticut",
+        "outlet": "Capacity Media",
+        "url": "https://capacitymedia.com/articles/3828638/gotspace-data-partners-plans-data-centres-across-connecticut",
+        "date": "2021-12-09",
+        "tone": "neutral"
+      },
+      {
+        "title": "Wallingford OKs zoning change to allow data centers",
+        "outlet": "Hartford Business Journal",
+        "url": "https://hartfordbusiness.com/article/wallingford-oks-zoning-change-to-allow-data-centers/",
+        "date": null,
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Gotspace Data Partners first proposed a 32 MW facility on a 57-acre parcel behind the Hilton Garden Inn near I-91 and Route 68 (672,000 sq ft development including a 157,000 sq ft data center). Later reports describe five buildings, almost 1M sq ft and about 200 MW; the two figures are not reconciled, so MW is left null. Wallingford council approved a host agreement 5-4 in June 2021 (Baxtel); town attorney said Gotspace had 'internal issues'; town can terminate only if no building permit within 36 months. No 2025-2026 status found; stage 'announced' is the last confirmed state and may be stalled. Announced date approximate. Other Gotspace sites (Groton, Griswold, Norwich, Bozrah) tracked as a separate lead."
+  },
+  {
+    "id": "ct-hartford-cigna-windsor",
+    "name": "Cigna Windsor Data Center",
+    "owner": "Cigna",
+    "operator": null,
+    "tier": "large",
+    "state": "CT",
+    "county": "Hartford County",
+    "town": "Windsor",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 386000000,
+        "unit": "USD (planned renovation)",
+        "kind": "real",
+        "source": "https://hartfordbusiness.com/article/cigna-plans-386m-renovation-of-windsor-data-center",
+        "date": "2026-11-29"
+      },
+      "power_mw": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Cigna plans $386M renovation of Windsor data center",
+        "outlet": "Hartford Business Journal",
+        "url": "https://hartfordbusiness.com/article/cigna-plans-386m-renovation-of-windsor-data-center",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Cigna planning $386M renovation of Connecticut data center",
+        "outlet": "Becker's Payer",
+        "url": "https://www.beckerspayer.com/payer/cigna-planning-386m-renovation-of-connecticut-data-center.html",
+        "date": null,
+        "tone": "neutral"
+      },
+      {
+        "title": "Fazio calls for end to tax breaks for large data centers",
+        "outlet": "WFSB",
+        "url": "https://www.wfsb.com/2026/09/03/fazio-calls-end-tax-breaks-large-data-centers/",
+        "date": "2026-09-03",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Enterprise data center (153,462 sq ft, built 1982) in Windsor. Two news sources report a $386M renovation; Cigna applied under Connecticut's 2021 data center tax incentive program (the only applicant per CT Hospital Association clip; estimated $17M of $21M sales tax saved through July 2025 per Hartford Business Journal). Windsor Town Council endorsed a local tax agreement with Cigna (no abatement of rising taxes). Governor Lamont says it is not an AI data center. MW not published. Source dates not captured."
   }
 ]

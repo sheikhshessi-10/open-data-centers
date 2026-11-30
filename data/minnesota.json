@@ -1110,5 +1110,66 @@
     },
     "scrutiny": [],
     "contacts": []
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Crow Wing County, OBC - owned site with interconnection in progress, targeting 25 MW of power delivery by Q4 2026 (slide labelled 'Building').",
+        "source": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026043816/ea028637901ex99-1.htm",
+        "date": "2026-04-01"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "id": "mn-crow-wing-blockchain-digital-obc",
+    "name": "BlockchAIn Digital Infrastructure Crow Wing County site",
+    "owner": "BlockchAIn Digital Infrastructure (One Blockchain LLC)",
+    "state": "MN",
+    "county": "Crow Wing County",
+    "town": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 25,
+        "unit": "MW (target power delivery by Q4 2026; exhibit dated April 2026, day not stated)",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/2070542/000121390026043816/ea028637901ex99-1.htm",
+        "date": "2026-04-01"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead mn-crow-wing-blockchain. Single official source: investor presentation filed as Exhibit 99.1 (SEC). Town not stated. Stage set to announced because the filing says interconnection is still in progress even though a slide labels the site 'Building'; no news or permit found. Counts at 25 MW (20 MW bar)."
   }
 ]

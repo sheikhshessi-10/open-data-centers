@@ -3024,5 +3024,79 @@
       "metrics": "2026-10-15"
     },
     "notes": "Hawthorne LAX4, under 6 miles from LAX: 22,987 sq ft raised floor, 25.9 MW utility power (https://www.csquare.com/data-centers/los-angeles). Checked 2026-10-28: the LA market page still describes Hawthorne LAX4, but Centersquare's current LAX spec sheet lists only LAX3 and LAX5 and gives no Hawthorne address, so the site may have been sold or closed; stage needs a check. County: the City of Hawthorne lies wholly in Los Angeles County, so the county stands even without an address. 'Utility power' is the site's utility service, not IT load; pass 3 rule: a Centersquare site counts when utility power is 20 MW+ and its town sits in one county."
+  },
+  {
+    "id": "ca-santa-clara-ecl-csc1",
+    "name": "ECL CSC-1 Santa Clara",
+    "owner": "ECL",
+    "operator": null,
+    "tier": "large",
+    "state": "CA",
+    "county": "Santa Clara County",
+    "town": "Santa Clara",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-04-21",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 35,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://www.businesswire.com/news/home/20260421198659/en/",
+        "date": "2026-04-21"
+      },
+      "acres": null,
+      "power_source": {
+        "value": "Grid, natural gas, batteries and hydrogen fuel cells (ECL FlexGrid); PowerCell order for 5 MW-class PS190 fuel cells, delivery by end of 2026",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.datacenterdynamics.com/en/news/ecl-powercell-partner-to-deploy-hydrogen-fuel-cell-power-systems-across-us-data-centers",
+        "date": "2026-07-14"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "ECL announced the 35 MW CSC-1 FlexGrid campus in Santa Clara (Business Wire release).",
+        "source": "https://www.businesswire.com/news/home/20260421198659/en/",
+        "date": "2026-04-21"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "ECL unveils 35MW FlexGrid data center in Santa Clara to tackle AI power constraints",
+        "outlet": "Converge Digest",
+        "url": "https://convergedigest.com/ecl-unveils-35mw-flexgrid-data-center-in-santa-clara-to-tackle-ai-power-constraints/",
+        "date": "2026-04-21",
+        "tone": "neutral"
+      },
+      {
+        "title": "ECL, PowerCell partner to deploy hydrogen fuel cell power systems across US data centers",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/ecl-powercell-partner-to-deploy-hydrogen-fuel-cell-power-systems-across-us-data-centers",
+        "date": "2026-07-14",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "ECL company release via Business Wire (2026-04-21; page returned 403 to our fetcher, content taken from the DCD and Converge Digest reports of it): 35 MW CSC-1 campus, first phase 2.5 MW, tenant inquiries for AI deployments as early as 2027. PowerCell firm order about SEK 30M for 5 MW; separate non-binding MOU for 300 MW of hydrogen capacity (not counted). Street address not found. Hoodline repeated the same facts."
   }
 ]

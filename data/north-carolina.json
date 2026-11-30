@@ -1562,5 +1562,103 @@
       "metrics": "2026-10-15"
     },
     "notes": "Microsoft construction update (May 2026): 'The datacenter construction site is located off Zeb Haynes Road in Maiden, North Carolina'; foundations, underground utilities, first slab pour planned early June 2026. Split out of nc-catawba-microsoft-catawba-campuses. Not Apple's Maiden campus (nc-catawba-apple-maiden)."
+  },
+  {
+    "id": "nc-forsyth-drox-rural-hall",
+    "name": "Project Iron Spur (Rural Hall)",
+    "owner": "The Drox Group",
+    "operator": null,
+    "tier": "large",
+    "state": "NC",
+    "county": "Forsyth County",
+    "town": "Rural Hall",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": "2026-03-17",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 3000000000,
+        "unit": "USD (stated by a planning board member, not the developer)",
+        "kind": "estimate",
+        "source": "https://www.wfae.org/2026-06-11/planning-board-recommends-denying-rezoning-for-proposed-rural-hall-data-center",
+        "date": "2026-06-11"
+      },
+      "power_mw": null,
+      "jobs_promised_perm": null,
+      "jobs_promised_build": null,
+      "jobs_actual": null,
+      "power_source": null,
+      "utility": null,
+      "cooling_type": null,
+      "water_use": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "acres": {
+        "value": 129,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.wfae.org/2026-06-11/planning-board-recommends-denying-rezoning-for-proposed-rural-hall-data-center",
+        "date": "2026-06-11"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Winston-Salem/Forsyth County Planning Board recommended denial of the rezoning on June 11, 2026; County Commission voted 5-2 to deny it (reported July 30, 2026); residents' petition and 'No Data Center Rural Hall' group",
+        "source": "https://www.wfae.org/2026-07-30/forsyth-commission-votes-down-rural-hall-data-center-proposal",
+        "date": "2026-07-30"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Residents are pushing back on proposed Rural Hall data center, commissioners say",
+        "outlet": "WFAE",
+        "url": "https://www.wfae.org/2026-03-17/residents-are-pushing-back-on-proposed-rural-hall-data-center-commissioners-say",
+        "date": "2026-03-17",
+        "tone": "bad"
+      },
+      {
+        "title": "Planning Board recommends denying rezoning for proposed Rural Hall data center",
+        "outlet": "WFAE",
+        "url": "https://www.wfae.org/2026-06-11/planning-board-recommends-denying-rezoning-for-proposed-rural-hall-data-center",
+        "date": "2026-06-11",
+        "tone": "bad"
+      },
+      {
+        "title": "Forsyth Commission votes down Rural Hall data center proposal",
+        "outlet": "WFAE",
+        "url": "https://www.wfae.org/2026-07-30/forsyth-commission-votes-down-rural-hall-data-center-proposal",
+        "date": "2026-07-30",
+        "tone": "bad"
+      },
+      {
+        "title": "Forsyth Commission votes down Rural Hall data center proposal",
+        "outlet": "WUNC",
+        "url": "https://www.wunc.org/2026-07-30/forsyth-commission-votes-down-rural-hall-data-center-proposal",
+        "date": "2026-07-30",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    },
+    "notes": "Hyperscale campus about 129 acres across from Rural Hall Town Hall (near Glade Street / Bethania-Rural Hall Road), four buildings and a substation planned. Developer named as The Drox Group in the WFAE June 11 article. County commission denied the rezoning 5-2 (WFAE, July 30, 2026). MW not stated; the $3B figure is a board member's remark. The Sierra Club page gives the rezoning case as F-1669 (advocacy source, not used). Could be refiled; check for a new application."
   }
 ]

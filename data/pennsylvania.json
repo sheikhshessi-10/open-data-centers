@@ -3701,5 +3701,697 @@
       "news": "2026-10-30"
     },
     "notes": "Hendricks signed an option to buy the 549-acre former Fiore landfill property on Henderson Road (Youghiogheny River) on June 19, 2026 (Allegheny County property records per PublicSource). Plans range from 11 to 28 two-story buildings; at the town hall he described about 20 buildings of about 150,000 sq ft (about 3M sq ft) plus a gas plant. No plans or permits filed as of Oct. 2026. Hendricks also has an agreement to buy 705 acres in Penn Forest for another data center (PublicSource). Date of the PublicSource records article not shown on page."
+  },
+  {
+    "id": "pa-lackawanna-scranton-materials-ransom",
+    "name": "Scranton Materials Newton Road data center campus (Ransom Township quarry)",
+    "owner": "Scranton Materials LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "town": "Ransom Township",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": "2025-11-25",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 251,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.yahoo.com/news/articles/scranton-materials-appeals-ransom-twp-010300543.html",
+        "date": "2026-02-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Scranton Materials appeals Ransom Twp. denial of data center zoning change",
+        "outlet": "The Times-Tribune (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/scranton-materials-appeals-ransom-twp-010300543.html",
+        "date": "2026-02-28",
+        "tone": "bad"
+      },
+      {
+        "title": "Proposed Newton data center campus is 10th planned for Lackawanna County",
+        "outlet": "WVIA",
+        "url": "https://www.wvia.org/news/local/2026-04-10/proposed-newton-data-center-campus-is-10th-planned-for-lackawanna-county",
+        "date": "2026-04-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Future of Ransom Twp. property uncertain as Carbon County developer says no plans for data center campus",
+        "outlet": "WVIA",
+        "url": "https://www.wvia.org/news/local/2026-07-27/future-of-ransom-twp-property-uncertain-as-carbon-county-developer-says-no-plans-for-data-center-campus",
+        "date": "2026-07-27",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "news": "2026-11-29"
+    },
+    "notes": "Six-building campus (each about 156,648 sq ft footprint, 120 ft tall) plus two 8-million-gallon stormwater ponds on a 251-acre quarry at 819 Newton Road. Curative amendment filed Nov 2025; supervisors rejected it 2-1 on Jan 20, 2026; developer appealed to Lackawanna County Common Pleas (Times-Tribune). A Nov 2026 search summary says the appeal continues; not read. MW and dollar figures not published; included on building size (about 940,000 sq ft). Promoted from lead pa-lackawanna-scrantonmaterials-ransom."
+  },
+  {
+    "id": "pa-lackawanna-breakerstreet-jessup",
+    "name": "Breaker Street data center campus",
+    "owner": "Breaker Street Associates LLC (Catalyst Commercial Development)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "town": "Jessup",
+    "lat": null,
+    "lng": null,
+    "stage": "blocked",
+    "announced": "2025-06",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 600,
+        "unit": "MW planned load (per Times-Tribune)",
+        "kind": "estimate",
+        "source": "https://www.yahoo.com/news/articles/jessup-denies-breaker-street-data-010400301.html",
+        "date": "2026-01-20"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 131,
+        "unit": "acres (Times-Tribune; WVIA says over 200 acres)",
+        "kind": "real",
+        "source": "https://www.yahoo.com/news/articles/jessup-denies-breaker-street-data-010400301.html",
+        "date": "2026-01-20"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Jessup Zoning Hearing Board unanimously denied the developer's zoning appeal (vote Dec. 23, 2025; written decision Jan. 2, 2026)",
+        "source": "https://www.yahoo.com/news/articles/jessup-denies-breaker-street-data-010400301.html",
+        "date": "2026-01-20"
+      },
+      {
+        "what": "Jessup planning commission denied plans June 24 and Oct. 17, 2025; county judge Terrence Nealon rejected the 'deemed approved' appeal on Oct. 22, 2026",
+        "source": "https://www.wvia.org/news/local/2026-10-30/lackawanna-county-judge-denies-appeal-in-jessup-data-center-case",
+        "date": "2026-10-30"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Jessup denies Breaker Street data centers",
+        "outlet": "The Times-Tribune (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/jessup-denies-breaker-street-data-010400301.html",
+        "date": "2026-01-20",
+        "tone": "bad"
+      },
+      {
+        "title": "Lackawanna County judge denies appeal in Jessup data center case",
+        "outlet": "WVIA",
+        "url": "https://www.wvia.org/news/local/2026-10-30/lackawanna-county-judge-denies-appeal-in-jessup-data-center-case",
+        "date": "2026-10-30",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Six buildings, about 1.1 million sq ft, 130 ft tall, plus switchyard and substation, along Breaker and Hill streets. Applied June 11, 2025. Blocked by local boards and a county judge; the article does not say whether the developer will appeal further. Acreage conflicts between sources (131 vs over 200). Developer address West Conshohocken."
+  },
+  {
+    "id": "pa-lackawanna-pdcrealty-boson",
+    "name": "Project Boson (Archbald Data & Energy Center)",
+    "owner": "PDC Realty LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "town": "Archbald",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-04",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 83.5,
+        "unit": "acres across 17 parcels",
+        "kind": "real",
+        "source": "https://www.yahoo.com/news/articles/data-center-developer-tied-projects-010500418.html",
+        "date": "2025-12-13"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center developer tied to projects in Archbald, Blakely moves to Dickson City",
+        "outlet": "The Times-Tribune (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/data-center-developer-tied-projects-010500418.html",
+        "date": "2025-12-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Data centers are poised to engulf a Pennsylvania town",
+        "outlet": "DeSmog",
+        "url": "https://www.desmog.com/2026/03/11/data-centers-are-poised-to-engulf-a-pennsylvania-town/",
+        "date": "2026-03-11",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "One building of nearly 620,000 sq ft (first planned as three of about 150,000 sq ft) replacing the Highway Auto Parts salvage yard on Eynon Jermyn Road. PDC Realty bought the land for $1,575,000 (recorded Aug. 8, 2025). Jim Marzolino of Kriger Construction manages PDC Realty and signed the April 2025 zoning permit. Listed by Archbald's zoning officer (Feb. 25, 2025) among potential developers, eligible for initial approvals under 2023 zoning; no final conditional use pending per DeSmog. No MW or dollar figure public. Separate from Project Gravity."
+  },
+  {
+    "id": "pa-lackawanna-dicksoncity-mountainview",
+    "name": "Dickson City / Bell Mountain data center proposal",
+    "owner": "Dickson City Development LLC (linked to Kriger Construction; parcels owned by Mountainview DC Realty and others)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "town": "Dickson City",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center developer tied to projects in Archbald, Blakely moves to Dickson City",
+        "outlet": "The Times-Tribune (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/data-center-developer-tied-projects-010500418.html",
+        "date": "2025-12-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Proposed Newton data center campus is 10th planned for Lackawanna County",
+        "outlet": "WVIA",
+        "url": "https://www.wvia.org/news/local/2026-04-10/proposed-newton-data-center-campus-is-10th-planned-for-lackawanna-county",
+        "date": "2026-04-10",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Four data centers proposed above Business Route 6 behind the former Kmart; three planned two-story buildings of 147,000 sq ft footprint under 70 ft. Dickson City Development LLC filed four sets of sketch plans Nov. 26, 2025; borough started a zoning amendment (data centers as special exceptions in light manufacturing) Nov. 16, 2025. Same people as Boson and the withdrawn Blakely plan (Jim Marzolino). Mountainview DC Realty holds 200-plus acres of the land; total acreage not given. WVIA lists one Dickson City campus without detail. No MW or dollar figure."
+  },
+  {
+    "id": "pa-lackawanna-marzolino-blakely",
+    "name": "Blakely data center proposal (withdrawn)",
+    "owner": "Jim Marzolino and Alpesh Patel (developers)",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Lackawanna County",
+    "town": "Blakely",
+    "lat": null,
+    "lng": null,
+    "stage": "cancelled",
+    "announced": "2025",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Developers withdrew their zoning change request in September 2025 amid community opposition",
+        "source": "https://www.yahoo.com/news/articles/data-center-developer-tied-projects-010500418.html",
+        "date": "2025-12-13"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center developer tied to projects in Archbald, Blakely moves to Dickson City",
+        "outlet": "The Times-Tribune (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/data-center-developer-tied-projects-010500418.html",
+        "date": "2025-12-13",
+        "tone": "neutral"
+      },
+      {
+        "title": "Pennsylvania data centers face community opposition",
+        "outlet": "Spotlight PA / Inside Climate News",
+        "url": "https://www.spotlightpa.org/news/2025/10/pennsylvania-data-centers-community-opposition-ai-development-environment/",
+        "date": "2025-10-17",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Up to four data centers off Business Route 6 and Terrace Drive. Withdrawn Sept. 2025. In Nov. 2025 Blakely made data centers conditional uses in an overlay district in its northwest corner, bordering Dickson City. Size never public (the lead's 209 acres is tracker only). Kept as cancelled to preserve the record. The Spotlight PA article does not name the town or developer, so the Blakely tie rests on the Times-Tribune; confidence medium."
+  },
+  {
+    "id": "pa-clearfield-ironcitywells-karthaus",
+    "name": "Iron City No. 1 Power Generator and Compute Center",
+    "owner": "Iron City Wells, LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Clearfield County",
+    "town": "Karthaus Township",
+    "lat": null,
+    "lng": null,
+    "stage": "permitted",
+    "announced": "2026-01",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": {
+        "value": "15 on-site natural gas engine-generators",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-5/143c.html",
+        "date": "2026-01-31"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "PA DEP plan approval 17-00078A authorizes construction of fifteen natural gas-fired engine-gensets to power a computing center at Iron City No. 1 Power Generator and Compute Center (application received 2025-06-23, issued 2026-01-16, expires 2027-07-15).",
+        "source": "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-5/143c.html",
+        "date": "2026-01-31"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Pennsylvania grants permit for 15 natural-gas generators to power AI data center in Clearfield County",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/pennsylvania-grants-permit-for-15-natural-gas-generators-to-power-ai-data-center-in-clearfield-county/",
+        "date": "2026-02-03",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Behind-the-meter gas power, no MW stated in the notice. Owner contact address Frenchville, PA. Stage 'permitted' is air-permit only; no evidence of construction. A second 15-generator approval, Iron City No. 2, was reported for Beccaria Township (see lead pa-clearfield-ironcity2-beccaria). Size-bar judgment: 15 gas engines imply well over 20 MW, but MW is not stated."
+  },
+  {
+    "id": "pa-carbon-mele-pennforest",
+    "name": "Penn Forest data center campus (Mele Brothers Realty)",
+    "owner": "Mele Brothers Realty",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Carbon County",
+    "town": "Penn Forest Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-02",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": {
+        "value": "1 to 2 million gallons per day (could use)",
+        "unit": "text",
+        "kind": "estimate",
+        "source": "https://www.tnonline.com/20260226/save-carbon-meets-with-penn-forest-residents/",
+        "date": "2026-02-26"
+      },
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 500,
+        "unit": "acres covered by the proposed overlay district (Route 903 and Maury Road)",
+        "kind": "estimate",
+        "source": "https://www.wvia.org/news/local/2026-02-28/least-worst-option-carbon-county-community-faces-data-center-challenges",
+        "date": "2026-02-28"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Save Carbon County, residents objecting to the Penn Forest overlay and data center",
+        "source": "https://www.tnonline.com/20260226/save-carbon-meets-with-penn-forest-residents/",
+        "date": "2026-02-26"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "'Least worst option': Carbon County community faces data center challenges",
+        "outlet": "WVIA",
+        "url": "https://www.wvia.org/news/local/2026-02-28/least-worst-option-carbon-county-community-faces-data-center-challenges",
+        "date": "2026-02-28",
+        "tone": "bad"
+      },
+      {
+        "title": "Save Carbon meets with Penn Forest residents",
+        "outlet": "Times News (tnonline)",
+        "url": "https://www.tnonline.com/20260226/save-carbon-meets-with-penn-forest-residents/",
+        "date": "2026-02-26",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Mele Brothers Realty (Montgomery County) filed a substantive validity challenge to Penn Forest zoning; zoning hearing board hearing set Mar. 23, 2026; supervisors to vote on a data center ordinance Mar. 2. Developer's lawyer says feasibility stage, no plans filed. Overlay about 500 acres plus a 50-acre industrial area; heights raised to 60 ft. No MW or dollar figure. Outcome of the March votes not checked."
+  },
+  {
+    "id": "pa-chester-constellation-eastcoventry",
+    "name": "Constellation East Coventry data center campus",
+    "owner": "Constellation Energy",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "Chester County",
+    "town": "East Coventry Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 100,
+        "unit": "acres across five parcels (search-result summary of SRA/DCD reporting)",
+        "kind": "estimate",
+        "source": "https://www.suburbanrealtorsalliance.com/news/2025/12/19/chester-county/east-coventry-planners-reject-data-center-ordinance-change/",
+        "date": "2025-12-19"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "East Coventry planning commission voted 4-0 (Dec. 2025) to recommend supervisors reject Constellation's zoning change; no speakers supported it at the public discussion",
+        "source": "https://www.suburbanrealtorsalliance.com/news/2025/12/19/chester-county/east-coventry-planners-reject-data-center-ordinance-change/",
+        "date": "2025-12-19"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "AI data center proposals are popping up along the Schuylkill River",
+        "outlet": "Chestnut Hill Local",
+        "url": "https://www.chestnuthilllocal.com/stories/ai-data-center-proposals-are-popping-up-along-the-schuylkill-river,39478",
+        "date": "2026-01-14",
+        "tone": "neutral"
+      },
+      {
+        "title": "East Coventry planners reject data center ordinance change",
+        "outlet": "Suburban Realtors Alliance",
+        "url": "https://www.suburbanrealtorsalliance.com/news/2025/12/19/chester-county/east-coventry-planners-reject-data-center-ordinance-change/",
+        "date": "2025-12-19",
+        "tone": "bad"
+      },
+      {
+        "title": "1.4 million sq ft data center campus planned outside Philadelphia, Pennsylvania",
+        "outlet": "DatacenterDynamics",
+        "url": "https://www.datacenterdynamics.com/en/news/14-million-sq-ft-data-center-campus-planned-outside-philadelphia-pennsylvania/",
+        "date": "2025-11",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "About 2 million sq ft (Chestnut Hill Local), water-cooled, on about 100 acres along Route 724, meant to use carbon-free power from nearby Limerick Generating Station. Needs a zoning amendment; planning commission recommended rejection; supervisors' final vote expected early 2026 and not found. DCD headline says 1.4 million sq ft; unresolved. Constellation may challenge the zoning in court. Stage left announced."
+  },
+  {
+    "id": "pa-york-viridian-briarwood",
+    "name": "Briarwood Golf Club data center (Viridian Partners)",
+    "owner": "Viridian Partners LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "PA",
+    "county": "York County",
+    "town": "West Manchester Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2025-10",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": {
+        "value": 230,
+        "unit": "jobs, $19M collective salary (developer presentation)",
+        "kind": "real",
+        "source": "https://www.wgal.com/article/west-manchester-township-reviews-data-center-proposal-golf-course-site/69140558",
+        "date": "2025-10-23"
+      },
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 133,
+        "unit": "acres (WGAL; another outlet says about 400 acres for the golf club)",
+        "kind": "real",
+        "source": "https://www.wgal.com/article/west-manchester-township-reviews-data-center-proposal-golf-course-site/69140558",
+        "date": "2025-10-23"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Board of Supervisors adopted Ordinance 25-06 (Oct. 23, 2025) creating an overlay that allows data centers on parcels between West Market St and South Salem Church Rd, including Briarwood Golf Club.",
+        "source": "https://www.yahoo.com/news/articles/newly-approved-zoning-ordinance-allow-172042736.html",
+        "date": "2025-10-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Newly approved zoning ordinance would allow data center at Briarwood in W. Manchester Twp.",
+        "outlet": "York Daily Record (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/articles/newly-approved-zoning-ordinance-allow-172042736.html",
+        "date": "2025-10-29",
+        "tone": "neutral"
+      },
+      {
+        "title": "West Manchester Township officials consider a proposal to replace golf course with data center",
+        "outlet": "WGAL",
+        "url": "https://www.wgal.com/article/west-manchester-township-reviews-data-center-proposal-golf-course-site/69140558",
+        "date": "2025-10-23",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Developer Viridian Partners (Colorado) with McNees Wallace and Nurick as counsel. Supervisors said they cannot legally ban data centers under the PA Municipalities Planning Code. No drafts, drawings or land development plan filed as of Oct. 2025; no MW or dollar figure (a tracker claims 600 MW, not sourced). Size-bar judgment: 133-acre campus with 230 jobs treated as large; revisit if a plan shows otherwise."
   }
 ]

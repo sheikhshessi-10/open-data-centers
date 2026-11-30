@@ -6911,13 +6911,20 @@
         "url": "https://www.datacenterdynamics.com/en/news/prologis-900mw-project-sail-gets-the-go-ahead-in-coweta-county-georgia/",
         "date": "2026-04",
         "tone": "neutral"
+      },
+      {
+        "title": "Coweta County voters to decide Jan. 12 on $17 billion data center project",
+        "outlet": "Atlanta News First",
+        "url": "https://www.atlantanewsfirst.com/2026/11/26/coweta-county-voters-decide-jan-12-17-billion-data-center-project/",
+        "date": "2026-11-25",
+        "tone": "bad"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "DRI #4361. Near Sargent Road and Wagers Mill Road; nine buildings (~4.3M sq ft) after cut from 13. Rezoned 3-2 on Apr 7, 2026. Prologis had not closed on the land per DCD. A tracker reports residents sued in May 2026 to void the rezoning; not confirmed here.",
+    "notes": "DRI #4361. Near Sargent Road and Wagers Mill Road; nine buildings (~4.3M sq ft) after cut from 13. Rezoned 3-2 on Apr 7, 2026. Prologis had not closed on the land per DCD. A tracker reports residents sued in May 2026 to void the rezoning; not confirmed here. Nov 23, 2026: Probate Judge Carrie B. Markham ordered a Jan. 12, 2027 special election on repealing the Apr 7, 2026 rezoning (REZONE 24-019) and banning data centers and crypto mining countywide, after a petition with 10,000+ verified signatures; filings put build-out value at about $17.16B.",
     "pin_source": "https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4361",
     "pin_address": "Coordinates in DRI #4361 initial form (project location field)"
   },
@@ -8009,12 +8016,20 @@
     "official_statements": [],
     "opposition": [],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Augusta Planning Commission recommends denial for South Augusta data center",
+        "outlet": "The Augusta Press",
+        "url": "https://theaugustapress.com/augusta-planning-commission-recommends-denial-for-south-augusta-data-center/",
+        "date": "2026-11-24",
+        "tone": "bad"
+      }
+    ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15"
     },
-    "notes": "DRI #4853 filed by Augusta-Richmond County Oct 12, 2026: 3.34M sq ft data center campus at 1550 and 1538 Four H Club Road and 3806 Mike Padgett Hwy, southeast Richmond County; completion 2028-2029. Developer based in Woodbridge, VA. Not the QTS Augusta site (Gordon Highway/Powell Road, ga-richmond-qts-augusta). Lat/lng from the filing."
+    "notes": "DRI #4853 filed by Augusta-Richmond County Oct 12, 2026: 3.34M sq ft data center campus at 1550 and 1538 Four H Club Road and 3806 Mike Padgett Hwy, southeast Richmond County; completion 2028-2029. Developer based in Woodbridge, VA. Not the QTS Augusta site (Gordon Highway/Powell Road, ga-richmond-qts-augusta). Lat/lng from the filing. Planning Commission voted 6-3 (one report says 6-4) to recommend denying the rezoning for the Nixon Technology project (about 388 acres per a photo caption); Augusta Commission final vote reported for Dec 1, 2026. Stage stays announced until the commission votes."
   },
   {
     "id": "ga-douglas-t5-atl-iii",
@@ -8566,5 +8581,140 @@
       "metrics": "2026-10-15"
     },
     "notes": "Microsoft's Greater Atlanta page (read 2026-10-15) says Microsoft is building datacenters in Douglasville, Palmetto and East Point. Georgia governor's office (April 2021) said Microsoft would establish new data centers in Fulton and Douglas counties. No address, size or dollar figure published. Promoted from lead lead-ga-douglas-microsoft."
+  },
+  {
+    "id": "ga-fulton-b9-the-crossings-union-city",
+    "name": "The Crossings (Union City)",
+    "owner": "B9 Union City Owner LLC (developer contact at Link Logistics, a Blackstone company, per DRI form)",
+    "operator": null,
+    "tier": "large",
+    "state": "GA",
+    "county": "Fulton County",
+    "town": "Union City",
+    "lat": 33.59527,
+    "lng": -84.5463,
+    "stage": "announced",
+    "announced": "2026-02-12",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "jobs_promised_perm": null,
+      "jobs_promised_build": null,
+      "jobs_actual": null,
+      "power_source": null,
+      "utility": null,
+      "cooling_type": null,
+      "water_use": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "acres": {
+        "value": 232.15,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4825",
+        "date": "2026-10-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "DRI #4617 (filed by Union City, Feb 12, 2026; state found 'Warrants regional review' Feb 26, 2026; DRI status now 'Terminated', reason not stated, https://apps.dca.ga.gov/DRI/AppSummary.aspx?driid=4617, read 2026-11-29). Five data center buildings totaling 1,565,300 sq ft on 231.8 acres east of Roosevelt Highway, finish 2028. REFILED: on Oct 29, 2026 Union City filed DRI #4825 'The Crossing Business Park' for the same developer and Roosevelt Highway site: 232.15 acres, five buildings, 1,501,400 sq ft, completion 2032 (https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4825, status 'Initial Form Submitted', read 2026-11-29). So the earlier termination looks like a refiling. Pin is the coordinates in DRI #4825.",
+    "pin_source": "https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4825",
+    "pin_address": "Latitude/longitude in the DRI #4825 initial form"
+  },
+  {
+    "id": "ga-bartow-oakley-brown-farm-road",
+    "name": "Brown Farm Road data center (Oakley)",
+    "owner": "Oakley Real Estate Partners",
+    "operator": null,
+    "tier": "large",
+    "state": "GA",
+    "county": "Bartow County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-07-15",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "jobs_promised_perm": null,
+      "jobs_promised_build": null,
+      "jobs_actual": null,
+      "power_source": null,
+      "utility": null,
+      "cooling_type": null,
+      "water_use": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "acres": {
+        "value": 111,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.fox5atlanta.com/news/bartow-county-residents-challenge-data-center-plan",
+        "date": "2026-07-15"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Bartow County Planning Commission unanimously recommended denial of the rezoning (case Z-26-00029) on Aug 24, 2026",
+        "source": "https://www.daily-tribune.com/news/bcpc-recommends-denial-of-brown-farm-data-center/article_54fd01af-4dd1-556e-9365-80b4b6ac8cc2.html",
+        "date": "2026-08-24"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Bartow County residents challenge data center plan",
+        "outlet": "FOX 5 Atlanta",
+        "url": "https://www.fox5atlanta.com/news/bartow-county-residents-challenge-data-center-plan",
+        "date": "2026-07-15",
+        "tone": "bad"
+      },
+      {
+        "title": "BCPC recommends denial of Brown Farm data center",
+        "outlet": "Daily Tribune News",
+        "url": "https://www.daily-tribune.com/news/bcpc-recommends-denial-of-brown-farm-data-center/article_54fd01af-4dd1-556e-9365-80b4b6ac8cc2.html",
+        "date": "2026-08-24",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    },
+    "notes": "Rezoning case Z-26-00029: about 111 acres at the west end of Brown Farm Road near Plant Bowen, agricultural/low-density residential to industrial; two buildings, about 374,000 sq ft (Daily Tribune). Land is in the Etowah Valley Historic District; operator not chosen (Fox 5). MW and dollar size not stated anywhere; tier 'large' is a judgment from building size. County commission vote or withdrawal not found (a tracker says withdrawn Sept 2026; not used as a source)."
   }
 ]

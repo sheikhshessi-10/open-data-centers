@@ -431,7 +431,7 @@
     "town": "Janesville",
     "lat": null,
     "lng": null,
-    "stage": "announced",
+    "stage": "cancelled",
     "announced": "2025-07",
     "confidence": "medium",
     "metrics": {
@@ -481,6 +481,20 @@
         "url": "https://www.eenews.net/articles/no-one-wanted-to-redevelop-this-polluted-property-then-came-ai/",
         "date": "2026",
         "tone": "neutral"
+      },
+      {
+        "title": "Janesville scraps data center plans with Viridian Acquisitions",
+        "outlet": "Spectrum News 1",
+        "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/06/25/janesville-scraps-data-center-plans-with-viridian-acquisitions",
+        "date": "2026-06-25",
+        "tone": "bad"
+      },
+      {
+        "title": "Janesville passes ballot measure as part of national wave against data centers",
+        "outlet": "Wisconsin Public Radio",
+        "url": "https://www.wpr.org/news/janesville-passes-ballot-measure-national-wave-against-data-centers",
+        "date": "2026-11-10",
+        "tone": "bad"
       }
     ],
     "contacts": [],
@@ -488,7 +502,7 @@
       "metrics": "2026-10-15",
       "news": "2026-10-15"
     },
-    "notes": "In negotiations as of 2026; plan includes a $30M cleanup of the former GM plant. End user not named. E&E News article not opened directly (linked from Wisconsin Watch)."
+    "notes": "In negotiations as of 2026; plan includes a $30M cleanup of the former GM plant. End user not named. E&E News article not opened directly (linked from Wisconsin Watch). City council unanimously let the letter of intent with Viridian lapse (Spectrum News, 2026-06-25); Viridian had proposed an 800 MW, 11-building campus. Nov 3, 2026: voters approved (62.82%, unofficial) a measure requiring a public vote for any project over $450M on the GM/JATCO site."
   },
   {
     "id": "wi-dunn-balloonist-menomonie",

@@ -364,5 +364,86 @@
       "news": "2026-10-15"
     },
     "notes": "Upper Missouri Waterkeeper announced the withdrawal in mid-November 2025; TAC could not be reached. County assumed from the Great Falls location (Cascade County); exact parcel not given. Announcement date not found."
+  },
+  {
+    "id": "mt-big-horn-beowulf-hardin-data-hub",
+    "name": "Big Horn Data Hub (Hardin, Beowulf / Marathon crypto mine)",
+    "owner": "Beowulf Electricity and Data",
+    "operator": null,
+    "tier": "large",
+    "state": "MT",
+    "county": "Big Horn County",
+    "town": "Hardin",
+    "lat": null,
+    "lng": null,
+    "stage": "closed",
+    "announced": "2020-10-06",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 34000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1507605/000149315221028278/form10-q.htm",
+        "date": "2021-11-01"
+      },
+      "power_mw": {
+        "value": "Up to 100 MW designed (Phase I 70 MW, Phase II 30 MW); first PPA tranche 30 MW",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1507605/000149315221028278/form10-q.htm",
+        "date": "2021-11-01"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "Hardin Generating Station (coal), power purchase agreement at $0.028/kWh",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.sec.gov/Archives/edgar/data/1507605/000149315221028278/form10-q.htm",
+        "date": "2021-11-01"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Marathon Digital's 10-Q describes the Hardin, Montana data center of up to 100 MW built with Beowulf Energy and Two Point One next to the Hardin Station power plant.",
+        "source": "https://www.sec.gov/Archives/edgar/data/1507605/000149315221028278/form10-q.htm",
+        "date": "2021-11-01"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center pulls out of Great Falls; group says others charge ahead",
+        "outlet": "Daily Montanan",
+        "url": "https://dailymontanan.com/2025/11/17/data-center-pulls-out-of-great-falls-group-says-others-charge-ahead/",
+        "date": "2025-11-17",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29"
+    },
+    "notes": "Promoted from lead mt-big-horn-beowulf-hardin. Marathon Digital's 10-Q (quarter ended 2021-09-30, SEC): Oct 6, 2020 agreements with Beowulf Energy affiliates and Two Point One to build a data center of up to 100 MW next to Beowulf's Hardin Station; over 17,300 miners deployed by Sept 30, 2021; about $34M of build cost paid by Marathon. Marathon later said it would move mining off Hardin (April 2022, per a search summary of Global Energy Monitor, not opened). Daily Montanan (2025-11-17) says the equipment is being decommissioned and Beowulf plans to expand once the PSC settles data center rates with NorthWestern. Stage set to closed on that basis. No exact pin; Hardin Station site. Same site as any Marathon Hardin record: none found in data/montana.json."
   }
 ]

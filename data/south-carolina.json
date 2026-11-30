@@ -852,7 +852,7 @@
     "town": "Spartanburg",
     "lat": null,
     "lng": null,
-    "stage": "announced",
+    "stage": "blocked",
     "announced": "2025-12-11",
     "confidence": "high",
     "metrics": {
@@ -895,10 +895,26 @@
     "official_statements": [],
     "opposition": [],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Spartanburg County zoning board upholds denial of data center on Jones Road",
+        "outlet": "FOX Carolina",
+        "url": "https://www.foxcarolina.com/2026/08/26/spartanburg-county-zoning-board-upholds-denial-data-center-jones-road/",
+        "date": "2026-08-25",
+        "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg data center not subject to public power plant rules, SC regulators rule",
+        "outlet": "SC Daily Gazette",
+        "url": "https://scdailygazette.com/2026/08/27/spartanburg-data-center-not-subject-to-public-power-plant-rules-sc-regulators-rule/",
+        "date": "2026-08-27",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-11-29"
     },
     "notes": "Greenidge (now Vulcan Infrastructure & Power) sold its 152-acre Spartanburg property and its right to 60 MW of electrical service to an affiliate of The Lightstone Group and LightHouse Data Centers on 2025-12-11 for $18M cash plus up to $18M more ($180,000 per extra MW delivered by 2030). The property-holding company is named '300 Jones Road LLC'. Greenidge ran a bitcoin mine there (hosting for NYDIG from 2023). Probably the bitcoin site whose new data center permit set off Spartanburg County's 2026 moratorium (lead sc-spartanburg-bitcoin-site-redevelopment), not confirmed. Merges lead sc-spartanburg-greenidge-lsc-plant."
   }

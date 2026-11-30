@@ -457,5 +457,223 @@
     "pin_source": "https://www.csquare.com/hubfs/Centersquare%20website/docs/Csquare-BOS-SpecSheet.pdf",
     "pin_address": "580 Winter Street, Waltham, MA 02451",
     "pin_geocoder": "osm"
+  },
+  {
+    "id": "ma-worcester-kraft-sutton",
+    "name": "Sutton data center campus (Kraft Group)",
+    "owner": "The Kraft Group (with landowner Unified Global Packaging Group, per reports)",
+    "operator": null,
+    "tier": "large",
+    "state": "MA",
+    "county": "Worcester County",
+    "town": "Sutton",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 16750000000,
+        "unit": "USD (about)",
+        "kind": "estimate",
+        "source": "https://www.nbcboston.com/news/local/kraft-backed-plan-for-huge-data-center-prompts-pushback-in-sutton/4047462/",
+        "date": "2026-11-11"
+      },
+      "power_mw": {
+        "value": 900,
+        "unit": "MW (full build-out)",
+        "kind": "estimate",
+        "source": "https://www.wbur.org/news/2026/11/17/kraft-group-data-center-sutton-residents",
+        "date": "2026-11-17"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Kraft-backed plan for huge data center prompts pushback in Sutton",
+        "outlet": "NBC Boston",
+        "url": "https://www.nbcboston.com/news/local/kraft-backed-plan-for-huge-data-center-prompts-pushback-in-sutton/4047462/",
+        "date": "2026-11-11",
+        "tone": "bad"
+      },
+      {
+        "title": "Kraft-backed data center proposal met with opposition from Sutton residents",
+        "outlet": "WBUR",
+        "url": "https://www.wbur.org/news/2026/11/17/kraft-group-data-center-sutton-residents",
+        "date": "2026-11-17",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Proposed 10-building campus (about 2.5M sq ft, roughly 250,000 sq ft each), about 900 MW and about $16.75B at full build-out per the town's preliminary review (developer estimates), on the Unified Global Packaging Group property (former Prince spaghetti factory) off Boston and Providence roads; landowner Unified Global Packaging, project associated with the Kraft Group (NBC Boston). First buildings 2029, full build 2033 per search summaries; about $27.8M a year property tax by FY2035. No application filed as of Nov 17, 2026 (WBUR). A residents' petition (300+ signatures) seeks a special town meeting vote to ban data centers; planning board exploring a bylaw. A Massachusetts executive order (Sept 2026) requires local approval before state permits (WBUR)."
+  },
+  {
+    "id": "ma-hampden-mghpcc-holyoke",
+    "name": "Massachusetts Green High Performance Computing Center",
+    "owner": "MGHPCC (BU, Harvard, MIT, Northeastern, UMass consortium)",
+    "operator": null,
+    "tier": "large",
+    "state": "MA",
+    "county": "Hampden County",
+    "town": "Holyoke",
+    "lat": null,
+    "lng": null,
+    "stage": "running",
+    "announced": "2010-03-30",
+    "confidence": "high",
+    "metrics": {
+      "investment_usd": {
+        "value": 165000000,
+        "unit": "USD",
+        "kind": "real",
+        "source": "https://www.mghpcc.org/holyokes-165-million-high-performance-computer-center-prepares-for-ribbon-cutting-ceremony-installation-of-first-computers",
+        "date": "2012-11-29"
+      },
+      "power_mw": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Holyoke's $165 million high performance computer center prepares for ribbon cutting",
+        "outlet": "MGHPCC",
+        "url": "https://www.mghpcc.org/holyokes-165-million-high-performance-computer-center-prepares-for-ribbon-cutting-ceremony-installation-of-first-computers",
+        "date": "2012-11-29",
+        "tone": "neutral"
+      },
+      {
+        "title": "WBUR: Holyoke bans AI data centers, the green center is exempt",
+        "outlet": "WBUR",
+        "url": "https://www.wbur.org/news/2026/09/11/holyoke-massachusetts-ai-data-center-ban-green-center",
+        "date": "2026-09-11",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "University-run research computing center in Holyoke; MGHPCC release title gives its cost as $165 million (kept because $100M+). MW not published in sources found. Opened 2012. Holyoke's 2026 data center ban exempts it (WBUR). Publication date of the MGHPCC release approximated from the 2012 ribbon-cutting; verify."
+  },
+  {
+    "id": "ma-hampden-chestnutriver-holyoke",
+    "name": "Chestnut River Holyoke Data Center (100 Water Street)",
+    "owner": "Chestnut River Power and Infrastructure",
+    "operator": null,
+    "tier": "large",
+    "state": "MA",
+    "county": "Hampden County",
+    "town": "Holyoke",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-06-10",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 200000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex",
+        "date": "2026-06-16"
+      },
+      "power_mw": {
+        "value": 20,
+        "unit": "MW",
+        "kind": "estimate",
+        "source": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex",
+        "date": "2026-06-16"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Holyoke City Council moved to ban data centers (first in Massachusetts); residents petitioned against the project",
+        "source": "https://www.wbur.org/news/2026/09/11/holyoke-massachusetts-ai-data-center-ban-green-center",
+        "date": "2026-09-11"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Holyoke councilors mull data center ban as developer seeks former complex",
+        "outlet": "WAMC",
+        "url": "https://www.wamc.org/news/2026-06-16/holyoke-councilors-mull-data-center-ban-as-developer-seeks-former-complex",
+        "date": "2026-06-16",
+        "tone": "bad"
+      },
+      {
+        "title": "Holyoke data center proposal",
+        "outlet": "The Reminder",
+        "url": "https://thereminder.com/?p=101411",
+        "date": "2026-06-10",
+        "tone": "neutral"
+      },
+      {
+        "title": "Holyoke becomes first Massachusetts community to ban data centers",
+        "outlet": "WBUR",
+        "url": "https://www.wbur.org/news/2026/09/11/holyoke-massachusetts-ai-data-center-ban-green-center",
+        "date": "2026-09-11",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Developer Chestnut River Power and Infrastructure eyes a 20 MW 'micro facility', reportedly about $200M, at the vacant former Hampden Papers complex, 100 Water Street, by the canal system; about $2M per year in property tax claimed. Holyoke adopted a ban on new data centers (WBUR 2026-09-11); whether it blocks this project is not confirmed, so stage stays 'announced'. A change.org petition calls 100 Water St an abandoned cannabis facility (unverified conflict)."
   }
 ]

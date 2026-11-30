@@ -1371,5 +1371,163 @@
       "news": "2026-10-28"
     },
     "notes": "City press release (2026-06-05): MOU signed April 20, 2026 with Lexington-based MD Squared Power LLC; 120-day exclusive negotiation; no land transferred; no final development agreement until an independent review is done and the City Commission approves it at a public meeting. Kentucky Enterprise Industrial Park is a ~190-acre city-owned park. The 120-day window ended about Aug 18, 2026; whether it was extended or a final agreement reached was not found. Opponents cited 100 MW for a full build (not confirmed). Promoted from lead ky-pike-md-squared-pikeville."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "acres": {
+        "value": 950,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://marketing.panattoni.com/?p=10192",
+        "date": "2026-11-29"
+      },
+      "jobs_promised_perm": {
+        "value": 100,
+        "unit": "jobs (100+ full-time)",
+        "kind": "real",
+        "source": "https://marketing.panattoni.com/?p=10192",
+        "date": "2026-11-29"
+      },
+      "power_mw": {
+        "value": 1300,
+        "unit": "MW",
+        "kind": "estimate",
+        "source": "https://kentuckylantern.com/2026/08/13/a-countys-data-center-moratorium-doesnt-include-a-small-city-considering-huge-project/",
+        "date": "2026-08-13"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Panattoni's project FAQ: about 950 acres with under 50 percent developed; energy needs 'still being evaluated'; 100+ full-time jobs; 1,500 to 3,000 construction workers at peak; school tax revenue up to about $15 million a year; construction could start as early as 2027; approvals still needed.",
+        "source": "https://marketing.panattoni.com/?p=10192",
+        "date": "2026-11-29"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Mercer County one-year data center moratorium (does not bind Burgin, which annexed land in July 2026); Mercer Fiscal Court rejected rules allowing data centers near the coal plant (Sept 2026)",
+        "source": "https://kentuckylantern.com/2026/10/12/demands-bans-and-moratoriums-catch-up-on-kentucky-data-center-news/",
+        "date": "2026-10-12"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "A county's data center moratorium doesn't include a small city considering a huge project",
+        "outlet": "Kentucky Lantern",
+        "url": "https://kentuckylantern.com/2026/08/13/a-countys-data-center-moratorium-doesnt-include-a-small-city-considering-huge-project/",
+        "date": "2026-08-13",
+        "tone": "bad"
+      },
+      {
+        "title": "Demands, bans and moratoriums: catch up on Kentucky data center news",
+        "outlet": "Kentucky Lantern",
+        "url": "https://kentuckylantern.com/2026/10/12/demands-bans-and-moratoriums-catch-up-on-kentucky-data-center-news/",
+        "date": "2026-10-12",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "Promoted from lead ky-mercer-panattoni-burgin. The 1,300 MW figure comes from a school board member's emails saying Panattoni applied for 1,300 MW of transmission service (Kentucky Lantern); Panattoni itself gives no MW. Page date is the check date (page undated, footer 2026). Sources conflict on acres (900 to 1,000+).",
+    "id": "ky-mercer-panattoni-project-bluegrass",
+    "name": "Project Bluegrass (Burgin)",
+    "owner": "Panattoni Data Centers",
+    "state": "KY",
+    "county": "Mercer County",
+    "town": "Burgin",
+    "stage": "announced",
+    "announced": "2026-08-13",
+    "confidence": "high",
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29",
+      "opposition": "2026-11-29"
+    }
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "metrics": {
+      "power_mw": {
+        "value": 50,
+        "unit": "MW",
+        "kind": "real",
+        "source": "https://hoptownchronicle.org/hopkinsville-weighs-limits-on-data-centers-as-crypto-mine-proposes-expansion/",
+        "date": "2026-07-29"
+      },
+      "utility": {
+        "value": "Hopkinsville Electric System; NCLC offered to fund a new 65 MW substation ($8 to $10 million est.)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://hoptownchronicle.org/hopkinsville-weighs-limits-on-data-centers-as-crypto-mine-proposes-expansion/",
+        "date": "2026-07-29"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "At the July 27, 2026 public hearing on city data center zoning, NCLC representative Thomas Masiero and attorney Robert Ison spoke for the company; HES general manager Jeff Hurd described the Holland Substation arrangement. NCLC proposed a separate 50 MW data center at another Hopkinsville site.",
+        "source": "https://hoptownchronicle.org/hopkinsville-weighs-limits-on-data-centers-as-crypto-mine-proposes-expansion/",
+        "date": "2026-07-29"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Hopkinsville weighs limits on data centers as crypto mine proposes expansion",
+        "outlet": "Hoptown Chronicle",
+        "url": "https://hoptownchronicle.org/hopkinsville-weighs-limits-on-data-centers-as-crypto-mine-proposes-expansion/",
+        "date": "2026-07-29",
+        "tone": "neutral"
+      },
+      {
+        "title": "Sphere 3D Plans 50 MW Kentucky Data Center as City Weighs Zoning Rules",
+        "outlet": "The Energy Mag",
+        "url": "https://theenergymag.com/news/2026-07-31/sphere-kentucky-data-center",
+        "date": "2026-07-31",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "notes": "Promoted from lead ky-christian-north-campbell-hopkinsville. The 50 MW site is undisclosed and nothing is approved. The existing 15 MW bitcoin mine inside HES's Holland Substation (running about 3 years) is below the size bar and is not a separate record. City draft rules (July 17) would ban hyper-scale and cap large-scale at under 75 MW, 1,000 ft setback. NCLC is owned by Sphere 3D (Nasdaq: ANY) after its June 2026 Cathedra deal.",
+    "id": "ky-christian-sphere3d-hopkinsville",
+    "name": "North Campbell Land Co. 50 MW data center (Hopkinsville)",
+    "owner": "Sphere 3D (through North Campbell Land Co.)",
+    "state": "KY",
+    "county": "Christian County",
+    "town": "Hopkinsville",
+    "stage": "announced",
+    "announced": "2026-07-27",
+    "confidence": "medium",
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    }
   }
 ]

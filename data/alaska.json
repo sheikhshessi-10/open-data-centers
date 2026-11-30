@@ -98,5 +98,78 @@
       "news": "2026-10-15"
     },
     "notes": "Alaska DNR preliminary best-interest decision to lease state land issued 2026-05-12; public comment through 2026-06-15 (state public notice ID 223817: https://aws.state.ak.us/OnlinePublicNotices/Notices/View.aspx?id=223817 - would not load for us, JS wall). Federal Clean Water Act authorization still needed for gravel pad. Borough not named by source; North Slope Borough inferred from location north of the Brooks Range. ADN, Alaska Beacon and Northern Journal ran the same story (one source)."
+  },
+  {
+    "id": "ak-kenai-deepgreen-cook-inlet",
+    "name": "DeepGreen Cook Inlet Subsea-Compute & Infrastructure Hub",
+    "owner": "DeepGreen Cook Inlet SPV, LLC",
+    "operator": null,
+    "tier": "large",
+    "state": "AK",
+    "county": "Kenai Peninsula Borough",
+    "town": "Nikiski (offshore, Upper Cook Inlet East Foreland Corridor)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-02-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 100,
+        "unit": "MW",
+        "kind": "estimate",
+        "source": "https://www.adn.com/business-economy/2026/08/19/underwater-data-center-proposed-for-alaskas-cook-inlet-by-east-coast-company/",
+        "date": "2026-08-19"
+      },
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "FERC accepted DeepGreen Cook Inlet SPV's preliminary permit application (P-15423) and opened public comment.",
+        "source": "https://public-inspection.federalregister.gov/2026-18151.pdf",
+        "date": "2026-09"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Center for Biological Diversity motion to intervene at FERC to block the preliminary permit (beluga habitat); Alaska Commercial Fisheries Conservation Alliance also filed",
+        "source": "https://www.adn.com/alaska-journal/news/2026/10/04/alaska-fishing-and-wildlife-groups-raise-alarm-over-proposal-for-underwater-cook-inlet-data-center/",
+        "date": "2026-10-04"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Underwater data center proposed for Alaska's Cook Inlet by East Coast company",
+        "outlet": "Anchorage Daily News",
+        "url": "https://www.adn.com/business-economy/2026/08/19/underwater-data-center-proposed-for-alaskas-cook-inlet-by-east-coast-company/",
+        "date": "2026-08-19",
+        "tone": "neutral"
+      },
+      {
+        "title": "Unknown plans for an underwater data center in Cook Inlet",
+        "outlet": "Alaska's News Source",
+        "url": "https://www.alaskasnewssource.com/2026/10/28/sloppy-is-way-i-would-describe-this-approach-unknown-plans-an-underwater-data-center-cook-inlet/",
+        "date": "2026-10-28",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "FERC preliminary permit application, Project No. P-15423-000, filed 2026-02-11 (supplemented 2026-06-26), accepted by FERC 2026-09-01 (Federal Register notice: https://public-inspection.federalregister.gov/2026-18151.pdf). Preliminary permit is for studies only (up to 4 years); no construction authority; not yet issued as of late Oct 2026. About 100 MW from tidal turbines (reports vary 330-350 turbines) powering 66 subsea server pods. Sister company DeepGreen Western Passage SPV holds a FERC preliminary permit off Eastport, Maine (about $100M proposal, lead only). Opposition: Center for Biological Diversity moved to intervene; Alaska Commercial Fisheries Conservation Alliance filed."
   }
 ]

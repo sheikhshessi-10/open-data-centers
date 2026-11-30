@@ -1105,5 +1105,151 @@
       "opposition": "2026-10-28"
     },
     "notes": "About 100,000 sq ft, ~20 MW, ~$200M computing facility near I-90 inside Blue Fern's 1,100-acre Bullfrog Flats master-planned community (bought June 2025), next to a Puget Sound Energy substation; Blue Fern has applied for power. The city is deciding whether the 2002 development agreement already allows it despite the moratorium. Plans unveiled about July 28, 2026 (three days before the July 31 moratorium); mayor said no application had been received. Read via search summaries 2026-10-28. Promoted from lead wa-kittitas-bluefern-cleelum."
+  },
+  {
+    "id": "wa-spokane-apricus-westplains",
+    "name": "Apricus West Plains Hydrogen and Data Center",
+    "owner": "Apricus Energy Partners",
+    "operator": null,
+    "tier": "large",
+    "state": "WA",
+    "county": "Spokane County",
+    "town": "West Plains (11703 W. Medical Lake Highway)",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 1000,
+        "unit": "MW (eventual, per county records)",
+        "kind": "real",
+        "source": "https://www.govtech.com/products/washington-residents-voice-concern-over-west-plains-data-center",
+        "date": "2026-08-06"
+      },
+      "acres": {
+        "value": 514,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://www.govtech.com/products/washington-residents-voice-concern-over-west-plains-data-center",
+        "date": "2026-08-06"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Residents urged Spokane County to halt the project and adopt a data center moratorium at planning commission meeting",
+        "source": "https://www.govtech.com/products/washington-residents-voice-concern-over-west-plains-data-center",
+        "date": "2026-07-30"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Washington residents voice concern over West Plains data center",
+        "outlet": "GovTech (Spokesman-Review)",
+        "url": "https://www.govtech.com/products/washington-residents-voice-concern-over-west-plains-data-center",
+        "date": "2026-08-06",
+        "tone": "bad"
+      },
+      {
+        "title": "Commissioner Al French on data centers: Spokane County is not closed for business",
+        "outlet": "Range Media",
+        "url": "https://www.rangemedia.co/commissioner-al-french-on-data-centers-spokane-county-is-not-closed-for-business/",
+        "date": "2026-07-30",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Spokesman-Review (via GovTech, 2026-08-06) and Range Media (2026-07-30): hydrogen production plus data center on 514 acres at 11703 W. Medical Lake Highway; county records say it could eventually draw up to 1,000 MW; Avista engineering study found about 50 MW deliverable by 2030 and up to 650 MW by 2033 if developer pays about $184M for transmission/substation upgrades. Proposal stage, no approvals. Apricus founded by Sean P. Boyd; Commissioner Al French is a supporter. Residents raised PFAS groundwater concerns; county moratorium vote postponed (planning commission motion failed 2026-07-30). May overlap with the unnamed Avista 500 MW customer (lead wa-spokane-avista-500mw); not confirmed to be the same."
+  },
+  {
+    "id": "wa-benton-aws-westrichland",
+    "name": "AWS West Richland Data Center Campus (Lewis and Clark Ranch)",
+    "owner": "Amazon (Amazon Web Services)",
+    "operator": null,
+    "tier": "large",
+    "state": "WA",
+    "county": "Benton County",
+    "town": "West Richland",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11-03",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 264000000,
+        "unit": "USD (land purchase)",
+        "kind": "estimate",
+        "source": "https://mynorthwest.com/money/aws-richland-datacenter-264m/4294306",
+        "date": "2026-11-03"
+      },
+      "power_mw": null,
+      "acres": {
+        "value": 1000,
+        "unit": "acres (nearly)",
+        "kind": "estimate",
+        "source": "https://mynorthwest.com/money/aws-richland-datacenter-264m/4294306",
+        "date": "2026-11-03"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "City of West Richland community update says Amazon confirmed it is the buyer (as reported by MyNorthwest).",
+        "source": "https://mynorthwest.com/money/aws-richland-datacenter-264m/4294306",
+        "date": "2026-11-03"
+      }
+    ],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "AWS Richland data center $264M",
+        "outlet": "MyNorthwest",
+        "url": "https://mynorthwest.com/money/aws-richland-datacenter-264m/4294306",
+        "date": "2026-11-03",
+        "tone": "neutral"
+      },
+      {
+        "title": "West Richland data centers",
+        "outlet": "Tri-City Business News",
+        "url": "https://tricitiesbusinessnews.com/articles/west-richland-data-centers",
+        "date": "2025-03-13",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "MyNorthwest (2026-11-03): Amazon confirmed to the City of West Richland (city community update) that it is the buyer behind a $264M, nearly 1,000-acre Lewis and Clark Ranch deal; Trammell Crow Co. bought the land from the Frank S. Tiegs estate in July 2026. Up to 21 buildings, first 3-building phase could bring up to 150 jobs; no permit applications filed. City Council amended code Feb 2025 to allow data centers in urban transition and light-industrial zones (Tri-City Business News; that article does not name a buyer). Earlier reports named Trammell Crow as the developer (lead wa-benton-trammellcrow-richland); owner here is Amazon per the city update. MW not published (a tracker lists 912 MW, unconfirmed). Benton REA is the named local utility. Confidence medium pending a primary city record."
   }
 ]

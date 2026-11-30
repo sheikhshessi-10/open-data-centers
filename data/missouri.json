@@ -1627,6 +1627,13 @@
         "url": "https://fox4kc.com/news/kansas-city-planning-commission-rejects-proposal-for-20-story-data-center/amp/",
         "date": null,
         "tone": "bad"
+      },
+      {
+        "title": "Kansas City denies downtown data center as Sen. Hawley calls for nationwide moratorium",
+        "outlet": "KSHB 41",
+        "url": "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-denies-downtown-data-center-as-sen-hawley-calls-for-nationwide-moratorium",
+        "date": "2026-11-12",
+        "tone": "bad"
       }
     ],
     "contacts": [],
@@ -1635,6 +1642,115 @@
       "news": "2026-10-28",
       "opposition": "2026-10-28"
     },
-    "notes": "20-story, ~384 ft, 141,000 sq ft tower designed by SOM on a 0.23-acre site at 10th and Central (Quality Hill), replacing the historic Western Newspaper Union building; only two floors would hold servers per KCUR. Miami-based Revitalization Unlimited (CEO Steve Austin). City Plan Commission denied it 6-0 on Aug 5, 2026; no City Council vote found as of 2026-10-28, so stage blocked (could be revived by council override). Promoted from lead mo-jackson-revitalization-unlimited-kc-tower."
+    "notes": "20-story, ~384 ft, 141,000 sq ft tower designed by SOM on a 0.23-acre site at 10th and Central (Quality Hill), replacing the historic Western Newspaper Union building; only two floors would hold servers per KCUR. Miami-based Revitalization Unlimited (CEO Steve Austin). City Plan Commission denied it 6-0 on Aug 5, 2026; no City Council vote found as of 2026-10-28, so stage blocked (could be revived by council override). Promoted from lead mo-jackson-revitalization-unlimited-kc-tower. Nov 12, 2026: City Council unanimously denied the proposal (KSHB; date per isadatacentercoming tracker, KSHB says 'Thursday'), upholding the Plan Commission denial. Stage stays blocked."
+  },
+  {
+    "operator": null,
+    "tier": "large",
+    "lat": null,
+    "lng": null,
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [
+      {
+        "text": "Nodaway County commission order imposing a temporary moratorium on construction, establishment or expansion of any data center in the county (rev. 2026-07-14).",
+        "source": "https://www.kq2.com/wp-content/uploads/2026/07/Order-Data-Centers-Moratorium.rev-260714.pdf",
+        "date": "2026-07-14"
+      }
+    ],
+    "opposition": [
+      {
+        "what": "Nodaway Says No (resident group) and a 3,000+ signature petition; county moratorium (six months) in force",
+        "source": "https://www.kxcv.org/news/2026-08-10/nodaway-says-no-raises-concerns-over-proposed-data-centers",
+        "date": "2026-08-10"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "$6 billion data center proposed for south Nodaway County",
+        "outlet": "Sheridan Express",
+        "url": "https://sheridanexpress.blogspot.com/2026/05/6-billion-data-center-proposed-for.html",
+        "date": "2026-05-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Nodaway Says No raises concerns over proposed data centers",
+        "outlet": "KXCV",
+        "url": "https://www.kxcv.org/news/2026-08-10/nodaway-says-no-raises-concerns-over-proposed-data-centers",
+        "date": "2026-08-10",
+        "tone": "bad"
+      },
+      {
+        "title": "Maryville residents voice concerns over proposed $4B AI data center",
+        "outlet": "KXCV",
+        "url": "https://www.kxcv.org/news/2026-04-30/maryville-residents-voice-concerns-over-proposed-4b-ai-data-center",
+        "date": "2026-04-30",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "id": "mo-nodaway-scale-microgrids-white-cloud-acres",
+    "name": "White Cloud Acres (Maryville AI data center and gas plant)",
+    "owner": "Scale Microgrids",
+    "state": "MO",
+    "county": "Nodaway County",
+    "town": "Maryville (south of town, outside city limits)",
+    "stage": "announced",
+    "announced": "2026-04-28",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 6000000000,
+        "unit": "USD",
+        "kind": "estimate",
+        "source": "https://sheridanexpress.blogspot.com/2026/05/6-billion-data-center-proposed-for.html",
+        "date": "2026-05-02"
+      },
+      "power_mw": {
+        "value": 600,
+        "unit": "MW",
+        "kind": "estimate",
+        "source": "https://sheridanexpress.blogspot.com/2026/05/6-billion-data-center-proposed-for.html",
+        "date": "2026-05-02"
+      },
+      "water_use": null,
+      "power_source": {
+        "value": "On-site natural gas power plant to limit draw from the Evergy grid",
+        "unit": "description",
+        "kind": "estimate",
+        "source": "https://sheridanexpress.blogspot.com/2026/05/6-billion-data-center-proposed-for.html",
+        "date": "2026-05-02"
+      },
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 700,
+        "unit": "acres",
+        "kind": "estimate",
+        "source": "https://sheridanexpress.blogspot.com/2026/05/6-billion-data-center-proposed-for.html",
+        "date": "2026-05-02"
+      }
+    },
+    "checked": {
+      "metrics": "2026-11-29",
+      "opposition": "2026-11-29",
+      "news": "2026-11-29"
+    },
+    "notes": "Promoted from lead mo-nodaway-reload. ReLoad (Chicago) first approached county economic development in late 2025 and handed the project to Scale Microgrids (New Jersey), per Sheridan Express 2026-05-02; KXCV (2026-08-10) names Scaled Microgrids as the developer. Figures are the developer's presentation as reported ($6B, 600 MW, ~700 acres, 10-year buildout; earlier KXCV coverage said $4B). Water plan reported as 600-650k gal/day of Maryville wastewater (revised from 1.5M gal/day). Permitting had not begun as of 2026-05-02. Maryville also passed its own moratorium. Developer decision on proceeding not found."
   }
 ]
