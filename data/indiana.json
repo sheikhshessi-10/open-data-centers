@@ -1256,6 +1256,20 @@
     "scrutiny": [],
     "news": [
       {
+        "title": "DC Blox drops request for $113 million in tax breaks for east side data center",
+        "outlet": "WFYI",
+        "url": "https://www.wfyi.org/wfyi-news/2026-12-02/dc-blox-withdraws-tax-abatement-indianapolis-data-center",
+        "date": "2026-12-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Committee recommends no tax break for controversial Indianapolis data center",
+        "outlet": "WFYI",
+        "url": "https://www.wfyi.org/wfyi-news/2026-11-09/committee-recommends-no-tax-break-for-controversial-indianapolis-data-center",
+        "date": "2026-11-09",
+        "tone": "bad"
+      },
+      {
         "title": "Irvington community elementary battles Indianapolis data center DC BLOX",
         "outlet": "WFYI",
         "url": "https://www.wfyi.org/education/2026-09-19/irvington-community-elementary-battles-indianapolis-data-center-dc-blox",
@@ -1273,9 +1287,9 @@
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15",
-      "news": "2026-10-15"
+      "news": "2026-12-10"
     },
-    "notes": "305 Fintail Drive, former Ford plant brownfield on the east side, about 850 ft from Irvington Community Elementary. Up to 31 generators. Approved by the Metropolitan Development Commission just before the city's moratorium; first building targeted within two years. WFYI July 2026 said three buildings up to 420,000 sq ft."
+    "notes": "305 Fintail Drive, former Ford plant brownfield on the east side, about 850 ft from Irvington Community Elementary. Up to 31 generators. Approved by the Metropolitan Development Commission just before the city's moratorium; first building targeted within two years. WFYI July 2026 said three buildings up to 420,000 sq ft. 2026-12-02: DC Blox withdrew its request for about $113M in tax breaks (10-year 50% real property, 10-year 85% personal property) before the full City-County Council vote set for Dec 7; a council committee had voted 11-2 in November to recommend rejecting them (WFYI). Project cost reported at $1.8B. Company says its east side commitments stand, but said in November it had no tenant commitments for either building and cited the court challenge; it did not say whether the project will be built. Stage unchanged (zoning approved, no abatement)."
   },
   {
     "id": "in-marion-metrobloks-martindale",

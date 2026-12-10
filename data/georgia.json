@@ -6648,13 +6648,21 @@
         "url": "https://www.wtoc.com/2026/10/06/candler-county-commissioners-discuss-possible-data-center-near-metter-airport/",
         "date": "2026-10-06",
         "tone": "neutral"
+      },
+      {
+        "title": "Candler County tables data center rezoning request",
+        "outlet": "WSAV",
+        "url": "https://www.wsav.com/news/datacenters/candler-county-tables-data-center-rezoning-request/",
+        "date": "2026-12-08",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "DRI #4846 (https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4846) began Oct 5, 2026. 2700 Airport Road, south of I-16; five buildings up to 250,000 sq ft each over 5-7 years; county says not hyperscale. MW not disclosed. Commissioners dropped a moratorium from future agendas Oct 5, 2026.",
+    "notes": "DRI #4846 (https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4846) began Oct 5, 2026. 2700 Airport Road, south of I-16; five buildings up to 250,000 sq ft each over 5-7 years; county says not hyperscale. MW not disclosed. Commissioners dropped a moratorium from future agendas Oct 5, 2026. 2026-12-08: Board of Commissioners voted unanimously to table the request to rezone the 470+ acre site at 2700 Airport Road from agricultural to planned unit development until Jan. 4, 2027 (WSAV, as summarized in search results; page not fetched).",
     "pin_source": "https://apps.dca.ga.gov/DRI/InitialForm.aspx?driid=4846",
     "pin_address": "2700 Airport Rd, Metter, Ga, 30439 (as geocoded)"
   },

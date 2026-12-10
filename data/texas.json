@@ -10415,5 +10415,90 @@
       "news": "2026-11-29"
     },
     "notes": "Found while re-checking lead tx-potter-randall-unnamed-paxton; this is not one of the unnamed developments in that lead. 8-K opened 2026-11-29: Zone Frontier Inc. (NYSE American: ZONE) subsidiary signed a ground lease on 2026-09-24 with GKC Operating, LLC covering about 4,077 acres in Potter County for 'the Company's West Texas data center campus'; initial 30 years plus two 10-year extensions; option to buy the data center area at $100,000/acre before on-site generation reaches commercial operation, $135,000/acre after; lease commencement conditioned on utility commitments for at least 200 MW of firm service; HST Technologies named as AI infrastructure platform provider; space for solar and batteries. The 8-K states no project capacity; power_mw 200 is sourced to W.Media (2026-09-29: initial capacity 200 MW, potential beyond 500 MW). Location around SPS's Potter County 345 kV substation comes from earlier search summaries (not re-verified)."
+  },
+  {
+    "id": "tx-cameron-spacex-starbase",
+    "name": "SpaceX Starbase super-compute data center and gas plant",
+    "owner": "SpaceX",
+    "operator": "SpaceX",
+    "tier": "large",
+    "state": "TX",
+    "county": "Cameron County",
+    "town": "Starbase",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 24000000000,
+        "unit": "USD (initial phase)",
+        "kind": "real",
+        "source": "https://newsweek.com/texas-county-blocks-tax-break-spacex-data-center-12733396",
+        "date": "2026-11-17"
+      },
+      "acres": {
+        "value": 444,
+        "unit": "acres",
+        "kind": "real",
+        "source": "https://newsweek.com/texas-county-blocks-tax-break-spacex-data-center-12733396",
+        "date": "2026-11-17"
+      },
+      "power_source": {
+        "value": "On-site natural gas plant: 35 turbines, 750 MW; TCEQ air permit granted (up to 248 tons NOx per year)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://newsweek.com/texas-county-blocks-tax-break-spacex-data-center-12733396",
+        "date": "2026-11-17"
+      },
+      "tax_break": {
+        "value": "SpaceX requested a 10-year, 100% property tax abatement; Cameron County commissioners voted 3-2 on Nov. 17, 2026 not to proceed; Starbase city commission was scheduled to consider a separate abatement Dec. 9 (result not found)",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://newsweek.com/texas-county-blocks-tax-break-spacex-data-center-12733396",
+        "date": "2026-11-17"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [
+      {
+        "what": "Two of the three Starbase city commissioners reportedly work for SpaceX, the company requesting the abatement",
+        "source": "https://newsweek.com/spacex-seeks-tax-break-from-texas-city-led-by-spacex-executives-12698930",
+        "date": "2026-11"
+      }
+    ],
+    "news": [
+      {
+        "title": "Texas county blocks tax break for SpaceX data center",
+        "outlet": "Newsweek",
+        "url": "https://newsweek.com/texas-county-blocks-tax-break-spacex-data-center-12733396",
+        "date": "2026-11-17",
+        "tone": "bad"
+      },
+      {
+        "title": "SpaceX Responds To Texas County Rejecting Data Center Tax Break Application, Warns Of Economic Consequences",
+        "outlet": "IBTimes",
+        "url": "https://www.ibtimes.com/cameron-county-rejects-spacex-data-center-tax-break-hearing-3810014",
+        "date": "2026-11",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "news": "2026-12-10"
+    },
+    "notes": "Site is a 444-acre parcel in the Starbase industrial complex about 20 miles east of Brownsville, in the Cameron County Enterprise Zone. Data center MW not stated; the 750 MW figure is the on-site gas plant. SpaceX said it could move investment elsewhere without the abatement. Outcome of the Dec. 9, 2026 Starbase city commission vote not found. Coordinates left blank."
   }
 ]

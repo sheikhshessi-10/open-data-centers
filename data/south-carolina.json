@@ -751,15 +751,22 @@
         "url": "https://scdailygazette.com/2026/08/27/spartanburg-data-center-not-subject-to-public-power-plant-rules-sc-regulators-rule/",
         "date": "2026-08-27",
         "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg Co. Council gives final approval to 3 data center agreements, advances 3 more",
+        "outlet": "Fox Carolina",
+        "url": "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/",
+        "date": "2026-11-18",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15",
-      "news": "2026-10-15",
+      "news": "2026-12-10",
       "opposition": "2026-10-15"
     },
-    "notes": "4000 South Pine Street, Spartanburg (SC Commerce). Former Kohler plant and warehouse, about 300 acres southeast of the city; three renovation phases (350,000 sq ft warehouse first, then 500,000 sq ft plant). Earlier called 'Project Moc-1'. Commerce release expected first operations Q3 2026. Tree clearing and grading under way per SELC (Aug 2026). DES public hearing page: https://www.des.sc.gov/events/valara-holdings-high-performance-compute-center-availability-session-public-hearing . Promoted from lead sc-spartanburg-valara-northmark. Commissioner David Britt recused from the PSC vote.",
+    "notes": "4000 South Pine Street, Spartanburg (SC Commerce). Former Kohler plant and warehouse, about 300 acres southeast of the city; three renovation phases (350,000 sq ft warehouse first, then 500,000 sq ft plant). Earlier called 'Project Moc-1'. Commerce release expected first operations Q3 2026. Tree clearing and grading under way per SELC (Aug 2026). DES public hearing page: https://www.des.sc.gov/events/valara-holdings-high-performance-compute-center-availability-session-public-hearing . Promoted from lead sc-spartanburg-valara-northmark. Commissioner David Britt recused from the PSC vote. 2026-11-16: County Council gave final approval to a development agreement among the county, Numara LLC and Valara Holdings LLC (Fox Carolina, as summarized in search results; page not fetched).",
     "pin_source": "https://www.sccommerce.com/news/northmark-strategies-selects-spartanburg-county-establish-first-south-carolina",
     "pin_address": "4000 S PINE ST, SPARTANBURG, SC, 29302"
   },
@@ -916,13 +923,113 @@
         "url": "https://www.postandcourier.com/spartanburg/news/spartanburg-data-center-300-jones-road-appeal-moratorium/article_63dc64e8-55ad-426d-9f17-79a2a0a8b136.html",
         "date": "2026-08-24",
         "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg County Council holding special meeting on proposed data centers, tax credits",
+        "outlet": "Fox Carolina",
+        "url": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15",
-      "news": "2026-11-29"
+      "news": "2026-12-10"
     },
-    "notes": "Greenidge (now Vulcan Infrastructure & Power) sold its 152-acre Spartanburg property and its right to 60 MW of electrical service to an affiliate of The Lightstone Group and LightHouse Data Centers on 2025-12-11 for $18M cash plus up to $18M more ($180,000 per extra MW delivered by 2030). The property-holding company is named '300 Jones Road LLC'. Greenidge ran a bitcoin mine there (hosting for NYDIG from 2023). Post and Courier (2026-08-24): the Lightstone Group's 300 Jones Road data center, 'then referred to as Project Lighthouse', is what prompted Spartanburg County Council to vote for a moratorium; council delayed the moratorium's third reading on Aug 17, 2026. Merges lead sc-spartanburg-bitcoin-site-redevelopment. Merges lead sc-spartanburg-greenidge-lsc-plant."
+    "notes": "Greenidge (now Vulcan Infrastructure & Power) sold its 152-acre Spartanburg property and its right to 60 MW of electrical service to an affiliate of The Lightstone Group and LightHouse Data Centers on 2025-12-11 for $18M cash plus up to $18M more ($180,000 per extra MW delivered by 2030). The property-holding company is named '300 Jones Road LLC'. Greenidge ran a bitcoin mine there (hosting for NYDIG from 2023). Post and Courier (2026-08-24): the Lightstone Group's 300 Jones Road data center, 'then referred to as Project Lighthouse', is what prompted Spartanburg County Council to vote for a moratorium; council delayed the moratorium's third reading on Aug 17, 2026. Merges lead sc-spartanburg-bitcoin-site-redevelopment. Merges lead sc-spartanburg-greenidge-lsc-plant. 2026-12-07: Council passed first reading of an agreement for SC 1 Mining Site LLC to convert the existing crypto mining operation on just under 22 acres at 300 Jones Road, power capped at 50 MW (the amount the property already receives); second reading expected. Fox Carolina also reports a separate 137-acre, up to 65 MW 300 Jones Road project got final approval Nov. 16. How these relate to the earlier denied LightHouse plan is unconfirmed, so stage is left as blocked."
+  },
+  {
+    "id": "sc-spartanburg-aib-tyger-river",
+    "name": "AIB Data Centers CLT2, CLT3, CLT4 (Tyger River Industrial Park)",
+    "owner": "AIB Data Centers Inc.",
+    "operator": null,
+    "tier": "large",
+    "state": "SC",
+    "county": "Spartanburg County",
+    "town": null,
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11-04",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": {
+        "value": 6900000000,
+        "unit": "USD (combined, three projects)",
+        "kind": "real",
+        "source": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07"
+      },
+      "jobs_promised_perm": {
+        "value": 150,
+        "unit": "jobs (at least)",
+        "kind": "real",
+        "source": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07"
+      },
+      "jobs_promised_build": {
+        "value": 900,
+        "unit": "temporary construction jobs (about)",
+        "kind": "real",
+        "source": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07"
+      },
+      "tax_break": {
+        "value": "Special Source Revenue Credit agreements plus development agreements, in front of County Council",
+        "unit": "text",
+        "kind": "real",
+        "source": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "3 Spartanburg County data center projects move closer to approval",
+        "outlet": "Fox Carolina",
+        "url": "https://www.foxcarolina.com/2026/11/04/3-spartanburg-county-data-center-projects-move-closer-approval/",
+        "date": "2026-11-04",
+        "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg Co. Council gives final approval to 3 data center agreements, advances 3 more",
+        "outlet": "Fox Carolina",
+        "url": "https://www.foxcarolina.com/2026/11/18/spartanburg-co-council-gives-final-approval-3-data-center-agreements-advances-3-more/",
+        "date": "2026-11-18",
+        "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg County Council holding special meeting on proposed data centers, tax credits",
+        "outlet": "Fox Carolina",
+        "url": "https://www.foxcarolina.com/2026/12/07/spartanburg-county-council-holding-special-meeting-proposed-data-centers-tax-credits/",
+        "date": "2026-12-07",
+        "tone": "neutral"
+      },
+      {
+        "title": "Spartanburg County data center approvals",
+        "outlet": "WSPA 7NEWS",
+        "url": "https://www.wspa.com/news/spartanburg-county-data-center-approvals/amp/",
+        "date": "2026-11",
+        "tone": "neutral"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "news": "2026-12-10"
+    },
+    "notes": "Three AIB Data Centers projects (CLT2, CLT3, CLT4) at Tyger River Industrial Park. Passed first reading unanimously (Nov. 2026); on Dec. 7, 2026 a special meeting advanced them unanimously to third and final reading, scheduled Dec. 14. MW not stated in sources seen. Separate from the withdrawn TigerDC Project Spero. County passed a data center moratorium Sept. 21, 2026, so rules around this are in flux."
   }
 ]

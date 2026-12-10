@@ -112,14 +112,43 @@
       "community_deal": "not_asked"
     },
     "official_statements": [],
-    "opposition": [],
+    "opposition": [
+      {
+        "what": "Lansing Town Board voted 3-2 on Nov 18, 2026 for a zoning change barring data centers and crypto mines; a TeraWulf landowner protest petition may raise the bar to four votes, so the ban's effect is unresolved. TeraWulf's Lake Hawkeye subsidiary has sued the town over records and Open Meetings Law; environmental groups also sued",
+        "source": "https://www.route-fifty.com/infrastructure/2026/12/new-york-lawmakers-say-states-data-center-moratorium-doesnt-go-far-enough/417537/",
+        "date": "2026-12-03"
+      }
+    ],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Lansing votes 3-2 for data center ban as landowner protest puts outcome in doubt",
+        "outlet": "Finger Lakes 1",
+        "url": "https://www.fingerlakes1.com/2026/11/20/lansing-votes-3-2-for-data-center-ban-as-landowner-protest-puts-outcome-in-doubt/",
+        "date": "2026-11-20",
+        "tone": "bad"
+      },
+      {
+        "title": "Lansing residents press TeraWulf on Cayuga Lake data center",
+        "outlet": "Finger Lakes 1",
+        "url": "https://www.fingerlakes1.com/2026/12/02/lansing-residents-press-terawulf-on-cayuga-lake-data-center/",
+        "date": "2026-12-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "New York lawmakers say the state's data center moratorium doesn't go far enough",
+        "outlet": "Route Fifty",
+        "url": "https://www.route-fifty.com/infrastructure/2026/12/new-york-lawmakers-say-states-data-center-moratorium-doesnt-go-far-enough/417537/",
+        "date": "2026-12-03",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "Redevelopment of the former 300 MW Cayuga coal plant in Lansing. 80-year ground lease with Cayuga Operating Company LLC (owned by TeraWulf's CEO; parent Riesling Power got $95M in TeraWulf stock plus $3M cash). Aug 2025 release expected 138 MW online in 2H 2026; TeraWulf's site page (checked 2026-10-15) lists the status as 'Permitting' with 0 MW contracted, so stage kept at announced."
+    "notes": "Redevelopment of the former 300 MW Cayuga coal plant in Lansing. 80-year ground lease with Cayuga Operating Company LLC (owned by TeraWulf's CEO; parent Riesling Power got $95M in TeraWulf stock plus $3M cash). Aug 2025 release expected 138 MW online in 2H 2026; TeraWulf's site page (checked 2026-10-15) lists the status as 'Permitting' with 0 MW contracted, so stage kept at announced. 2026-12-01/02: TeraWulf open house; revised plan is one building of about 332,000 sq ft (was four buildings in two phases), air-cooled closed loop, up to about 300 MW subject to studies; updated plans and studies due February 2027. Nov 18 Lansing board 3-2 vote for a data center ban is contested over a landowner protest petition (needs 4 of 5 if it qualifies). New York's state executive-order moratorium (July 2026) bars new state permits for large data centers; S10642 awaits Hochul's decision by year end. Stage kept at announced."
   },
   {
     "id": "ny-yates-greenidge-dresden",

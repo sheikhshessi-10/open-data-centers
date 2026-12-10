@@ -74,7 +74,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "PA DEP and the Shapiro administration announced legally binding consent orders and agreements with Amazon (Falls, Kline, Salem) and QTS (Salem): developers pay full cost of new generation and grid upgrades, 32% clean power by 2036, at least $250M investment and 50 permanent jobs per site, annual power and water disclosure, $25,000/day penalties; Amazon adds $300M over five years to lower PECO and PPL customer costs at Salem and Falls.",
+        "source": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
     "news": [
@@ -91,13 +97,21 @@
         "url": "https://www.timesleader.com/news/1741762/rep-walsh-introduces-legislation-addressing-data-center-growth-in-pennsylvania",
         "date": "2026-05-13",
         "tone": "neutral"
+      },
+      {
+        "title": "Shapiro administration secures legally binding agreements with data center developers Amazon and QTS",
+        "outlet": "Pennsylvania Department of Environmental Protection",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "Amazon pledged at least $20B (June 9, 2025) for Pennsylvania campuses including Salem and Falls; not split by site, so investment_usd left null. Campus bought from Talen Energy (Cumulus data campus next to Susquehanna nuclear plant) in 2024; up to 20 data centers at full buildout per Amazon project page. Construction started October 2025. Times Leader (May 2026): first building of the former Cumulus campus is active, second phase activation scheduled Nov. 30, 2026, remaining 13 buildings by June 30, 2029; about 48 MW per building. In PA Permit Fast Track (admitted 2024-12-20). Talen 10-Q (Q2 2025): Talen ceased use of the on-site Nautilus facility (formerly a bitcoin mining JV) and AWS will demolish it; AWS data campus sale proceeds recorded March-Aug 2024."
+    "notes": "Amazon pledged at least $20B (June 9, 2025) for Pennsylvania campuses including Salem and Falls; not split by site, so investment_usd left null. Campus bought from Talen Energy (Cumulus data campus next to Susquehanna nuclear plant) in 2024; up to 20 data centers at full buildout per Amazon project page. Construction started October 2025. Times Leader (May 2026): first building of the former Cumulus campus is active, second phase activation scheduled Nov. 30, 2026, remaining 13 buildings by June 30, 2029; about 48 MW per building. In PA Permit Fast Track (admitted 2024-12-20). Talen 10-Q (Q2 2025): Talen ceased use of the on-site Nautilus facility (formerly a bitcoin mining JV) and AWS will demolish it; AWS data campus sale proceeds recorded March-Aug 2024. 2026-12-04: Pennsylvania DEP announced a consent order and agreement covering this site (no stage change; no MW stated in the release)."
   },
   {
     "id": "pa-bucks-amazon-falls",
@@ -168,7 +182,13 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "PA DEP and the Shapiro administration announced legally binding consent orders and agreements with Amazon (Falls, Kline, Salem) and QTS (Salem): developers pay full cost of new generation and grid upgrades, 32% clean power by 2036, at least $250M investment and 50 permanent jobs per site, annual power and water disclosure, $25,000/day penalties; Amazon adds $300M over five years to lower PECO and PPL customer costs at Salem and Falls.",
+        "source": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04"
+      }
+    ],
     "opposition": [],
     "scrutiny": [
       {
@@ -184,13 +204,21 @@
         "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
         "date": "2025-06-09",
         "tone": "good"
+      },
+      {
+        "title": "Shapiro administration secures legally binding agreements with data center developers Amazon and QTS",
+        "outlet": "Pennsylvania Department of Environmental Protection",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "Part of Amazon's at-least-$20B Pennsylvania pledge (June 9, 2025), not split by site. Former U.S. Steel Fairless Works site; developer NorthPoint Development. Up to 10 new data center buildings plus retrofit of 1 million sq ft of warehouse space. In PA Permit Fast Track (admitted 2025-04-24); coordinates from that listing."
+    "notes": "Part of Amazon's at-least-$20B Pennsylvania pledge (June 9, 2025), not split by site. Former U.S. Steel Fairless Works site; developer NorthPoint Development. Up to 10 new data center buildings plus retrofit of 1 million sq ft of warehouse space. In PA Permit Fast Track (admitted 2025-04-24); coordinates from that listing. 2026-12-04: Pennsylvania DEP announced a consent order and agreement covering this site (no stage change; no MW stated in the release)."
   },
   {
     "id": "pa-schuylkill-amazon-kline",
@@ -243,15 +271,30 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "PA DEP and the Shapiro administration announced legally binding consent orders and agreements with Amazon (Falls, Kline, Salem) and QTS (Salem): developers pay full cost of new generation and grid upgrades, 32% clean power by 2036, at least $250M investment and 50 permanent jobs per site, annual power and water disclosure, $25,000/day penalties; Amazon adds $300M over five years to lower PECO and PPL customer costs at Salem and Falls.",
+        "source": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Shapiro administration secures legally binding agreements with data center developers Amazon and QTS",
+        "outlet": "Pennsylvania Department of Environmental Protection",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "Amazon project page: pre-construction, plans under review by Schuylkill County Planning Commission and Kline Township (meetings June to September 2026). Land was previously permitted for a 3M+ sq ft warehouse (Brewster Development plan). Trackers also mention interest in nearby Banks Township (Carbon County), unconfirmed. In PA Permit Fast Track (admitted 2025-05-22); coordinates from that listing."
+    "notes": "Amazon project page: pre-construction, plans under review by Schuylkill County Planning Commission and Kline Township (meetings June to September 2026). Land was previously permitted for a 3M+ sq ft warehouse (Brewster Development plan). Trackers also mention interest in nearby Banks Township (Carbon County), unconfirmed. In PA Permit Fast Track (admitted 2025-05-22); coordinates from that listing. 2026-12-04: Pennsylvania DEP announced a consent order and agreement covering this site (no stage change; no MW stated in the release)."
   },
   {
     "id": "pa-cumberland-pdcp-pax",
@@ -542,15 +585,30 @@
       "air_permits": "not_asked",
       "community_deal": "not_asked"
     },
-    "official_statements": [],
+    "official_statements": [
+      {
+        "text": "PA DEP and the Shapiro administration announced legally binding consent orders and agreements with Amazon (Falls, Kline, Salem) and QTS (Salem): developers pay full cost of new generation and grid upgrades, 32% clean power by 2036, at least $250M investment and 50 permanent jobs per site, annual power and water disclosure, $25,000/day penalties; Amazon adds $300M over five years to lower PECO and PPL customer costs at Salem and Falls.",
+        "source": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04"
+      }
+    ],
     "opposition": [],
     "scrutiny": [],
-    "news": [],
+    "news": [
+      {
+        "title": "Shapiro administration secures legally binding agreements with data center developers Amazon and QTS",
+        "outlet": "Pennsylvania Department of Environmental Protection",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+        "date": "2026-12-04",
+        "tone": "neutral"
+      }
+    ],
     "contacts": [],
     "checked": {
-      "metrics": "2026-10-15"
+      "metrics": "2026-10-15",
+      "news": "2026-12-10"
     },
-    "notes": "12 buildings phased. In PA Permit Fast Track (admitted 2025-10-23, project 'QTS Salem'); site in Salem Township data center overlay zone where data centers are by-right. Part of Blackstone's $25B Pennsylvania pledge at the July 2025 Energy and Innovation Summit. Stage 'permitted' is a judgment: by-right zoning, state permits in review; QTS says early planning. Stage kept at announced: QTS says early planning."
+    "notes": "12 buildings phased. In PA Permit Fast Track (admitted 2025-10-23, project 'QTS Salem'); site in Salem Township data center overlay zone where data centers are by-right. Part of Blackstone's $25B Pennsylvania pledge at the July 2025 Energy and Innovation Summit. Stage 'permitted' is a judgment: by-right zoning, state permits in review; QTS says early planning. Stage kept at announced: QTS says early planning. 2026-12-04: Pennsylvania DEP announced a consent order and agreement covering this site (no stage change; no MW stated in the release)."
   },
   {
     "id": "pa-lackawanna-1778richpike-gouldsboro",

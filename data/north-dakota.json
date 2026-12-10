@@ -207,14 +207,21 @@
         "url": "https://www.inforum.com/news/fargo/an-inside-look-at-the-harwood-data-center-as-it-nears-completion",
         "date": "2026-09-12",
         "tone": "neutral"
+      },
+      {
+        "title": "Applied Digital Achieves Initial 25 MW Ready for Service in Harwood, North Dakota, for Hyperscaler; Completes Base-Build Commissioning of First 75 MW",
+        "outlet": "Applied Digital press release (via PTC)",
+        "url": "https://www.ptc.org/2026/12/applied-digital-achieves-initial-25-mw-ready-for-service-in-harwood-north-dakota-for-hyperscaler-completes-base-build-commissioning-of-first-75-mw/",
+        "date": "2026-11-24",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-10-15",
-      "news": "2026-10-15"
+      "news": "2026-12-10"
     },
-    "notes": "Harwood City Council approved Sept 10, 2025. Two 907,000 sq ft buildings. Part operational by end of 2026, rest early 2027. Tenant undisclosed (one report says Oracle, another an unnamed hyperscaler). ND PSC approved a $110M power project (substation and HV line) for the site in April 2026."
+    "notes": "Harwood City Council approved Sept 10, 2025. Two 907,000 sq ft buildings. Part operational by end of 2026, rest early 2027. Tenant undisclosed (one report says Oracle, another an unnamed hyperscaler). ND PSC approved a $110M power project (substation and HV line) for the site in April 2026. 2026-11-24 (company release): first 25 MW data hall reached Ready for Service and base-build commissioning finished for the first 75 MW of the initial 150 MW building; company says the building is fully leased under a customer's 200 MW long-term lease (customer not named). Stage stays building."
   },
   {
     "id": "nd-oliver-applied-digital-polaris-forge-3",

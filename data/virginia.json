@@ -9335,5 +9335,94 @@
       "news": "2026-10-30"
     },
     "notes": "Corporate Landing Business Park. Subsea cable landing station and colocation running since 2018 on an about 11-acre site; the Development Authority agreed (Aug 2026) to sell 9 more acres for $1.8M for phase 3 (about 85,000 sq ft, ready second half of 2027). Campus counted as large on phase 3's 25 MW. One record for the whole campus. Promoted from lead va-virginia-beach-globalinx. Verify 2026-11-29: Virginia Business and DCD pages both returned 403 and search was unavailable; the 25 MW and $65M figures could not be re-read. Confidence lowered to low."
+  },
+  {
+    "id": "va-fairfax-starwood-plaza-500",
+    "name": "Plaza 500 data center (Edsall Road, Lincolnia)",
+    "owner": "Starwood Capital Group",
+    "operator": null,
+    "tier": "large",
+    "state": "VA",
+    "county": "Fairfax County",
+    "town": "Lincolnia",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": null,
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": {
+        "value": 176,
+        "unit": "MW of the 300 MW Dominion substation planned to serve the data center (FFXnow); data center total capacity not published",
+        "kind": "estimate",
+        "source": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+        "date": "2026-12-03"
+      },
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": {
+        "value": 34,
+        "unit": "acres (former Plaza 500 office campus; data center on the southern part)",
+        "kind": "real",
+        "source": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+        "date": "2026-12-03"
+      }
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [
+      {
+        "what": "Neighbors, environmental groups and the City of Alexandria opposed Dominion's Edsall Road substation for the data center; Fairfax County Planning Commission unanimously denied the substation's 2232 review on Dec 3, 2026 (staff had recommended approval)",
+        "source": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+        "date": "2026-12-03"
+      }
+    ],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "BREAKING: Edsall Road substation denied by Fairfax County Planning Commission",
+        "outlet": "FFXnow",
+        "url": "https://www.ffxnow.com/2026/12/03/breaking-edsall-road-substation-denied-by-fairfax-county-planning-commission/",
+        "date": "2026-12-03",
+        "tone": "bad"
+      },
+      {
+        "title": "Fairfax County rejects proposal to build new data center substation",
+        "outlet": "NBC Washington",
+        "url": "https://www.nbcwashington.com/news/local/fairfax-county-rejects-proposal-to-build-new-data-center-substation/4191614/",
+        "date": "2026-12-03",
+        "tone": "bad"
+      },
+      {
+        "title": "Fairfax County strikes down proposed data center substation",
+        "outlet": "WJLA",
+        "url": "https://wjla.com/news/local/story/fairfax-county-strikes-down-proposed-data-center-substation-alexandria-homeowners-public-hearing-virginia-homes-noise-noisy-dominion-energy-alyia-gaskins",
+        "date": "2026-12-03",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "news": "2026-12-10"
+    },
+    "notes": "Starwood Capital Group owns 6295 and 6299 Edsall Road (former Plaza 500 office campus, 34 acres) and plans a two-building data center on the southern part. By-right project (approved before the county's stricter rules). Dominion proposed a 300 MW substation (176 MW for the data center) designed for Starwood's service request. 2026-12-03: Fairfax County Planning Commission unanimously denied the substation's 2232 review; Dominion has 10 days to appeal to the Board of Supervisors; county staff say the data center could technically proceed without the substation but would still need power. Appeal status not confirmed as of 2026-12-10. Starwood and Dominion both said they remain committed. Data center size in MW not published. Stage kept at announced."
   }
 ]

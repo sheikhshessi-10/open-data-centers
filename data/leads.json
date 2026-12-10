@@ -9086,5 +9086,19 @@
     "added": "2026-10-15",
     "last_checked": "2026-11-29",
     "status": "open"
+  },
+  {
+    "id": "mi-washtenaw-panattoni-augusta",
+    "state": "MI",
+    "county": "Washtenaw County",
+    "place": "Augusta Township",
+    "what": "Panattoni Development (developer of Google's Van Buren Township site) confirmed it is exploring a data center in Augusta Township, west of Gooding Road between Arkona and Milan-Oakville roads next to the closed Arkona Road Landfill. Preliminary documents were filed with state environmental regulators. Separate from the Thor Equities site voters rejected in Aug 2026.",
+    "why_unconfirmed": "Exploratory only: end user, size and any local application are unknown; no approvals reported. Planning commission meets Dec 16, 2026 and may advance a six-month moratorium.",
+    "sources": [
+      "https://planetdetroit.org/2026/12/augusta-residents-demand-data-center-moratorium/"
+    ],
+    "added": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "status": "open"
   }
 ]

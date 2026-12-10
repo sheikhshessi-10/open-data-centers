@@ -2707,7 +2707,13 @@
       "community_deal": "not_asked"
     },
     "official_statements": [],
-    "opposition": [],
+    "opposition": [
+      {
+        "what": "Arizona Attorney General Kris Mayes asked the county (Nov 19, 2026) to delay the land use vote until state and federal reviews are done; supervisors declined and kept the Dec 9 hearing. Mayes hosted a town hall Dec 3 with several hundred attendees. A supervisor claimed up to 70 percent of petition signatures came from non-residents (unverified).",
+        "source": "https://www.kold.com/2026/11/21/cochise-county-chair-reveals-what-spacex-promised-50-billion-data-center/",
+        "date": "2026-12-04"
+      }
+    ],
     "scrutiny": [],
     "news": [
       {
@@ -2730,14 +2736,35 @@
         "url": "https://www.azfamily.com/2026/11/17/spacex-plans-50b-data-center-campus-cochise-county/",
         "date": "2026-11-16",
         "tone": "neutral"
+      },
+      {
+        "title": "Cochise County supervisors respond to attorney general's concerns on SpaceX data center",
+        "outlet": "AZ Family (3TV/CBS 5)",
+        "url": "https://www.azfamily.com/2026/12/02/cochise-county-supervisors-respond-attorney-generals-concerns-spacex-data-center/",
+        "date": "2026-12-02",
+        "tone": "neutral"
+      },
+      {
+        "title": "Dozens pack into Cochise County town hall event about proposed SpaceX data center",
+        "outlet": "KJZZ",
+        "url": "https://www.kjzz.org/fronteras-desk/2026-12-04/dozens-pack-into-cochise-county-town-hall-event-about-proposed-spacex-data-center",
+        "date": "2026-12-04",
+        "tone": "bad"
+      },
+      {
+        "title": "SpaceX asks Cochise County to rezone another 600 acres for data center project",
+        "outlet": "KOLD",
+        "url": "https://www.kold.com/2026/12/05/spacex-asks-cochise-county-rezone-another-600-acres-data-center-project/",
+        "date": "2026-12-05",
+        "tone": "neutral"
       }
     ],
     "contacts": [],
     "checked": {
       "metrics": "2026-11-29",
-      "news": "2026-11-29"
+      "news": "2026-12-10"
     },
-    "notes": "Special use application (reported as SU26-22) filed with Cochise County Development Services about Nov 2, 2026 by Tombstone Resources LLC, a SpaceX affiliate; SpaceX presented at a public meeting at Cochise Elementary (KJZZ Nov 10). About 750 acres bought from AEPCO plus 348 acres from Southline Transmission, near the Apache Generating Station and Willcox Playa, U.S. 191. 6 GW full build-out (reports say four phases of about 1.5 GW), 90 MW gas backup, dry cooling. Planning and Zoning hearing Dec 9, 2026. A petition against has 1,000+ signatures. AZ Family (Nov 16, 2026) reports SpaceX announced a $50B investment, plus $3B+ for grid upgrades in the application."
+    "notes": "Special use application (reported as SU26-22) filed with Cochise County Development Services about Nov 2, 2026 by Tombstone Resources LLC, a SpaceX affiliate; SpaceX presented at a public meeting at Cochise Elementary (KJZZ Nov 10). About 750 acres bought from AEPCO plus 348 acres from Southline Transmission, near the Apache Generating Station and Willcox Playa, U.S. 191. 6 GW full build-out (reports say four phases of about 1.5 GW), 90 MW gas backup, dry cooling. Planning and Zoning hearing Dec 9, 2026. A petition against has 1,000+ signatures. AZ Family (Nov 16, 2026) reports SpaceX announced a $50B investment, plus $3B+ for grid upgrades in the application. 2026-12-10 update: County staff recommended approval with 13 conditions (reported 15 acre-foot yearly water cap, no groundwater cooling). About Dec 4, SpaceX filed an updated 175-page application adding about 600 acres, for more than 1,300 acres total (KOLD, Dec 5); neighbors said public comment had closed before it was filed. Planning and Zoning Commission vote was set for Dec 9, 2026; outcome not found in reporting as of Dec 10. A yes vote would still need a development agreement and a building permit; county estimates April or May 2027."
   },
   {
     "id": "az-maricopa-grandilla-tonopah-campus",

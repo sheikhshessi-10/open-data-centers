@@ -1949,5 +1949,77 @@
       "news": "2026-11-29",
       "opposition": "2026-11-29"
     }
+  },
+  {
+    "id": "mi-eaton-related-digital-windsor-township",
+    "name": "Windsor Township data center campus (Nixon Road)",
+    "owner": "Related Digital (applicant WT Project Owner LLC)",
+    "operator": null,
+    "tier": "large",
+    "state": "MI",
+    "county": "Eaton County",
+    "town": "Windsor Township",
+    "lat": null,
+    "lng": null,
+    "stage": "announced",
+    "announced": "2026-11-13",
+    "confidence": "medium",
+    "metrics": {
+      "investment_usd": null,
+      "power_mw": null,
+      "water_use": null,
+      "power_source": null,
+      "cooling_type": null,
+      "jobs_promised_build": null,
+      "jobs_promised_perm": null,
+      "jobs_actual": null,
+      "tax_break": null,
+      "local_tax_paid": null,
+      "community_deal": null,
+      "utility": null,
+      "acres": null
+    },
+    "transparency": {
+      "power_use": "not_asked",
+      "water_use": "not_asked",
+      "power_source": "not_asked",
+      "tax_break_size": "not_asked",
+      "jobs_promised_vs_actual": "not_asked",
+      "noise_tests": "not_asked",
+      "air_permits": "not_asked",
+      "community_deal": "not_asked"
+    },
+    "official_statements": [],
+    "opposition": [],
+    "scrutiny": [],
+    "news": [
+      {
+        "title": "Data center proposed for Windsor Township in Eaton County",
+        "outlet": "WKAR",
+        "url": "https://www.wkar.org/michigans-data-center-divide/2026-11-16/data-center-proposed-for-windsor-township-in-eaton-county",
+        "date": "2026-11-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "Residents raise concerns about proposed data center in Eaton County's Windsor Twp.",
+        "outlet": "WILX",
+        "url": "https://www.wilx.com/2026/11/16/data-center-proposed-eaton-countys-windsor-township/",
+        "date": "2026-11-16",
+        "tone": "neutral"
+      },
+      {
+        "title": "Windsor Township residents question proposed data center",
+        "outlet": "Yahoo News (local report)",
+        "url": "https://yahoo.com/news/articles/windsor-township-residents-proposed-data-041625328.html",
+        "date": "2026-12-09",
+        "tone": "bad"
+      }
+    ],
+    "contacts": [],
+    "checked": {
+      "metrics": "2026-12-10",
+      "news": "2026-12-10"
+    },
+    "notes": "Township application received Nov 13, 2026 for two data center buildings (about 493,000 sq ft each) on roughly 190 acres at 6180 Nixon Road near the I-69 and Lansing Road interchange, with generators, battery storage, a substation and a switchyard. Applicant of record WT Project Owner LLC; Related Digital is named as developer. End user not identified; MW and total cost not stated. Related Digital says it would pay its own power infrastructure costs, use no more than 10 emergency generators and a closed-loop cooling system (about 30,000 gallons a day). It has also asked for a community development agreement that the Township Board must approve. Residents protested; a change.org petition asks for independent impact studies. Community open house set for Dec 10, 2026 in Dimondale. As of Dec 9 the board had not voted. Not the Saline Township Oracle campus (same developer)."
   }
 ]
